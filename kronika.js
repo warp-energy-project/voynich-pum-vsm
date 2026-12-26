@@ -225,11 +225,18 @@ function listing(arch=false){
 }
 $('persons').onclick=()=>listing();$('archive').onclick=()=>listing(true)
 $('scope').onclick=()=>openPanel('Widok drzewa',[
-  ['start','Rodzina Wacława','Przesuń widok do Wacława i jego rodziców.'],['all','Dopasuj do ekranu','Obejrzyj wszystkie pokolenia w mniejszej skali.'],['people','Osoby','Znajdź osobę i skup na niej drzewo.'],['archive','Źródła','Przejrzyj opisy metryk i dokumentów.'],['contact','O kronice','Poznaj źródła i zasady publikacji.']
+  ['start','Rodzina Wacława','Przesuń widok do Wacława i jego rodziców.'],['all','Dopasuj do ekranu','Obejrzyj wszystkie pokolenia w mniejszej skali.'],['people','Osoby','Znajdź osobę i skup na niej drzewo.'],['archive','Źródła','Przejrzyj opisy metryk i dokumentów.'],['contact','Napisz do mnie','Wyślij wiadomość do moderatora kroniki.']
 ].map(([a,n,t])=>'<button class="item" data-do="'+a+'"><span>'+n+'<small>'+t+'</small></span>'+ic('right')+'</button>').join(''))
-$('help').onclick=()=>openPanel('Jak czytać drzewo?','<p>Przesuń drzewo myszą lub palcem. Zmieniaj skalę kółkiem, dwoma palcami albo przyciskami u dołu.</p><p>Wybierz medalion lub imię, żeby otworzyć profil. Wszystkie gałęzie są stale widoczne. Miniatura pokazuje całe drzewo. Dotknij jej, by przenieść widok. Przycisk z czterema narożnikami dopasowuje drzewo do ekranu.</p><p>✳ &nbsp; Urodzenie<br>† &nbsp; Śmierć<br>◇ &nbsp; Chrzest<br>~ &nbsp; Rok przybliżony<br>‹ &nbsp; Przed podanym rokiem<br>— &nbsp; Brak danych</p><p>Obrączki łączą parę. Przerywana gałąź wskazuje niepewne przypisanie. Grób i miejsce zgonu opisujemy osobno.</p><p class="fine">Motyw dwóch smoków i orlich piór jest autorskim pomysłem Drako. Złota rama i dęby są współczesnymi ilustracjami. Portrety pochodzą z rodzinnego archiwum.</p>'+btn('O kronice','contact','','primary','book'))
+$('help').onclick=()=>openPanel('Jak czytać drzewo?','<p>Przesuń drzewo myszą lub palcem. Zmieniaj skalę kółkiem, dwoma palcami albo przyciskami u dołu.</p><p>Wybierz medalion lub imię, żeby otworzyć profil. Wszystkie gałęzie są stale widoczne. Miniatura pokazuje całe drzewo. Dotknij jej, by przenieść widok. Przycisk z czterema narożnikami dopasowuje drzewo do ekranu.</p><p>✳ &nbsp; Urodzenie<br>† &nbsp; Śmierć<br>◇ &nbsp; Chrzest<br>~ &nbsp; Rok przybliżony<br>‹ &nbsp; Przed podanym rokiem<br>— &nbsp; Brak danych</p><p>Obrączki łączą parę. Przerywana gałąź wskazuje niepewne przypisanie. Grób i miejsce zgonu opisujemy osobno.</p><p class="fine">Motyw dwóch smoków i orlich piór jest autorskim pomysłem Drako. Złota rama i dęby są współczesnymi ilustracjami. Portrety pochodzą z rodzinnego archiwum.</p>'+btn('Napisz do mnie','contact','','primary','mail'))
+const email='tomasz.grab37@gmail.com'
+function mailBox(k=''){
+  const who=k?P[k].name+(P[k].maiden?' z d. '+P[k].maiden:''):''
+  const topic='Kronika Gierachów'+(who?' — '+who:'')
+  const href='mailto:'+email+'?subject='+encodeURIComponent(topic)
+  return '<aside class="letter"><h3>Kontakt z moderatorem</h3><p>'+(k?'Masz zdjęcie, dokument lub wspomnienie o tej osobie?':'Chcesz coś uzupełnić lub podzielić się rodzinnym wspomnieniem?')+'</p><strong>Tomasz</strong><a class="addr" href="'+esc(href)+'">'+email+'</a>'+row('<a class="primary write" href="'+esc(href)+'">'+ic('mail')+'Napisz do mnie</a>',btn('Kopiuj adres','mailcopy'))+'<small>Wiadomość otworzy się w aplikacji pocztowej. Zdjęcia i skany możesz dołączyć przed wysłaniem.</small></aside>'
+}
 function contact(){
-  openPanel('O kronice','<p>W tej kronice zbieramy dzieje Gierachów i spokrewnionych rodzin. Ślady kolejnych pokoleń prowadzą przez Czerwonkę, Zielone, Radwankę i Wincencin.</p><p>W każdym profilu możesz sprawdzić, skąd pochodzą informacje. Oznaczenie „W trakcie badań” wskazuje ustalenia, które wymagają uzupełnienia.</p><p>Drzewo zawiera wybrane wpisy historyczne. Prywatne materiały pozostają w rodzinnym archiwum. Formularz wspomnień online jest jeszcze niedostępny.</p>'+row(btn('Zobacz źródła','archive','','primary','book'),btn('Znajdź osobę','people','','secondary','users')))
+  openPanel('Napisz do mnie',mailBox()+'<h2>O kronice</h2><p>W tej kronice zbieramy dzieje Gierachów i spokrewnionych rodzin. Ślady kolejnych pokoleń prowadzą przez Czerwonkę, Zielone, Radwankę i Wincencin.</p><p>W każdym profilu możesz sprawdzić, skąd pochodzą informacje. Oznaczenie „W trakcie badań” wskazuje ustalenia, które wymagają uzupełnienia.</p><p>Drzewo zawiera wybrane wpisy historyczne. Prywatne materiały pozostają w rodzinnym archiwum. Wspomnienia i poprawki przyjmuję teraz e-mailem.</p>'+row(btn('Zobacz źródła','archive','','primary','book'),btn('Znajdź osobę','people','','secondary','users')))
 }
 $('contact').onclick=contact
 function profile(k,source=false,back=null){
@@ -244,10 +251,19 @@ function profile(k,source=false,back=null){
     '<dl>'+fact('Urodzenie',p.b,p.bp)+fact('Chrzest',p.christ)+fact('Śmierć',p.d,p.dp)+fact('Pochówek',p.grave)+fact('Miejsca życia',p.r)+fact('Zawód',p.job)+fact('Inne zapisy',p.alias)+'</dl>'+
     (p.bio?'<h2>Historia</h2><p>'+esc(p.bio)+'</p>':'')+(p.mil?'<h2>Służba wojskowa</h2><p>'+esc(p.mil)+'</p>':'')+
     '<details '+(source?'':'open')+'><summary>Rodzina</summary><br>'+relatives('Rodzice',parents(k))+(par?.quality?'<p class="fine">'+esc(par.quality)+'</p>':'')+family.map((f,j)=>'<section>'+relatives(family.length>1?'Związek '+(j+1):'Małżeństwo',f.parents.filter(i=>i!==k))+'<p class="fine">'+esc([f.event,f.quality].filter(Boolean).join(' · '))+'</p>'+relatives('Dzieci',f.kids)+'</section>').join('')+relatives('Rodzeństwo, także przyrodnie',siblings)+'</details>'+
-    '<details open id="sources"><summary>Źródła i zapisy</summary><p class="cap">'+esc(p.status)+'</p><p>'+esc(p.src||'Źródło do uzupełnienia')+'</p>'+(/^https?:\/\//i.test(p.link)?'<a href="'+esc(p.link)+'" target="_blank" rel="noopener noreferrer">Otwórz źródło ↗</a>' :'')+'</details>',back)
+    '<details open id="sources"><summary>Źródła i zapisy</summary><p class="cap">'+esc(p.status)+'</p><p>'+esc(p.src||'Źródło do uzupełnienia')+'</p>'+(/^https?:\/\//i.test(p.link)?'<a href="'+esc(p.link)+'" target="_blank" rel="noopener noreferrer">Otwórz źródło ↗</a>' :'')+'</details>'+mailBox(k),back)
   panel.dataset.person=k;if(source)$('sources').scrollIntoView()
 }
 async function run(act,k){
+  if(act==='mailcopy'){
+    const button=panel.querySelector('[data-do=mailcopy]')
+    try{await navigator.clipboard.writeText(email);button.textContent='Skopiowano'}
+    catch{
+      const range=document.createRange();range.selectNodeContents(panel.querySelector('.addr'))
+      const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range)
+      button.textContent='Zaznaczono adres'
+    }
+  }
   if(act==='close')modal.close()
   if(act==='back')backAction?.()
   if(act==='show'||act==='source')profile(k,act==='source',act==='source'?()=>listing(true):null)

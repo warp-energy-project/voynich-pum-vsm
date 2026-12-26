@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#0d211c"><link rel="icon" href="smok.webp">
-<link rel="stylesheet" href="styl.css"><script defer src="layout.js"></script><script defer src="kronika.js"></script></head>
+<link rel="stylesheet" href="styl.css?v=2"><script defer src="layout.js"></script><script defer src="kronika.js?v=2"></script></head>
 <body>
 <header>
 <button id="logo" aria-label="Kronika Gierachów, wróć do Wacława">
@@ -23,6 +23,6 @@
 <div id="view"><button id="scope" data-i="tree"><span>Całe drzewo</span></button><div id="count"></div></div>
 <button id="map" title="Mapa całego drzewa. Wskaż miejsce, by tam przejść." aria-label="Mapa całego drzewa"><svg id="mini" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg></button>
 <div id="tools"><button id="minus" data-i="minus" aria-label="Oddal" title="Oddal"></button><button id="zoom" title="Skala rzeczywista">100%</button><button id="plus" data-i="plus" aria-label="Przybliż" title="Przybliż"></button><i></i><button id="fit" data-i="fit" title="Dopasuj widok" aria-label="Dopasuj widok"></button><button id="target" data-i="target" aria-label="Wróć do Wacława" title="Wróć do Wacława"></button></div>
-<button id="contact" data-i="book">O kronice</button><button id="help" aria-label="Pomoc" title="Jak korzystać z drzewa">?</button>
+<button id="contact" aria-label="Napisz do mnie" title="Napisz do mnie" data-i="mail">Napisz do mnie</button><button id="help" aria-label="Pomoc" title="Jak korzystać z drzewa">?</button>
 <dialog id="modal"><div id="panel"></div></dialog><div id="toast" role="status" hidden></div>
 </body></html>

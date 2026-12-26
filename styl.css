@@ -75,3 +75,10 @@ article{border-left:2px solid var(--rim);padding:6px 12px;margin:13px 0;backgrou
 #count{background:#0d251eeb;border-radius:10px;padding:3px 6px}
 @media(max-width:710px){#map{width:86px;height:48px;padding:4px;top:calc(var(--bar) + 10px);right:9px}#count{font-size:11px;padding:1px 2px}#view{gap:5px}#scope{font-size:12px;padding:8px} .person .study{padding:3px 6px;font-size:12.5px}}
 @media(max-width:340px){#count{display:none}}
+
+.letter{margin:22px 0 6px;border-top:1px solid var(--rim);padding:20px 0 5px}
+.letter strong,.letter .addr{display:block}
+.letter .addr{width:max-content;max-width:100%;margin:3px 0 14px;user-select:all}
+.letter .write{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.letter .write:hover{color:#152b21}
+.letter small{display:block;margin-top:12px}
