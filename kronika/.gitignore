@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.db*
+*.sqlite*
+*.ged
+.env*
+prywatne/
+tessdata/
+venv/
+.venv/
+dane.py
+*.zip
+*.b64
+*.log

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kronika Gierachów · Drzewo genealogiczne</title>
+<meta name="theme-color" content="#0d211c"><link rel="icon" href="smok.webp">
+<link rel="stylesheet" href="styl.css"><script defer src="layout.js"></script><script defer src="app.js"></script></head>
+<body>
+<header>
+<button id="logo" aria-label="Kronika Gierachów, wróć do głównej linii">
+<svg viewBox="0 0 64 64" class="oak" aria-hidden="true"><defs><g id="branch"><path d="M32 46Q32 32 16 25M32 33Q30 19 22 13M27 34Q18 36 13 29M24 30Q23 21 18 19M30 26L29 13M32 45Q24 48 16 44M31 45L18 52M30 47L24 54"/><g fill="currentColor" stroke="none"><path id="leaf" d="M16 26Q9 27 9 20Q16 19 16 26"/><use href="#leaf" x="5" y="-7"/><use href="#leaf" x="6" y="-14"/><use href="#leaf" x="-4" y="7"/><use href="#leaf" x="12" y="5"/><use href="#leaf" x="12" y="-9"/><path d="M11 29Q9 34 4 32Q5 27 11 29M20 34Q16 40 10 36Q15 32 20 34M27 37Q24 43 19 42Q21 37 27 37M26 24Q28 18 23 15Q22 21 26 24"/></g></g></defs>
+<g stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round"><use href="#branch"/><use href="#branch" transform="translate(64 0) scale(-1 1)"/><path d="M32 8V49L32 56M32 41Q25 48 17 48M32 40Q39 48 47 48M5 38A28 28 0 0 0 59 38M5 22Q10 8 24 5M59 22Q54 8 40 5"/><path fill="currentColor" d="M32 13Q27 8 32 2Q37 8 32 13M32 32Q35 46 37 49L32 47L27 49Q31 44 32 32"/></g></svg>
+<span>Kronika Gierachów</span></button>
+<nav><button class="current" id="home" data-i="tree">Drzewo</button><button id="persons" data-i="users">Osoby</button><button id="archive" data-i="book">Źródła</button></nav>
+<div id="search"><input id="query" type="search" placeholder="Szukaj osoby…" aria-label="Szukaj osoby" autocomplete="off"><kbd>/</kbd><div id="results" hidden></div></div>
+<button id="openSearch" data-i="search" aria-label="Szukaj"></button><button id="account" title="Moderator" aria-label="Moderator"></button>
+</header>
+<main id="stage" tabindex="0" aria-label="Drzewo genealogiczne. Przesuwaj myszą, gestem lub klawiszami strzałek.">
+<div id="world"><svg id="edges"></svg><div id="nodes"></div></div>
+</main>
+<div id="view"><button id="scope" data-i="tree"><span>Linia główna</span></button><div id="count"></div></div>
+<div id="tools"><button id="minus" data-i="minus" aria-label="Oddal" title="Oddal"></button><button id="zoom" title="Skala rzeczywista">100%</button><button id="plus" data-i="plus" aria-label="Przybliż" title="Przybliż"></button><i></i><button id="fit" data-i="fit" title="Dopasuj widok" aria-label="Dopasuj widok"></button><button id="target" data-i="target" aria-label="Wróć do głównej linii" title="Wróć do głównej linii"></button></div>
+<button id="contact" data-i="mail">Kontakt</button><button id="help" aria-label="Pomoc" title="Jak korzystać z drzewa">?</button>
+<dialog id="modal"><div id="panel"></div></dialog><div id="toast" role="status" hidden></div>
+</body></html>
