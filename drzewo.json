@@ -1,0 +1,678 @@
+{
+ "people": {
+  "andrzej": {
+   "name": "Andrzej Gierach",
+   "b": "ok. 1739",
+   "d": "30.03.1829",
+   "r": "Czerwonka",
+   "src": "Żelechlinek, Z32/1829",
+   "bp": "",
+   "dp": "Czerwonka",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "alias": "Gerach",
+   "job": "Gospodarz",
+   "bio": "Jego śmierć zgłosili Dominik z Zielonego i Jan z Czerwonki. W akcie wymieniono czterech synów. Rok urodzenia oszacowano z wieku 90 lat.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1829&kt=3&plik=024-034.jpg"
+  },
+  "mw": {
+   "name": "Marianna Włodarczyk",
+   "b": "ok. 1750",
+   "d": "24.02.1826",
+   "r": "Czerwonka",
+   "src": "Żelechlinek, Z7/1826 i M9/1812",
+   "bp": "",
+   "dp": "Czerwonka",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "alias": "Gerachowa",
+   "bio": "W akcie zgonu podano wiek 76 lat. Nazwisko rodowe wymienia również akt ślubu Jana.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1826&kt=3&plik=007-016.jpg"
+  },
+  "dom": {
+   "name": "Dominik Gierach",
+   "b": "",
+   "d": "1847–1875",
+   "r": "Zielone",
+   "src": "Żelechlinek, indeks chrztu nr 9/1785. Boguszyce, U6/1811, Z4/1847 i Z26/1875",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła",
+   "christ": "01.08.1785 · Czerwonka",
+   "job": "Rolnik, gospodarz",
+   "alias": "Gerach, Gierasiak",
+   "bio": "W lutym 1811 roku mieszkał już w Zielonem. Metryki dzieci z lat 1817–1824 wskazują dom nr 2. W styczniu 1847 małżonkowie nadal prowadzili gospodarstwo. Ich zgonów nie datowano dokładnie.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1811&kt=1&plik=06-08.jpg"
+  },
+  "fk": {
+   "name": "Franciszka Klimczak",
+   "b": "ok. 1790–1791",
+   "d": "1847–1875",
+   "r": "Zielone",
+   "src": "Boguszyce, U6/1811, U32/1819, Z4/1847 i Z26/1875",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "alias": "Feliksiak, Felixiak, Klimek",
+   "bio": "W aktach dzieci występują różne nazwiska rodowe. Kilkakrotnie wujem nazwano Stanisława Klimczaka."
+  },
+  "stef": {
+   "name": "Stefan Gierach",
+   "b": "",
+   "d": "",
+   "r": "",
+   "src": "Żelechlinek, indeks chrztu 27/1788",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Indeks",
+   "christ": "29.12.1788 · Czerwonka"
+  },
+  "aug": {
+   "name": "Augustyn Gierach",
+   "b": "",
+   "d": "",
+   "r": "",
+   "src": "Żelechlinek, indeks chrztu 16/1791",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Indeks",
+   "christ": "28.08.1791 · Czerwonka"
+  },
+  "jan1": {
+   "name": "Jan Gierach",
+   "b": "ok. 1789",
+   "d": "",
+   "r": "Czerwonka",
+   "src": "Żelechlinek, M9/1812 i Z32/1829",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=4301&sy=1812&kt=2&plik=008-009.jpg"
+  },
+  "rr": {
+   "name": "Roch Reszka",
+   "b": "",
+   "d": "przed 19.11.1838",
+   "r": "",
+   "src": "Żelechlinek, M10/1838",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu"
+  },
+  "ag": {
+   "name": "Agata Reszka",
+   "b": "ok. 1821",
+   "d": "przed 05.11.1892",
+   "r": "Wolica, Lucjanów",
+   "src": "Żelechlinek, M10/1838, U36/1857, Z121/1892",
+   "bp": "Żelechlin",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "bio": "Przed ślubem mieszkała z matką w Wolicy. Rok urodzenia oszacowano z wieku podanego przy ślubie.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1838&kt=2&plik=007-010.jpg"
+  },
+  "roch": {
+   "name": "Jacek Roch Gierach",
+   "b": "11.08.1819",
+   "d": "05.11.1892",
+   "r": "Zielone, Lucjanów, Radwanka",
+   "src": "Boguszyce, U32/1819. Żelechlinek, M10/1838 i Z121/1892",
+   "bp": "Zielone",
+   "dp": "Radwanka",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "alias": "Roch Gerach",
+   "job": "Gospodarz",
+   "bio": "Przyszedł na świat w południe w domu nr 2. Wypis z księgi chrztów zachował się w załącznikach do ślubu z Agatą. W akcie ślubu wpisano 22 lata, choć wypis wskazuje 19 lat.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=7000&kt=1838&plik=010.jpg"
+  },
+  "mr": {
+   "name": "Marianna Róża Gierach",
+   "b": "ok. 09.1808",
+   "d": "",
+   "r": "Zielone",
+   "src": "Boguszyce, M8/1825",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła",
+   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1825&kt=2&plik=08-09.jpg"
+  },
+  "pio": {
+   "name": "Piotr Gierach",
+   "b": "17.02.1811",
+   "d": "",
+   "r": "",
+   "src": "Boguszyce, U6/1811",
+   "bp": "Dziurdzioły",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła",
+   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1811&kt=1&plik=06-08.jpg"
+  },
+  "just": {
+   "name": "Justyna Gierach",
+   "b": "26.03.1817",
+   "d": "",
+   "r": "",
+   "src": "Boguszyce, U15/1817",
+   "bp": "Zielone",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła",
+   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1817&kt=1&plik=12-16.jpg"
+  },
+  "af": {
+   "name": "Antoni Filip Gierach",
+   "b": "27.05.1822",
+   "d": "",
+   "r": "",
+   "src": "Boguszyce, U17/1822",
+   "bp": "Zielone",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła",
+   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1822&kt=1&plik=14-18.jpg"
+  },
+  "jad": {
+   "name": "Jadwiga Gierach",
+   "b": "19.10.1824",
+   "d": "",
+   "r": "",
+   "src": "Boguszyce, U47/1824",
+   "bp": "Zielone",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła",
+   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1824&kt=1&plik=46-50.jpg"
+  },
+  "bart": {
+   "name": "Bartłomiej Gierach",
+   "b": "16.08.1826",
+   "d": "",
+   "r": "Zielone",
+   "src": "Boguszyce, U34/1826",
+   "bp": "Zielone",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła",
+   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1826&kt=1&plik=34-39.jpg"
+  },
+  "mik": {
+   "name": "Mikołaj Gierach",
+   "b": "05.12.1829",
+   "d": "",
+   "r": "",
+   "src": "Boguszyce, U43/1829",
+   "bp": "Zielone",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła",
+   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1829&kt=1&plik=41-45.jpg"
+  },
+  "kr": {
+   "name": "Katarzyna Rochala",
+   "b": "ok. 1830",
+   "d": "1875",
+   "r": "",
+   "src": "Boguszyce, Z26/1875",
+   "bp": "Zielone",
+   "dp": "Byliny",
+   "maiden": "Gerach",
+   "status": "Odpis aktu",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=580&sy=1875&kt=3&plik=023-026.jpg"
+  },
+  "sr": {
+   "name": "Stanisław Rochala",
+   "b": "",
+   "d": "przed 1875",
+   "r": "",
+   "src": "Boguszyce, Z26/1875",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu"
+  },
+  "m46": {
+   "name": "Marianna Gierach",
+   "b": "29.12.1846",
+   "d": "",
+   "r": "",
+   "src": "Żelechlinek, U85/1846",
+   "bp": "Lucjanów",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1846&kt=1&plik=082-087.jpg"
+  },
+  "k49": {
+   "name": "Katarzyna Gierach",
+   "b": "29.10.1849",
+   "d": "",
+   "r": "",
+   "src": "Żelechlinek, U81/1849",
+   "bp": "Wolica",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1849&kt=1&plik=080-087.jpg"
+  },
+  "asr": {
+   "name": "Antoni Gierach",
+   "b": "03.06.1857",
+   "d": "29.12.1917",
+   "r": "Radwanka",
+   "src": "Żelechlinek, U36/1857 i Z115/1917",
+   "bp": "Lucjanów",
+   "dp": "Radwanka",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "job": "Gospodarz",
+   "alias": "Gerach",
+   "bio": "Zmarł miesiąc przed ślubem syna. Śmierć zgłoszono 31 grudnia. Akt zgonu podaje Czechowice i wiek 62 lata. Pierwszeństwo przyjęto dla metryki urodzenia z Lucjanowa.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1857&kt=1&plik=036-039.jpg"
+  },
+  "jc": {
+   "name": "Jan Chodorowski",
+   "b": "ok. 1832",
+   "d": "",
+   "r": "Petrynów",
+   "src": "Żelechlinek, U76/1857",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu"
+  },
+  "kg": {
+   "name": "Katarzyna Golizda",
+   "b": "ok. 1834",
+   "d": "",
+   "r": "Petrynów",
+   "src": "Żelechlinek, U76/1857",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu"
+  },
+  "mc": {
+   "name": "Marianna Chodorowska",
+   "b": "12.1857",
+   "d": "",
+   "r": "Radwanka",
+   "src": "Żelechlinek, U76/1857 i indeks M14/1876",
+   "bp": "Petrynów",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1857&kt=1&plik=076-079.jpg"
+  },
+  "m85": {
+   "name": "Marianna Gierach",
+   "b": "13.11.1885",
+   "d": "",
+   "r": "",
+   "src": "Żelechlinek, U109/1885",
+   "bp": "Radwanka",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1885&kt=1&plik=107-110.jpg"
+  },
+  "st": {
+   "name": "Stanisław Gierach",
+   "b": "28.04.1891",
+   "d": "",
+   "r": "",
+   "src": "Żelechlinek, U59/1891",
+   "bp": "Radwanka",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1891&kt=1&plik=059-062.jpg"
+  },
+  "wg": {
+   "name": "Wawrzyniec Gierach",
+   "b": "22.07.1893",
+   "d": "",
+   "r": "",
+   "src": "Żelechlinek, U72/1893",
+   "bp": "Radwanka",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=3505&kt=1&plik=071-074.jpg"
+  },
+  "ant": {
+   "name": "Antoni Gierach",
+   "b": "17.06.1897",
+   "d": "ok. 1939",
+   "r": "Radwanka",
+   "src": "Żelechlinek, U73/1897. Boguszyce, M1/1918. Rok śmierci według rodziny.",
+   "bp": "Radwanka",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła",
+   "alias": "Gerach",
+   "bio": "Urodzenie zgłoszono 18 czerwca, dzień po narodzinach. W chwili ślubu mieszkał z matką w Radwance. Według rodziny później wyjechał z bliskimi na Polesie.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1897&kt=1&plik=071-074.jpg"
+  },
+  "kn": {
+   "name": "Karol Najder",
+   "b": "ok. 1827",
+   "d": "przed 23.02.1892",
+   "r": "Dziurdzioły",
+   "src": "Boguszyce, U44/1865. Rawa, M14/1892",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu"
+  },
+  "ab": {
+   "name": "Anna Brudzińska",
+   "b": "ok. 1825",
+   "d": "przed 23.02.1892",
+   "r": "Dziurdzioły",
+   "src": "Boguszyce, U44/1865. Rawa, M14/1892",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu"
+  },
+  "mk": {
+   "name": "Michał Kucharski",
+   "b": "",
+   "d": "przed 23.02.1892",
+   "r": "",
+   "src": "Rawa Mazowiecka, M14/1892",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu"
+  },
+  "wn": {
+   "name": "Wawrzyniec Najder",
+   "b": "19.08.1865",
+   "d": "",
+   "r": "Leopoldów, Dziurdzioły",
+   "src": "Boguszyce, U44/1865. Rawa Mazowiecka, M14/1892",
+   "bp": "Dziurdzioły",
+   "dp": "",
+   "maiden": "",
+   "status": "Odpis aktu",
+   "mil": "W akcie ślubu określony jako szeregowy rezerwy.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1865&kt=1&plik=43-46.jpg"
+  },
+  "zk": {
+   "name": "Zofia Kucharska",
+   "b": "13.02.1872 (?)",
+   "d": "",
+   "r": "Leopoldów, Dziurdzioły",
+   "src": "Rawa Mazowiecka, indeks U47/1872 i M14/1892",
+   "bp": "Bogusławki Małe",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła"
+  },
+  "an": {
+   "name": "Antonina Gierach",
+   "b": "ok. 1898–1899",
+   "d": "",
+   "r": "Dziurdzioły",
+   "src": "Boguszyce, M1/1918",
+   "bp": "Dziurdzioły",
+   "dp": "",
+   "maiden": "Najder",
+   "status": "Odpis aktu",
+   "bio": "W dniu ślubu miała według aktu 19 lat. Pochodziła z Dziurdziołów. Przy zawarciu małżeństwa obecny był jej ojciec Wawrzyniec."
+  },
+  "wac": {
+   "name": "Wacław Gierach",
+   "b": "02.09.1923",
+   "d": "18.10.1995",
+   "r": "Wincencin",
+   "src": "Urodzenie według rodziny. Napis na grobie D 1562.",
+   "bp": "Radwanka",
+   "dp": "",
+   "maiden": "",
+   "status": "Różne źródła",
+   "alias": "Wacek, Gerach",
+   "grave": "Cmentarz parafialny w Wereszczynie · D 1562",
+   "link": "https://mogily.pl/wereszczyn/GierachWacław_2685807",
+   "bio": "Syn Antoniego i Antoniny. Według rodziny po wojnie mieszkał w Wincencinie.",
+   "mil": "Bliscy wspominają służbę sapera w 2. Armii Wojska Polskiego, Nysę Łużycką i zakończenie wojny w Pradze. Jednostka oraz odznaczenia pozostają do ustalenia."
+  },
+  "sew": {
+   "name": "Seweryna Gierach",
+   "b": "",
+   "d": "16.07.1949 (?)",
+   "r": "",
+   "src": "Relacja rodzinna i prawdopodobne dopasowanie grobu D 1382",
+   "bp": "",
+   "dp": "",
+   "maiden": "Błaszczuk",
+   "status": "Różne źródła",
+   "alias": "Gierah",
+   "grave": "Cmentarz parafialny w Wereszczynie · D 1382 (?)",
+   "link": "https://mogily.pl/wereszczyn/GierahSeweryna_2685509",
+   "bio": "Według rodziny pierwsza żona Wacława. Na tablicy widnieje pisownia „Seweryna Gierah z rodziny Błaszczuków”. Powiązanie z rodziną wymaga potwierdzenia w metrykach."
+  },
+  "zof": {
+   "name": "Zofia Gierach",
+   "b": "1931",
+   "d": "13.04.1967",
+   "r": "Wincencin",
+   "src": "Relacja rodzinna i indeks cmentarny wskazują rok 1931. Na tablicy w Wereszczynie (D 1560) podano wiek 36 lat i datę zgonu 13 kwietnia 1967 r. Dokładna data i miejsce urodzenia, data i miejsce ślubu oraz miejsce zgonu pozostają nieustalone.",
+   "bp": "",
+   "dp": "",
+   "maiden": "Wilczyńska",
+   "status": "W trakcie badań",
+   "grave": "Cmentarz parafialny w Wereszczynie · D 1560",
+   "link": "https://mogily.pl/wereszczyn/GierachZofia_2685804",
+   "bio": "Zofia, z domu Wilczyńska, była według rodziny drugą żoną Wacława Gieracha. Bliscy wiążą jej pochodzenie z Lubelszczyzną i wspominają wspólne życie w Wincencinie. Na cmentarzu w Wereszczynie jej imię widnieje na wspólnej tablicy z Krzysztofem. Nadal szukamy aktu urodzenia Zofii i aktu jej ślubu z Wacławem."
+  },
+  "krz": {
+   "name": "Krzysztof Gierach",
+   "b": "",
+   "d": "08.01.2007",
+   "r": "",
+   "src": "Napis na grobie D 1560, wiek 53 lata",
+   "bp": "",
+   "dp": "",
+   "maiden": "",
+   "status": "Inskrypcja",
+   "grave": "Cmentarz parafialny w Wereszczynie · D 1560",
+   "link": "https://mogily.pl/wereszczyn/GierachKrzysztof_2685805"
+  }
+ },
+ "families": {
+  "f1": {
+   "parents": [
+    "andrzej",
+    "mw"
+   ],
+   "kids": [
+    "dom",
+    "stef",
+    "jan1",
+    "aug"
+   ],
+   "event": "",
+   "uncertain": [],
+   "quality": "Czterej synowie w Z32/1829. Pozostałe powiązania wymagają weryfikacji."
+  },
+  "f3": {
+   "parents": [
+    "rr"
+   ],
+   "kids": [
+    "ag"
+   ],
+   "event": "",
+   "uncertain": [],
+   "quality": ""
+  },
+  "f4": {
+   "parents": [
+    "dom",
+    "fk"
+   ],
+   "kids": [
+    "mr",
+    "pio",
+    "just",
+    "roch",
+    "af",
+    "jad",
+    "bart",
+    "mik",
+    "kr"
+   ],
+   "event": "",
+   "uncertain": [
+    "mr",
+    "pio",
+    "just",
+    "af",
+    "jad",
+    "bart",
+    "mik"
+   ],
+   "quality": "Warianty nazwiska matki. Powiązania częściowo niepewne."
+  },
+  "f8": {
+   "parents": [
+    "sr",
+    "kr"
+   ],
+   "kids": [],
+   "event": "",
+   "uncertain": [],
+   "quality": "Boguszyce, Z26/1875"
+  },
+  "f9": {
+   "parents": [
+    "roch",
+    "ag"
+   ],
+   "kids": [
+    "m46",
+    "k49",
+    "asr"
+   ],
+   "event": "19.11.1838 · Żelechlinek, M10",
+   "uncertain": [],
+   "quality": ""
+  },
+  "f10": {
+   "parents": [
+    "jc",
+    "kg"
+   ],
+   "kids": [
+    "mc"
+   ],
+   "event": "",
+   "uncertain": [],
+   "quality": ""
+  },
+  "f11": {
+   "parents": [
+    "asr",
+    "mc"
+   ],
+   "kids": [
+    "m85",
+    "st",
+    "wg",
+    "ant"
+   ],
+   "event": "04.10.1876 (?) · Żelechlinek, M14",
+   "uncertain": [],
+   "quality": "Indeks"
+  },
+  "f12": {
+   "parents": [
+    "kn",
+    "ab"
+   ],
+   "kids": [
+    "wn"
+   ],
+   "event": "",
+   "uncertain": [],
+   "quality": ""
+  },
+  "f13": {
+   "parents": [
+    "mk"
+   ],
+   "kids": [
+    "zk"
+   ],
+   "event": "",
+   "uncertain": [],
+   "quality": ""
+  },
+  "f14": {
+   "parents": [
+    "wn",
+    "zk"
+   ],
+   "kids": [
+    "an"
+   ],
+   "event": "23.02.1892 · Rawa Mazowiecka, M14",
+   "uncertain": [],
+   "quality": ""
+  },
+  "f15": {
+   "parents": [
+    "ant",
+    "an"
+   ],
+   "kids": [
+    "wac"
+   ],
+   "event": "29.01.1918 · Boguszyce, M1",
+   "uncertain": [],
+   "quality": "Ślub według aktu. Kolejność dzieci według rodziny."
+  },
+  "f17": {
+   "parents": [
+    "sew",
+    "wac"
+   ],
+   "kids": [],
+   "event": "",
+   "uncertain": [],
+   "quality": "Pierwsze małżeństwo według rodziny."
+  },
+  "f18": {
+   "parents": [
+    "wac",
+    "zof"
+   ],
+   "kids": [
+    "krz"
+   ],
+   "event": "",
+   "uncertain": [],
+   "quality": "Drugie małżeństwo według rodziny."
+  }
+ },
+ "posts": []
+}
