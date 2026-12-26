@@ -2,7 +2,7 @@
 
 Lokalna wersja robocza · 26 grudnia 2026
 
-Interaktywne drzewo, widok osoby, prywatne dokumenty, moderator i kolejka wpisów. Ten katalog zawiera kod i ilustracje. Archiwum rodzinne oraz dane kont są poza repozytorium. CNAME zachowuje docelową domenę. W tej wersji nie ma publikacji ani synchronizacji przez Internet.
+Interaktywne drzewo, widok osoby, prywatne dokumenty, moderator i kolejka wpisów. Ten katalog zawiera kod i ilustracje. Archiwum rodzinne oraz dane kont są poza repozytorium. CNAME zachowuje docelową domenę. Publiczne drzewo jest osobną wersją statyczną w gałęzi main. Wszystkie gałęzie są stale rozwinięte, a mapa pozwala zmieniać widok. Strona publiczna obsługuje kontakt e-mail. Lokalna edycja wymaga osobnej publikacji wybranych zmian.
 
 ## Jak uruchomić pustą kronikę
 
@@ -41,4 +41,4 @@ Opcjonalny OCR korzysta z tesserocr oraz plików pol.traineddata i rus.trainedda
 
 ## Granice tej wersji
 
-Wersja lokalna dla właściciela. Przed uruchomieniem publicznym trzeba osobno skonfigurować serwer z trwałym dyskiem i HTTPS, zweryfikować publikowane dane, wdrożyć kwarantannę i skanowanie załączników, ograniczenia zasobów, kopie poza hostem i testy środowiska docelowego. GitHub Pages nie wykonuje tego serwera Pythona. Pozostają także import GEDCOM, szczegółowe zgody na publikację zdjęć, niezależne cytowania przy każdym polu, automatyczna analiza aktów oraz obsługa nietypowych związków międzypokoleniowych. Motyw dwóch smoków jest współczesną ozdobą według pomysłu Drako.
+Wersja lokalna dla właściciela. Przed udostępnieniem serwera moderatora w Internecie trzeba osobno skonfigurować serwer z trwałym dyskiem i HTTPS, zweryfikować publikowane dane, wdrożyć kwarantannę i skanowanie załączników, ograniczenia zasobów, kopie poza hostem i testy środowiska docelowego. GitHub Pages nie wykonuje tego serwera Pythona. Pozostają także import GEDCOM, szczegółowe zgody na publikację zdjęć, niezależne cytowania przy każdym polu, automatyczna analiza aktów oraz obsługa nietypowych związków międzypokoleniowych. Motyw dwóch smoków jest współczesną ozdobą według pomysłu Drako.

@@ -27,7 +27,7 @@ with sync_playwright() as a:
   page.set_default_timeout(3500)
   page.on('pageerror',lambda exc:print('PAGE ERR',exc))
   page.goto(server.ORIGIN+'/',wait_until='networkidle')
-  assert page.locator('.person').count()==7
+  assert page.locator('.person').count()==7 and page.locator('.treebtn').count()==0
   print(w,'bounds',page.locator('.person').evaluate_all('(els)=>els.slice(0,5).map(e=>{let r=e.getBoundingClientRect();return [Math.round(r.x), Math.round(r.right),Math.round(r.bottom)]})'))
   page.locator('#p-wac').tap()
   assert page.locator('#panel h1').inner_text()=='Karol Testowy'
@@ -44,7 +44,7 @@ with sync_playwright() as a:
   if w<700:page.locator('#openSearch').click()
   page.locator('#query').fill('karol')
   page.locator('#results button').first.click()
-  assert page.locator('#p-wac').count()==1
+  assert page.locator('#p-wac').count()==1 and page.locator('.person').count()==7
   t=page.locator('#world').get_attribute('style')
   page.mouse.move(260,350);page.mouse.down();page.mouse.move(180,300,steps=5);page.mouse.up()
   assert page.locator('#world').get_attribute('style')!=t

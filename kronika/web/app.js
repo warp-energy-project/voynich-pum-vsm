@@ -1,4 +1,7 @@
 "use strict"
+const published=document.documentElement.dataset.site==='pages'
+const research='W trakcie badań'
+function label(p){return p.status===research?'<span class="study">'+research+'</span>':''}
 const $=id=>document.getElementById(id), values=Object.values, keys=Object.keys
 const paths={
  tree:'M9 3h6v5H9z M12 8v4M5 16v-4h14v4M2 16h6v5H2z M16 16h6v5h-6z',
@@ -18,7 +21,7 @@ const fileurl=m=>'/api/file/'+encodeURIComponent(m)
 const date=t=>new Date(t*1000).toLocaleString('pl-PL')
 const filelink=m=>'<a target="_blank" rel="noopener" href="'+fileurl(m)+'">'+esc(D.docs[m])+'</a>'
 const img=m=>/\.(jpe?g|webp|png)$/i.test(D.docs?.[m]||'')
-let D,P,F,focus,main='wac',mode='line',shown=new Set(),coords={},x=0,y=0,z=1,backAction=null,toastTimer,ignore=false
+let D,P,F,focus,main='wac',mode='all',shown=new Set(),coords={},x=0,y=0,z=1,backAction=null,toastTimer,ignore=false
 let s=$('stage'),world=$('world'),modal=$('modal'),panel=$('panel')
 document.querySelectorAll('[data-i]').forEach(b=>{if(!b.getAttribute('aria-label'))b.setAttribute('aria-label',b.textContent);b.insertAdjacentHTML('afterbegin',ic(b.dataset.i))})
 $('search').insertAdjacentHTML('afterbegin',ic('search'));$('scope').insertAdjacentHTML('beforeend',ic('down'))
@@ -31,7 +34,13 @@ async function api(path,data){
   return obj
 }
 async function load(){
-  D=await api('tree');P=D.people;F=D.families;main=P.wac?'wac':keys(P)[0]
+  if(published){
+    const response=await fetch('./drzewo.json',{cache:'no-cache'})
+    if(!response.ok)throw Error('Nie udało się otworzyć kroniki. Odśwież stronę.')
+    D=await response.json();D.admin=false
+  }else D=await api('tree')
+  P=D.people;F=D.families;main=P.wac?'wac':keys(P)[0]
+  if(published)return
   const waiting=D.posts.filter(r=>r.state==='wait').length
   $('account').innerHTML=ic(D.admin?'edit':'lock')+(waiting?'<b>'+waiting+'</b>':'')
   $('account').classList.toggle('active',D.admin)
@@ -45,11 +54,10 @@ const partners=k=>unions(k).flatMap(f=>f.parents.filter(i=>i!==k))
 const comments=k=>D.posts.filter(p=>p.pid===k&&p.state==='ok')
 const names=arr=>arr.map(i=>P[i]?.name).join(' i ')
 function line(k=main){
-  mode='line';focus=k;shown=new Set()
-  if(k){for(const i of [k,...parents(k),...partners(k),...children(k)])shown.add(i)
-    if(!parents(k).length&&!children(k).length&&!partners(k).length)for(const i of parentFamily(k)?.kids||[])shown.add(i)
-  }
-  render();centerInitial()
+  focus=k;mode='all'
+  render()
+  if(k===main)centerInitial()
+  else if(coords[k])center(k)
 }
 function frame(p){
   function yr(a){const years=a?.match(/\d{4}/g);if(!years)return '–'
@@ -61,30 +69,34 @@ function frame(p){
 function node(k){
   const p=P[k],nc=comments(k).filter(r=>r.id>Number(localStorage.getItem('seen.'+k)||0)).length
   const lt=(t,d,pl)=>d||pl?'<span class="line"><b>'+t+'</b><span>'+[d,pl].filter(Boolean).map(esc).join(' · ')+'</span></span>':''
-  return '<button class="person '+(k===focus?'selected':'')+'" id="p-'+k+'" data-do="show" data-v="'+k+'">'+frame(p)+'<span class="name">'+esc(p.name)+'</span>'+(p.maiden?'<span class="maiden">z d. '+esc(p.maiden)+'</span>':'')+lt('✳',p.b,p.bp)+lt('†',p.d,p.dp)+(p.christ&&!p.b?lt('◇','chrz. '+p.christ,''):'')+(p.r?'<span class="line place">'+ic('pin')+esc(p.r)+'</span>':'')+(nc?'<span class="badge">Nowe wpisy · '+nc+'</span>':'')+'</button>'
+  return '<button class="person '+(k===focus?'selected':'')+'" id="p-'+k+'" data-do="show" data-v="'+k+'">'+frame(p)+'<span class="name">'+esc(p.name)+'</span>'+(p.maiden?'<span class="maiden">z d. '+esc(p.maiden)+'</span>':'')+lt('✳',p.b,p.bp)+lt('†',p.d,p.dp)+(p.christ&&!p.b?lt('◇','chrz. '+p.christ,''):'')+(p.r?'<span class="line place">'+ic('pin')+esc(p.r)+'</span>':'')+label(p)+(nc?'<span class="badge">Nowe wpisy · '+nc+'</span>':'')+'</button>'
 }
 function render(){
-  shown=new Set([...shown].filter(k=>P[k]))
-  let visible=Object.fromEntries([...shown].map(k=>[k,P[k]]))
-  let fs={}
-  for(const [i,f] of Object.entries(F)){
-    const parents=f.parents.filter(a=>shown.has(a)),kids=f.kids.filter(a=>shown.has(a))
-    if(parents.length+kids.length>=2)fs[i]={...f,parents,kids}
-  }
+  shown=new Set(keys(P))
+  const visible=P,fs=F
   $('nodes').innerHTML=[...shown].map(node).join('')
   const narrow=innerWidth<710
-  const w=k=>!narrow?342:parents(focus).includes(k)?217:158
+  const nodeWidth=k=>!narrow?342:parents(focus).includes(k)?217:158
   for(const i of shown){
-    let el=$('p-'+i);el.style.width=w(i)-(narrow?10:36)+'px'
+    let el=$('p-'+i);el.style.width=nodeWidth(i)-(narrow?10:36)+'px'
     el.classList.toggle('topPair',parents(focus).includes(i))
   }
-  let {pos,levels}=layout(visible,fs,focus,k=>{let el=$('p-'+k);return {w:w(k),h:el.offsetHeight}})
+  let {pos,levels}=layout(visible,fs,focus,k=>{let el=$('p-'+k);return {w:nodeWidth(k),h:el.offsetHeight}})
   coords=pos
-  let edges='',extra=''
+  let edges=''
   const path=(d,cl='')=>edges+='<path class="'+cl+'" d="'+d+'"/>'
   const ring=(a,b)=>{edges+='<g stroke-width="2"><circle cx="'+(a-5)+'" cy="'+b+'" r="8"/><circle cx="'+(a+5)+'" cy="'+b+'" r="8"/></g>'}
-  function tool(k,a,b,label,dir,act){
-    extra+='<button class="treebtn" style="left:'+a+'px;top:'+b+'px" data-do="'+act+'" data-v="'+k+'" title="'+esc(label+' · '+P[k].name)+'">'+ic(dir)+esc(label)+'</button>'
+  // Wspólna wysokość linii nie może łączyć dzieci dwóch różnych par.
+  const tracks={}, byLevel={}
+  for(const [id,f] of Object.entries(fs)){
+    if(!f.kids.length)continue
+    const xx=f.parents.map(k=>pos[k].x),mid=xx.reduce((a,b)=>a+b,0)/(xx.length||1)
+    const span=[mid,...f.kids.map(k=>pos[k].x)]
+    const l=Math.min(...span),r=Math.max(...span),t=pos[f.kids[0]].level
+    const bands=byLevel[t]??=[]
+    let j=bands.findIndex(band=>band.every(([a,b])=>l>b+10||r<a-10))
+    if(j===-1){j=bands.length;bands.push([])}
+    bands[j].push([l,r]);tracks[id]=j
   }
   for(const [key,f] of Object.entries(fs)){
     const [u,v]=f.parents.map(k=>pos[k]);if(!u){
@@ -103,7 +115,7 @@ function render(){
       else {const pad=narrow?(u.w===217?66:54):84;path('M'+(l+pad)+' '+b+'H'+(a-13)+'M'+(a+13)+' '+b+'H'+(r-pad));ring(a,b)}
     }else start=u.y+u.h+5
     if(f.kids.length){
-      let kids=f.kids.map(k=>pos[k]),yy=Math.min(...kids.map(c=>c.y))-45
+      let kids=f.kids.map(k=>pos[k]),yy=Math.min(...kids.map(c=>c.y))-45+Math.min(27,tracks[key]*13)
       if(gap){start=u.y+u.h+12}
       path('M'+a+' '+start+'V'+yy)
       let left=Math.min(a,...kids.map(c=>c.x)),right=Math.max(a,...kids.map(c=>c.x))
@@ -117,50 +129,62 @@ function render(){
   }
   for(const [k,c] of Object.entries(pos)){
     const el=$('p-'+k);el.style.left=c.x-(c.w-(narrow?10:36))/2+'px';el.style.top=c.y+'px'
-    const needs=parents(k).filter(i=>!shown.has(i))
-    if(needs.length){tool(k,c.x,c.y-28,'Przodkowie','up','up')}
-    const more=[...children(k),...partners(k)].filter(i=>!shown.has(i))
-    if(more.length)tool(k,c.x,c.y+c.h+24,'Gałąź +'+more.length,'down','expand')
-    else if(children(k).length&&mode!=='line')tool(k,c.x,c.y+c.h+24,'Zwiń','up','collapse')
   }
-  $('edges').innerHTML=edges;$('nodes').insertAdjacentHTML('beforeend',extra)
-  $('count').textContent=keys(P).length+' os.  ·  '+layout(P,F,main).levels+' pokoleń'
-  $('scope').querySelector('span').textContent=mode==='all'?'Całe drzewo':mode==='line'&&focus===main?'Linia główna':'Wybrana gałąź'
+  $('edges').innerHTML=edges
+  $('count').textContent=keys(P).length+' os. · '+levels+' pokoleń'
+  $('scope').querySelector('span').textContent='Całe drzewo'
+  const map=$('mini'),a=values(coords)
+  if(!a.length){map.replaceChildren();$('map').hidden=true;return}
+  const lines=edges.replaceAll('stroke-width="2"','')
+  const [l,t,w,h]=bounds()
+  map.setAttribute('viewBox',[l,t,w,h].join(' '))
+  const dot=Math.max(33,w/146)
+  map.innerHTML='<g fill="none" stroke="#937c50" stroke-width="'+(dot*.41)+'">'+lines+'</g>'+Object.entries(coords).map(([k,v])=>'<circle cx="'+v.x+'" cy="'+(v.y+v.w*.27)+'" r="'+dot+'" fill="'+(k===focus?'#ffecb1':'#cda96b')+'"/>').join('')+'<rect id="zone" vector-effect="non-scaling-stroke" fill="#d2bb6e30" stroke="#ffe5a8" stroke-width="1.3" rx="8"/>'
 }
-function transform(){world.style.transform='translate('+x+'px,'+y+'px) scale('+z+')';$('zoom').textContent=Math.round(z*100)+'%'}
+function bounds(){
+  const a=values(coords)
+  const l=Math.min(...a.map(v=>v.x-v.w/2)),r=Math.max(...a.map(v=>v.x+v.w/2)),
+        t=Math.min(...a.map(v=>v.y))-30,b=Math.max(...a.map(v=>v.y+v.h))+30
+  return [l,t,r-l,b-t]
+}
+function transform(){
+  world.style.transform='translate('+x+'px,'+y+'px) scale('+z+')'
+  $('zoom').textContent=Math.round(z*100)+'%'
+  const v=$('zone')
+  if(!v)return
+  $('map').hidden=mode==='fit'
+  for(const [a,b] of Object.entries({x:-x/z,y:-y/z,width:s.clientWidth/z,height:s.clientHeight/z}))v.setAttribute(a,b)
+}
+$('map').onclick=e=>{
+  if(!e.detail)return fit()
+  const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform($('mini').getScreenCTM().inverse())
+  const nearest=keys(coords).sort((a,b)=>dist(a)-dist(b))[0]
+  function dist(i){return Math.hypot(coords[i].x-pt.x,coords[i].y+70-pt.y)}
+  if(nearest)center(nearest)
+}
 function centerInitial(){
   if(!coords[focus])return
   const c=coords[focus],mobile=s.clientWidth<710
-  const h=Math.max(...values(coords).filter(v=>v.level<=c.level).map(v=>v.y+v.h))
-  z=Math.min(1.14,(s.clientHeight-(mobile?143:130))/(h+40),mobile?s.clientWidth/(partners(focus).length>1?477:445):s.clientWidth/1020)
-  z=Math.max(.55,z);x=s.clientWidth/2-c.x*z
-  y=Math.max(mobile?98:58,(s.clientHeight-h*z)/2-(mobile?13:0));transform()
+  const group=[c,...partners(focus).map(i=>coords[i]),...parents(focus).map(i=>coords[i])]
+  const top=Math.min(...group.map(q=>q.y)),bottom=Math.max(...group.map(q=>q.y+q.h))
+  const available=s.clientHeight-(mobile?150:122)
+  z=Math.max(.48,Math.min(1.06,available/(bottom-top),mobile?s.clientWidth/478:s.clientWidth/1160))
+  x=s.clientWidth/2-c.x*z
+  y=(s.clientHeight-(bottom-top)*z)/2-top*z+(mobile?0:-19)
+  mode='all';transform()
 }
-function center(k){const c=coords[k];if(!c)return;z=Math.min(1,s.clientWidth/340);x=s.clientWidth/2-c.x*z;y=s.clientHeight/2-(c.y+c.h/2)*z;transform()}
+function center(k){
+  const c=coords[k];if(!c)return
+  z=Math.min(1,s.clientWidth/340);x=s.clientWidth/2-c.x*z;y=s.clientHeight/2-(c.y+c.h/2)*z;mode='all';transform()
+}
 function fit(){
-  const a=values(coords);if(!a.length)return
-  let l=Math.min(...a.map(v=>v.x))-170,r=Math.max(...a.map(v=>v.x))+170,
-      t=Math.min(...a.map(v=>v.y))-55,b=Math.max(...a.map(v=>v.y+v.h))+55
-  z=Math.min(1.2,(s.clientWidth-18)/(r-l),(s.clientHeight-140)/(b-t))
-  x=s.clientWidth/2-(r+l)/2*z;y=s.clientHeight/2-(t+b)/2*z;transform()
+  if(!keys(coords).length)return
+  const [l,t,w,h]=bounds()
+  z=Math.min(1.2,(s.clientWidth-20)/w,(s.clientHeight-166)/h)
+  x=s.clientWidth/2-(l+w/2)*z;y=s.clientHeight/2-(t+h/2)*z;mode='fit';transform()
 }
 function zoom(n,a=s.clientWidth/2,b=s.clientHeight/2){
-  let zz=Math.min(3,Math.max(.01,n));x=a-(a-x)*zz/z;y=b-(b-y)*zz/z;z=zz;transform()
-}
-function changeBranch(k,act){
-  const was=coords[k];mode='custom'
-  if(act==='up')parents(k).forEach(i=>shown.add(i))
-  if(act==='expand')[...partners(k),...children(k)].forEach(i=>shown.add(i))
-  if(act==='collapse'){
-    const q=[...children(k)],gone=new Set(q)
-    for(let i of q)for(let j of [...partners(i),...children(i)])if(!gone.has(j)&&j!==k){gone.add(j);q.push(j)}
-    for(let i of gone)shown.delete(i)
-  }
-  focus=k;render()
-  x+=(was.x-coords[k].x)*z;y+=(was.y-coords[k].y)*z
-  if(act==='up')y+=Math.max(0,78-y-Math.min(...parents(k).map(j=>coords[j].y))*z)
-  if(act==='expand')center(k)
-  transform()
+  let zz=Math.min(3,Math.max(.01,n));x=a-(a-x)*zz/z;y=b-(b-y)*zz/z;z=zz;mode='all';transform()
 }
 const points=new Map()
 let dragStart
@@ -181,7 +205,7 @@ s.addEventListener('wheel',e=>{e.preventDefault();zoom(z*Math.exp(-e.deltaY*.001
 $('plus').onclick=()=>zoom(z*1.24);$('minus').onclick=()=>zoom(z/1.24);$('zoom').onclick=()=>zoom(1);$('fit').onclick=fit
 $('home').onclick=$('target').onclick=$('logo').onclick=()=>line()
 let lastWidth=innerWidth
-window.addEventListener('resize',()=>{if(lastWidth!==innerWidth){x+=(innerWidth-lastWidth)/2;lastWidth=innerWidth;if(focus){render();if(mode==='line')centerInitial();else center(focus)}}})
+window.addEventListener('resize',()=>{if(lastWidth!==innerWidth){x+=(innerWidth-lastWidth)/2;lastWidth=innerWidth;if(focus){render();if(mode==='fit')fit();else if(focus===main)centerInitial();else center(focus)}}})
 s.onkeydown=e=>{if(e.key.startsWith('Arrow')){e.preventDefault();x+=e.key==='ArrowLeft'?72:e.key==='ArrowRight'?-72:0;y+=e.key==='ArrowUp'?72:e.key==='ArrowDown'?-72:0;transform()}}
 
 function openPanel(label,html,back=null){
@@ -195,7 +219,7 @@ function result(k,sub,act='show'){
 }
 function find(q){
   const terms=norm(q).split(/\s+/)
-  return keys(P).filter(i=>{let v=P[i];const str=norm([v.name,v.alias,v.maiden,v.b,v.d,v.bp,v.r,v.dp].join(' '));return terms.every(t=>str.includes(t))}).sort((a,b)=>P[a].name.localeCompare(P[b].name,'pl'))
+  return keys(P).filter(i=>{let v=P[i];const str=norm([v.name,v.alias,v.maiden,v.b,v.d,v.bp,v.r,v.dp,v.status].join(' '));return terms.every(t=>str.includes(t))}).sort((a,b)=>P[a].name.localeCompare(P[b].name,'pl'))
 }
 function search(){
   let q=$('query').value,ks=find(q)
@@ -217,9 +241,16 @@ function listing(arch=false){
 }
 $('persons').onclick=()=>listing();$('archive').onclick=()=>listing(true)
 $('scope').onclick=()=>openPanel('Widok drzewa',[
-  ['start','Linia główna','Wróć do rodziny Wacława.'],['all','Całe drzewo','Rozwiń wszystkie dostępne gałęzie.'],['people','Osoby','Znajdź osobę i skup na niej drzewo.'],['archive','Źródła','Przejrzyj opisy metryk i dokumentów.'],['contact','Napisz do moderatora','Przekaż rodzinną wiadomość lub skan.']
+  ['start','Rodzina Wacława','Przesuń widok do Wacława i jego rodziców.'],['all','Dopasuj do ekranu','Obejrzyj wszystkie pokolenia w mniejszej skali.'],['people','Osoby','Znajdź osobę i skup na niej drzewo.'],['archive','Źródła','Przejrzyj opisy metryk i dokumentów.'],['contact','Napisz do moderatora','Przekaż rodzinną wiadomość lub skan.']
 ].map(([a,n,t])=>'<button class="item" data-do="'+a+'"><span>'+n+'<small>'+t+'</small></span>'+ic('right')+'</button>').join(''))
-$('help').onclick=()=>openPanel('Jak czytać drzewo?','<p>Przesuń drzewo myszą lub palcem. Zmieniaj skalę kółkiem, dwoma palcami albo przyciskami u dołu.</p><p>Wybierz medalion lub imię, żeby otworzyć profil. Przycisk „Przodkowie” odsłania wcześniejsze pokolenie. Z menu widoku możesz rozwinąć całe drzewo albo znaleźć osobę.</p><p>✳ &nbsp; Urodzenie<br>† &nbsp; Śmierć<br>◇ &nbsp; Chrzest<br>~ &nbsp; Rok przybliżony<br>‹ &nbsp; Przed podanym rokiem<br>— &nbsp; Brak danych</p><p>Obrączki łączą parę. Przerywana gałąź wskazuje niepewne przypisanie. Grób i miejsce zgonu opisujemy osobno.</p><p class="fine">Motyw dwóch smoków i orlich piór jest autorskim pomysłem Drako. Złota rama i dęby są współczesnymi ilustracjami. Portrety pochodzą z rodzinnego archiwum.</p>'+btn('Kontakt z moderatorem','contact','','primary','mail'))
+$('help').onclick=()=>openPanel('Jak czytać drzewo?','<p>Przesuń drzewo myszą lub palcem. Zmieniaj skalę kółkiem, dwoma palcami albo przyciskami u dołu.</p><p>Wybierz medalion lub imię, żeby otworzyć profil. Wszystkie gałęzie są stale widoczne. Miniatura pokazuje całe drzewo. Dotknij jej, by przenieść widok. Przycisk z czterema narożnikami dopasowuje drzewo do ekranu.</p><p>✳ &nbsp; Urodzenie<br>† &nbsp; Śmierć<br>◇ &nbsp; Chrzest<br>~ &nbsp; Rok przybliżony<br>‹ &nbsp; Przed podanym rokiem<br>— &nbsp; Brak danych</p><p>Obrączki łączą parę. Przerywana gałąź wskazuje niepewne przypisanie. Grób i miejsce zgonu opisujemy osobno.</p><p class="fine">Motyw dwóch smoków i orlich piór jest autorskim pomysłem Drako. Złota rama i dęby są współczesnymi ilustracjami. Portrety pochodzą z rodzinnego archiwum.</p>'+btn('Kontakt z moderatorem','contact','','primary','mail'))
+const email='tomasz.grab37@gmail.com'
+function mailBox(k=''){
+  const who=k?P[k].name+(P[k].maiden?' z d. '+P[k].maiden:''):''
+  const topic='Kronika Gierachów'+(who?' — '+who:'')
+  const href='mailto:'+email+'?subject='+encodeURIComponent(topic)
+  return '<aside class="letter"><h3>Kontakt z moderatorem</h3><p>'+(k?'Masz zdjęcie, dokument lub wspomnienie o tej osobie?':'Chcesz coś uzupełnić lub podzielić się rodzinnym wspomnieniem?')+'</p><strong>Tomasz</strong><a class="addr" href="'+esc(href)+'">'+email+'</a>'+row('<a class="primary write" href="'+esc(href)+'">'+ic('mail')+'Napisz do mnie</a>',btn('Kopiuj adres','mailcopy'))+'<small>Wiadomość otworzy się w aplikacji pocztowej. Zdjęcia i skany możesz dołączyć przed wysłaniem.</small></aside>'
+}
 function field(label,k,v='',kind='text',more=''){
   return '<label>'+esc(label)+(kind==='textarea'?'<textarea name="'+k+'" '+more+'>'+esc(v)+'</textarea>':'<input name="'+k+'" type="'+kind+'" value="'+esc(v)+'" '+more+'>')+'</label>'
 }
@@ -234,7 +265,7 @@ function bindpost(){
       await api('submit',fd);form.innerHTML='<p>Dziękujemy. Wiadomość czeka na sprawdzenie przez moderatora.</p>';if(D.admin)await load()})
   }
 }
-function contact(){openPanel('Kontakt z moderatorem',postform(''));bindpost()}
+function contact(){openPanel('Napisz do mnie',mailBox()+'<h2>Wiadomość lokalna</h2>'+postform(''));bindpost()}
 $('contact').onclick=contact
 function profile(k,source=false,back=null){
   const p=P[k];if(!p)return
@@ -245,14 +276,14 @@ function profile(k,source=false,back=null){
   const docs=(p.files||[]).map(m=>'<div class="item">'+(img(m)?'<img class="thumb" src="'+fileurl(m)+'" alt="">':ic('book'))+filelink(m)+'</div>').join('')
   const post=comments(k);if(post.length){localStorage.setItem('seen.'+k,Math.max(...post.map(p=>p.id)));$('p-'+k)?.querySelector('.badge')?.remove()}
   openPanel('','<div class="center">'+frame(p)+'<h1>'+esc(p.name)+'</h1>'+(p.maiden?'<span class="maiden">z domu '+esc(p.maiden)+'</span>':'')+
-    row(btn('Pokaż w drzewie','locate',k,'secondary','target'),D.admin?btn('Edytuj','edit',k,'secondary','edit'):'')+'</div>'+
+    label(p)+row(btn('Pokaż w drzewie','locate',k,'secondary','target'),D.admin?btn('Edytuj','edit',k,'secondary','edit'):'')+'</div>'+
     (D.admin?row(btn('Dodaj członka rodziny','add',k,'primary','plus'),btn('Dodaj osobę z aktu','act',k)):'')+
     '<dl>'+fact('Urodzenie',p.b,p.bp)+fact('Chrzest',p.christ)+fact('Śmierć',p.d,p.dp)+fact('Pochówek',p.grave)+fact('Miejsca życia',p.r)+fact('Zawód',p.job)+fact('Inne zapisy',p.alias)+'</dl>'+
     (p.bio?'<h2>Historia</h2><p>'+esc(p.bio)+'</p>':'')+(p.mil?'<h2>Służba wojskowa</h2><p>'+esc(p.mil)+'</p>':'')+
     '<details '+(source?'':'open')+'><summary>Rodzina</summary><br>'+relatives('Rodzice',parents(k))+(par?.quality?'<p class="fine">'+esc(par.quality)+'</p>':'')+family.map((f,j)=>'<section>'+relatives(family.length>1?'Związek '+(j+1):'Małżeństwo',f.parents.filter(i=>i!==k))+'<p class="fine">'+esc([f.event,f.quality].filter(Boolean).join(' · '))+'</p>'+relatives('Dzieci',f.kids)+'</section>').join('')+relatives('Rodzeństwo, także przyrodnie',siblings)+'</details>'+
     '<details open id="sources"><summary>Źródła i zapisy</summary><p class="cap">'+esc(p.status)+'</p><p>'+esc(p.src||'Źródło do uzupełnienia')+'</p>'+(/^https?:\/\//i.test(p.link)?'<a href="'+esc(p.link)+'" target="_blank" rel="noopener noreferrer">Otwórz źródło ↗</a>':'')+docs+
     (p.note?'<article><h3>Prywatne notatki</h3><p>'+esc(p.note)+'</p></article>':'')+'</details>'+
-    '<h2>Wspomnienia · '+post.length+'</h2>'+post.map(r=>'<article><strong>'+esc(r.author)+'</strong> <time>'+date(r.t)+'</time><p>'+esc(r.message)+'</p></article>').join('')+
+    mailBox(k)+'<h2>Wspomnienia · '+post.length+'</h2>'+post.map(r=>'<article><strong>'+esc(r.author)+'</strong> <time>'+date(r.t)+'</time><p>'+esc(r.message)+'</p></article>').join('')+
     '<details><summary>Dodaj wspomnienie lub poprawkę</summary>'+postform(k)+'</details>',back)
   panel.dataset.person=k;bindpost();if(source)$('sources').scrollIntoView()
 }
@@ -290,7 +321,7 @@ function manage(k,edit=false,act=false){
   openPanel(edit?'Edycja profilu':act?'Dodaj osobę z aktu':'Dodaj członka rodziny','<form id="editor">'+doc+(k&&!edit?'<h2>'+esc(P[k].name)+'</h2>'+select('Kim będzie nowa osoba?','relation',rels)+
   '<div id="pair">'+select('Wybierz rodzinę dziecka','pair',[['','Tylko wskazany rodzic'],...links.filter(([i,v])=>v.parents.includes(k)&&v.parents.length===2).map(([i,v])=>[i,names(v.parents)])])+'</div><div id="marriage" hidden>'+field('Data i miejsce ślubu','event')+'</div>':'')+
   field(labels.name,'name',p.name,'text','required maxlength="120"')+'<div class="two">'+select('Płeć','sex',[['','Nieustalona'],['F','Kobieta'],['M','Mężczyzna']],p.sex)+['maiden','b','bp','d','dp','r','grave','christ','alias'].map(a=>field(labels[a],a,p[a])).join('')+'</div>'+
-  select('Pochodzenie informacji','status',['Nieustalone','Odpis aktu','Dokument','Inskrypcja','Relacja rodzinna','Hipoteza','Indeks','Różne źródła','Sprzeczne'].map(s=>[s,s]),p.status)+field(labels.src,'src',p.src,'textarea')+field(labels.note,'note',p.note,'textarea')+
+  select('Pochodzenie informacji','status',[research,'Nieustalone','Odpis aktu','Dokument','Inskrypcja','Relacja rodzinna','Hipoteza','Indeks','Różne źródła','Sprzeczne'].map(s=>[s,s]),p.status)+field(labels.src,'src',p.src,'textarea')+field(labels.note,'note',p.note,'textarea')+
   '<details><summary>Historia i źródła</summary>'+['job','bio','mil','link'].map(a=>field(labels[a],a,p[a],a==='link'?'url':a==='job'?'text':'textarea')).join('')+'</details>'+
   (edit?'<details><summary>Popraw relacje</summary><p class="fine">Zmiana rodziców dotyczy wszystkich dzieci danej pary. Puste pole odłącza osobę od grupy.</p>'+links.map(([i,v])=>'<article><h3>'+esc(names(v.parents)||'Rodzeństwo')+'</h3>'+selectPerson('Rodzic 1',i+'a',v.parents[0])+selectPerson('Rodzic 2',i+'b',v.parents[1])+field('Ślub',i+'e',v.event)+field('Źródło relacji',i+'q',v.quality)+v.kids.map((c,n)=>selectPerson('Dziecko '+(n+1),i+'k'+n,c)).join('')+'</article>').join('')+'</details>':'')+
   (act?'':fileInput)+'<label><input type="checkbox" name="cover"> Użyj nowego zdjęcia jako portretu</label>'+
@@ -357,13 +388,21 @@ async function remove(k,into){
   await saveGraph(g,(into?'Scalenie · ':'Usunięcie · ')+P[k].name,into||main,into?{merge:[k,into]}:{})
 }
 async function run(act,k){
+  if(act==='mailcopy'){
+    const button=panel.querySelector('[data-do=mailcopy]')
+    try{await navigator.clipboard.writeText(email);button.textContent='Skopiowano'}
+    catch{
+      const range=document.createRange();range.selectNodeContents(panel.querySelector('.addr'))
+      const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range)
+      button.textContent='Zaznaczono adres'
+    }
+  }
   if(act==='close')modal.close()
   if(act==='back')backAction?.()
   if(act==='show'||act==='source')profile(k,act==='source',act==='source'?()=>listing(true):null)
   if(act==='relative'){let prev=panel.dataset.person;profile(k,false,()=>profile(prev))}
-  if(['up','expand','collapse'].includes(act))changeBranch(k,act)
   if(act==='locate'||act==='start'){modal.close();line(k||main)}
-  if(act==='all'){modal.close();shown=new Set(keys(P));mode='all';focus=main;render();fit()}
+  if(act==='all'){modal.close();fit()}
   if(act==='people')listing()
   if(act==='archive')listing(true)
   if(act==='contact')contact()
@@ -385,11 +424,15 @@ document.addEventListener('click',e=>{
   if(b&&!(ignore&&s.contains(b))){if(b.closest('#search'))hideSearch();run(b.dataset.do,b.dataset.v||'').catch(error)}
 })
 async function start(){
-  if(location.hash.startsWith('#start=')){
+  if(!published&&location.hash.startsWith('#start=')){
     const code=location.hash.slice(7);history.replaceState(null,'','/')
     try{await api('login',{code})}catch(e){notice(e.message)}
   }
   await load();line()
+  if(location.hash.startsWith('#osoba-')){
+    const k=location.hash.slice(7)
+    if(Object.hasOwn(P,k)){line(k);profile(k)}
+  }
   if(!main)notice(D.admin?'Otwórz panel moderatora, aby dodać osobę.':'Kronika nie ma jeszcze publicznych wpisów.')
 }
 start().catch(error)

@@ -23,6 +23,59 @@ function layout(people, families, focus, measure=()=>({w:324,h:290})) {
   const queue=groups.filter(g=>!g.up.size)
   for(const g of groups)g.deg=g.up.size
   for(const g of queue)for(const c of g.down){c.level=Math.max(c.level,g.level+1);if(!--c.deg)queue.push(c)}
+  // Krótkie linie wyrównujemy względem wspólnego potomka.
+  // Także przy niespójnych odległościach pokoleń zachowaj porządek rodzic–dziecko.
+  for(const start of groups){
+    if(start.placed)continue
+    const cluster=[start]
+    start.placed=true;start.depth=0
+    let ok=true,lo=0
+    for(const g of cluster)for(const [near,d] of [[g.up,-1],[g.down,1]]){
+      for(const other of near){
+        const next=g.depth+d
+        if(other.placed){if(other.depth!==next)ok=false;continue}
+        other.placed=true;other.depth=next;lo=Math.min(lo,next);cluster.push(other)
+      }
+    }
+    if(ok)for(const g of cluster)g.level=g.depth-lo
+  }
+  for(const g of groups)g.next=new Set()
+  for(const f of fs)for(let j=1;j<f.kids.length;j++){
+    const a=group[f.kids[j-1]], b=group[f.kids[j]]
+    if(a!==b && a.level===b.level)a.next.add(b)
+  }
+  // Zachowaj odrębne, uporządkowane pasma dzieci kolejnych par.
+  const origins=new Map(), desc=new Map()
+  for(const f of fs){
+    if(!f.parents.length||!f.kids.length)continue
+    const block=group[f.parents[0]]
+    if(!desc.has(block))desc.set(block,[])
+    desc.get(block).push(f)
+    for(const child of f.kids)origins.set(child,block)
+  }
+  for(const [block,sets] of desc){
+    sets.sort((a,b)=>a.parents.reduce((v,k)=>v+pos[k].dx,0)/a.parents.length-b.parents.reduce((v,k)=>v+pos[k].dx,0)/b.parents.length)
+    for(let i=1;i<sets.length;i++){
+      const g=group[sets[i-1].kids.at(-1)],h=group[sets[i].kids[0]]
+      if(g!==h&&g.level===h.level)g.next.add(h)
+    }
+  }
+  for(const g of groups){
+    const parents=g.list.map(k=>origins.get(k)).filter(Boolean)
+    for(let j=1;j<parents.length;j++)if(parents[j-1]!==parents[j]&&parents[j-1].level===parents[j].level)parents[j-1].next.add(parents[j])
+  }
+  function orderRow(row){
+    const left=new Set(row)
+    for(const g of row)g.incoming=0
+    for(const g of row)for(const q of g.next)q.incoming++
+    const free=row.filter(g=>!g.incoming), ordered=[]
+    while(free.length){
+      free.sort((a,b)=>b.dest-a.dest)
+      const g=free.pop();ordered.push(g);left.delete(g)
+      for(const q of g.next)if(!--q.incoming)free.push(q)
+    }
+    row.splice(0,row.length,...ordered,...left)
+  }
   const levels=[]
   for(const g of groups)(levels[g.level]??=[]).push(g)
   let y=0
@@ -37,7 +90,7 @@ function layout(people, families, focus, measure=()=>({w:324,h:290})) {
     y+=h+91
   }
   // Cel przesunięcia wyznaczamy na podstawie osoby, a nie środka wieloosobowej grupy.
-  for(let it=0;it<8;it++){
+  for(let it=0;it<13;it++){
     const upwards=it%2===0
     for(let i=0;i<levels.length;i++){
       let row=levels[upwards?levels.length-1-i:i]
@@ -48,14 +101,24 @@ function layout(people, families, focus, measure=()=>({w:324,h:290})) {
         const a=group[f.parents[0]], dx=mean(f.parents.map(k=>pos[k].dx))
         if(upwards){
           if(a.level!==row[0].level)continue
-          const middle=f.kids.includes(focus)&&f.kids.length===1?[focus]:f.kids
+          const middle=f.kids
           a.aim.push(mean(middle.map(k=>group[k].x+pos[k].dx))-dx)
         }else{
-          f.kids.forEach((k,j)=>{if(group[k].level===row[0].level)group[k].aim.push(a.x+dx-pos[k].dx+(j-(f.kids.length-1)/2)*330)})
+          const widths=f.kids.map(k=>group[k].w)
+          let span=-widths.reduce((x,y)=>x+y,0)/2
+          f.kids.forEach((k,j)=>{
+            const g=group[k]
+            if(g.level===row[0].level){
+              const desired=a.x+dx+span+widths[j]/2
+              g.aim.push(f.kids.length===1?desired-pos[k].dx:desired)
+
+            }
+            span+=widths[j]
+          })
         }
       }
       for(const g of row)g.dest=g.aim.length?mean(g.aim):g.x
-      row.sort((a,b)=>a.dest-b.dest)
+      orderRow(row)
       // Regresja izotoniczna na środkach bloków po odjęciu ich szerokości.
       const runs=[];let x=0
       for(const g of row){
