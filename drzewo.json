@@ -12,8 +12,29 @@
    "status": "Odpis aktu",
    "alias": "Gerach",
    "job": "Gospodarz",
-   "bio": "Jego śmierć zgłosili Dominik z Zielonego i Jan z Czerwonki. W akcie wymieniono czterech synów. Rok urodzenia oszacowano z wieku 90 lat.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1829&kt=3&plik=024-034.jpg"
+   "bio": "W akcie zapisano „Andrzej Gerach”. Zmarł jako wdowiec 30 marca 1829 r. o 23.00 w Czerwonce. Zgon zgłosili 1 kwietnia jego synowie, Dominik z Zielonej i Jan z Czerwonki. Podali wiek 90 lat. Nie znamy miejsca urodzenia ani imion rodziców Andrzeja.",
+   "a": "~1739",
+   "z": "1829",
+   "village": "Czerwonka",
+   "yr": 1739,
+   "last": 1829,
+   "places": [
+    "Czerwonka"
+   ],
+   "sources": [
+    [
+     "Żelechlinek · Z32 / 1829",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=3&op=pg&plik=024-034.jpg&sy=1829"
+    ],
+    [
+     "Żelechlinek · zapowiedzi 9 / 1812",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=4&op=pg&plik=009-010.jpg&sy=1812"
+    ],
+    [
+     "Żelechlinek · M10 / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=2&op=pg&plik=009-010.jpg&sy=1821"
+    ]
+   ]
   },
   "mw": {
    "name": "Marianna Włodarczyk",
@@ -27,7 +48,25 @@
    "status": "Odpis aktu",
    "alias": "Gerachowa",
    "bio": "W akcie zgonu podano wiek 76 lat. Nazwisko rodowe wymienia również akt ślubu Jana.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1826&kt=3&plik=007-016.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1826&kt=3&plik=007-016.jpg",
+   "a": "~1750",
+   "z": "1826",
+   "village": "Czerwonka",
+   "yr": 1750,
+   "last": 1826,
+   "places": [
+    "Czerwonka"
+   ],
+   "sources": [
+    [
+     "Żelechlinek · zapowiedzi 9 / 1812",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=4&op=pg&plik=009-010.jpg&sy=1812"
+    ],
+    [
+     "Żelechlinek · M10 / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=2&op=pg&plik=009-010.jpg&sy=1821"
+    ]
+   ]
   },
   "dom": {
    "name": "Dominik Gierach",
@@ -42,8 +81,23 @@
    "christ": "01.08.1785 · Czerwonka",
    "job": "Rolnik, gospodarz",
    "alias": "Gerach, Gierasiak",
-   "bio": "W lutym 1811 roku mieszkał już w Zielonem. Metryki dzieci z lat 1817–1824 wskazują dom nr 2. W styczniu 1847 małżonkowie nadal prowadzili gospodarstwo. Ich zgonów nie datowano dokładnie.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1811&kt=1&plik=06-08.jpg"
+   "bio": "W lutym 1811 roku mieszkał już w Zielonem. Metryki dzieci z lat 1817–1824 wskazują dom nr 2. W styczniu 1847 małżonkowie nadal prowadzili gospodarstwo. Ich zgonów nie datowano dokładnie. W 1829 r. zgłosił razem z bratem Janem śmierć ojca. W drzewie jest dziewięcioro możliwych dzieci tej pary. Przy siedmiorgu przypisanie do tej samej matki wymaga dalszych badań.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1811&kt=1&plik=06-08.jpg",
+   "a": "chrz. 1785",
+   "z": "1847–75",
+   "village": "Zielone",
+   "yr": 1785,
+   "last": 1847,
+   "places": [
+    "Zielone",
+    "Czerwonka"
+   ],
+   "sources": [
+    [
+     "Żelechlinek · Z32 / 1829",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=3&op=pg&plik=024-034.jpg&sy=1829"
+    ]
+   ]
   },
   "fk": {
    "name": "Franciszka Klimczak",
@@ -56,31 +110,106 @@
    "maiden": "",
    "status": "Odpis aktu",
    "alias": "Feliksiak, Felixiak, Klimek",
-   "bio": "W aktach dzieci występują różne nazwiska rodowe. Kilkakrotnie wujem nazwano Stanisława Klimczaka."
+   "bio": "W aktach dzieci występują różne nazwiska rodowe. Kilkakrotnie wujem nazwano Stanisława Klimczaka.",
+   "a": "~1790",
+   "z": "1847–75",
+   "village": "Zielone",
+   "yr": 1790,
+   "last": 1847,
+   "places": [
+    "Zielone"
+   ]
   },
   "stef": {
    "name": "Stefan Gierach",
    "b": "",
-   "d": "",
+   "d": "27.08.1831 (?)",
    "r": "",
-   "src": "Żelechlinek, indeks chrztu 27/1788",
+   "src": "Indeks chrztu nr 27/1788. Żelechlinek, śluby, urodzenia i zgony z lat 1816–1832.",
    "bp": "",
    "dp": "",
    "maiden": "",
-   "status": "Indeks",
-   "christ": "29.12.1788 · Czerwonka"
+   "status": "Tożsamość prawdopodobna",
+   "christ": "29.12.1788 · Czerwonka",
+   "a": "chrz. 1788",
+   "z": "1831?",
+   "village": "Czerwonka",
+   "yr": 1788,
+   "last": 1830,
+   "places": [
+    "Czerwonka"
+   ],
+   "alias": "Stefan Gerach, Szczepan Gerach, Szczepan Gierach",
+   "job": "Gospodarz w Czerwonce",
+   "bio": "W 1816 r. Stefan Gerach poślubił Teresę. W 1821 r. Szczepan Gerach występuje jako wdowiec po Teresie z Reszków i syn Andrzeja oraz Marianny. Przy Pawle zapisano imię Stefan, przy Wojciechu Szczepan. Obaj mieli matkę Mariannę z Janeczków. Najprawdopodobniej chodzi o jednego brata Dominika. Data zgonu pochodzi z aktu Szczepana Gieracha.",
+   "sources": [
+    [
+     "Żelechlinek · zapowiedzi 8 / 1816",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=16&op=pg&plik=009-012.jpg&sy=1813"
+    ],
+    [
+     "Żelechlinek · M8 / 1816",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=8&op=pg&plik=008-009.jpg&sy=1813"
+    ],
+    [
+     "Żelechlinek · zapowiedzi 10 / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=4&op=pg&plik=008-010.jpg&sy=1821"
+    ],
+    [
+     "Żelechlinek · M10 / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=2&op=pg&plik=009-010.jpg&sy=1821"
+    ],
+    [
+     "Żelechlinek · M10 cd. / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=2&op=pg&plik=011-012.jpg&sy=1821"
+    ],
+    [
+     "Żelechlinek · U66 / 1825",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=1&op=pg&plik=066-070.jpg&sy=1825"
+    ],
+    [
+     "Żelechlinek · U39 / 1830",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=1&op=pg&plik=038-044.jpg&sy=1830"
+    ],
+    [
+     "Żelechlinek · Z50 / 1831",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=3&op=pg&plik=045-052.jpg&sy=1831"
+    ],
+    [
+     "Żelechlinek · M44 / 1832",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=2&op=pg&plik=043-044.jpg&sy=1832"
+    ],
+    [
+     "Żelechlinek · Z32 / 1829",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=3&op=pg&plik=024-034.jpg&sy=1829"
+    ]
+   ]
   },
   "aug": {
    "name": "Augustyn Gierach",
    "b": "",
    "d": "",
    "r": "",
-   "src": "Żelechlinek, indeks chrztu 16/1791",
+   "src": "Żelechlinek, indeks chrztu 16/1791 oraz wpis o rodzinie Andrzeja w kronice na podstawie Z32/1829.",
    "bp": "",
    "dp": "",
    "maiden": "",
    "status": "Indeks",
-   "christ": "28.08.1791 · Czerwonka"
+   "christ": "28.08.1791 · Czerwonka",
+   "a": "chrz. 1791",
+   "z": "?",
+   "village": "Czerwonka",
+   "yr": 1791,
+   "last": 1829,
+   "places": [
+    "Czerwonka"
+   ],
+   "sources": [
+    [
+     "Żelechlinek · Z32 / 1829",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=3&op=pg&plik=024-034.jpg&sy=1829"
+    ]
+   ]
   },
   "jan1": {
    "name": "Jan Gierach",
@@ -92,7 +221,29 @@
    "dp": "",
    "maiden": "",
    "status": "Odpis aktu",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=4301&sy=1812&kt=2&plik=008-009.jpg"
+   "a": "~1789",
+   "z": "?",
+   "village": "Czerwonka",
+   "yr": 1789,
+   "last": 1829,
+   "places": [
+    "Czerwonka"
+   ],
+   "bio": "W zapowiedziach ślubu z Cecylią podano 24 lata. W 1829 r. Jan, rolnik z Czerwonki, zgłaszał z Dominikiem zgon ojca. W akcie ślubu Jana Rochalę i Jakuba Cyniaka określono jako niespokrewnionych sąsiadów.",
+   "sources": [
+    [
+     "Żelechlinek · zapowiedzi 9 / 1812",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=4&op=pg&plik=009-010.jpg&sy=1812"
+    ],
+    [
+     "Żelechlinek · M9 / 1812",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=2&op=pg&plik=008-009.jpg&sy=1812"
+    ],
+    [
+     "Żelechlinek · Z32 / 1829",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=3&op=pg&plik=024-034.jpg&sy=1829"
+    ]
+   ]
   },
   "rr": {
    "name": "Roch Reszka",
@@ -103,7 +254,13 @@
    "bp": "",
    "dp": "",
    "maiden": "",
-   "status": "Odpis aktu"
+   "status": "Odpis aktu",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "przed 1838",
+   "village": "",
+   "places": []
   },
   "ag": {
    "name": "Agata Reszka",
@@ -116,7 +273,17 @@
    "maiden": "",
    "status": "Odpis aktu",
    "bio": "Przed ślubem mieszkała z matką w Wolicy. Rok urodzenia oszacowano z wieku podanego przy ślubie.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1838&kt=2&plik=007-010.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1838&kt=2&plik=007-010.jpg",
+   "a": "~1821",
+   "z": "przed 1892",
+   "village": "Wolica",
+   "yr": 1821,
+   "last": 1857,
+   "places": [
+    "Wolica",
+    "Żelechlin",
+    "Lucjanów"
+   ]
   },
   "roch": {
    "name": "Jacek Roch Gierach",
@@ -131,7 +298,17 @@
    "alias": "Roch Gerach",
    "job": "Gospodarz",
    "bio": "Przyszedł na świat w południe w domu nr 2. Wypis z księgi chrztów zachował się w załącznikach do ślubu z Agatą. W akcie ślubu wpisano 22 lata, choć wypis wskazuje 19 lat.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=7000&kt=1838&plik=010.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=7000&kt=1838&plik=010.jpg",
+   "a": "1819",
+   "z": "1892",
+   "village": "Zielone",
+   "yr": 1819,
+   "last": 1892,
+   "places": [
+    "Zielone",
+    "Radwanka",
+    "Lucjanów"
+   ]
   },
   "mr": {
    "name": "Marianna Róża Gierach",
@@ -144,7 +321,15 @@
    "maiden": "",
    "status": "Różne źródła",
    "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1825&kt=2&plik=08-09.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1825&kt=2&plik=08-09.jpg",
+   "yr": 1808,
+   "last": 1825,
+   "a": "~1808",
+   "z": "?",
+   "village": "Zielone",
+   "places": [
+    "Zielone"
+   ]
   },
   "pio": {
    "name": "Piotr Gierach",
@@ -157,7 +342,15 @@
    "maiden": "",
    "status": "Różne źródła",
    "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1811&kt=1&plik=06-08.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1811&kt=1&plik=06-08.jpg",
+   "yr": 1811,
+   "last": 1811,
+   "a": "1811",
+   "z": "?",
+   "village": "Dziurdzioły",
+   "places": [
+    "Dziurdzioły"
+   ]
   },
   "just": {
    "name": "Justyna Gierach",
@@ -170,7 +363,15 @@
    "maiden": "",
    "status": "Różne źródła",
    "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1817&kt=1&plik=12-16.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1817&kt=1&plik=12-16.jpg",
+   "yr": 1817,
+   "last": 1817,
+   "a": "1817",
+   "z": "?",
+   "village": "Zielone",
+   "places": [
+    "Zielone"
+   ]
   },
   "af": {
    "name": "Antoni Filip Gierach",
@@ -183,7 +384,15 @@
    "maiden": "",
    "status": "Różne źródła",
    "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1822&kt=1&plik=14-18.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1822&kt=1&plik=14-18.jpg",
+   "yr": 1822,
+   "last": 1822,
+   "a": "1822",
+   "z": "?",
+   "village": "Zielone",
+   "places": [
+    "Zielone"
+   ]
   },
   "jad": {
    "name": "Jadwiga Gierach",
@@ -196,7 +405,15 @@
    "maiden": "",
    "status": "Różne źródła",
    "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1824&kt=1&plik=46-50.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1824&kt=1&plik=46-50.jpg",
+   "yr": 1824,
+   "last": 1824,
+   "a": "1824",
+   "z": "?",
+   "village": "Zielone",
+   "places": [
+    "Zielone"
+   ]
   },
   "bart": {
    "name": "Bartłomiej Gierach",
@@ -209,7 +426,15 @@
    "maiden": "",
    "status": "Różne źródła",
    "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1826&kt=1&plik=34-39.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1826&kt=1&plik=34-39.jpg",
+   "yr": 1826,
+   "last": 1826,
+   "a": "1826",
+   "z": "?",
+   "village": "Zielone",
+   "places": [
+    "Zielone"
+   ]
   },
   "mik": {
    "name": "Mikołaj Gierach",
@@ -222,7 +447,15 @@
    "maiden": "",
    "status": "Różne źródła",
    "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1829&kt=1&plik=41-45.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1829&kt=1&plik=41-45.jpg",
+   "yr": 1829,
+   "last": 1829,
+   "a": "1829",
+   "z": "?",
+   "village": "Zielone",
+   "places": [
+    "Zielone"
+   ]
   },
   "kr": {
    "name": "Katarzyna Rochala",
@@ -234,7 +467,16 @@
    "dp": "Byliny",
    "maiden": "Gerach",
    "status": "Odpis aktu",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=580&sy=1875&kt=3&plik=023-026.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=580&sy=1875&kt=3&plik=023-026.jpg",
+   "yr": 1830,
+   "last": 1875,
+   "a": "~1830",
+   "z": "1875",
+   "village": "Zielone",
+   "places": [
+    "Zielone",
+    "Byliny"
+   ]
   },
   "sr": {
    "name": "Stanisław Rochala",
@@ -245,7 +487,13 @@
    "bp": "",
    "dp": "",
    "maiden": "",
-   "status": "Odpis aktu"
+   "status": "Odpis aktu",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "przed 1875",
+   "village": "",
+   "places": []
   },
   "m46": {
    "name": "Marianna Gierach",
@@ -257,7 +505,15 @@
    "dp": "",
    "maiden": "",
    "status": "Odpis aktu",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1846&kt=1&plik=082-087.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1846&kt=1&plik=082-087.jpg",
+   "yr": 1846,
+   "last": 1846,
+   "a": "1846",
+   "z": "?",
+   "village": "Lucjanów",
+   "places": [
+    "Lucjanów"
+   ]
   },
   "k49": {
    "name": "Katarzyna Gierach",
@@ -269,7 +525,15 @@
    "dp": "",
    "maiden": "",
    "status": "Odpis aktu",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1849&kt=1&plik=080-087.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1849&kt=1&plik=080-087.jpg",
+   "yr": 1849,
+   "last": 1849,
+   "a": "1849",
+   "z": "?",
+   "village": "Wolica",
+   "places": [
+    "Wolica"
+   ]
   },
   "asr": {
    "name": "Antoni Gierach",
@@ -284,7 +548,16 @@
    "job": "Gospodarz",
    "alias": "Gerach",
    "bio": "Zmarł miesiąc przed ślubem syna. Śmierć zgłoszono 31 grudnia. Akt zgonu podaje Czechowice i wiek 62 lata. Pierwszeństwo przyjęto dla metryki urodzenia z Lucjanowa.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1857&kt=1&plik=036-039.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1857&kt=1&plik=036-039.jpg",
+   "a": "1857",
+   "z": "1917",
+   "village": "Lucjanów",
+   "yr": 1857,
+   "last": 1917,
+   "places": [
+    "Lucjanów",
+    "Radwanka"
+   ]
   },
   "jc": {
    "name": "Jan Chodorowski",
@@ -295,7 +568,15 @@
    "bp": "",
    "dp": "",
    "maiden": "",
-   "status": "Odpis aktu"
+   "status": "Odpis aktu",
+   "yr": 1832,
+   "last": 1857,
+   "a": "~1832",
+   "z": "?",
+   "village": "Petrynów",
+   "places": [
+    "Petrynów"
+   ]
   },
   "kg": {
    "name": "Katarzyna Golizda",
@@ -306,7 +587,15 @@
    "bp": "",
    "dp": "",
    "maiden": "",
-   "status": "Odpis aktu"
+   "status": "Odpis aktu",
+   "yr": 1834,
+   "last": 1857,
+   "a": "~1834",
+   "z": "?",
+   "village": "Petrynów",
+   "places": [
+    "Petrynów"
+   ]
   },
   "mc": {
    "name": "Marianna Chodorowska",
@@ -318,7 +607,16 @@
    "dp": "",
    "maiden": "",
    "status": "Odpis aktu",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1857&kt=1&plik=076-079.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1857&kt=1&plik=076-079.jpg",
+   "a": "1857",
+   "z": "?",
+   "village": "Petrynów",
+   "yr": 1857,
+   "last": 1918,
+   "places": [
+    "Petrynów",
+    "Radwanka"
+   ]
   },
   "m85": {
    "name": "Marianna Gierach",
@@ -330,7 +628,15 @@
    "dp": "",
    "maiden": "",
    "status": "Odpis aktu",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1885&kt=1&plik=107-110.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1885&kt=1&plik=107-110.jpg",
+   "yr": 1885,
+   "last": 1885,
+   "a": "1885",
+   "z": "?",
+   "village": "Radwanka",
+   "places": [
+    "Radwanka"
+   ]
   },
   "st": {
    "name": "Stanisław Gierach",
@@ -342,7 +648,15 @@
    "dp": "",
    "maiden": "",
    "status": "Odpis aktu",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1891&kt=1&plik=059-062.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1891&kt=1&plik=059-062.jpg",
+   "yr": 1891,
+   "last": 1891,
+   "a": "1891",
+   "z": "?",
+   "village": "Radwanka",
+   "places": [
+    "Radwanka"
+   ]
   },
   "wg": {
    "name": "Wawrzyniec Gierach",
@@ -354,7 +668,15 @@
    "dp": "",
    "maiden": "",
    "status": "Odpis aktu",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=3505&kt=1&plik=071-074.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=3505&kt=1&plik=071-074.jpg",
+   "yr": 1893,
+   "last": 1893,
+   "a": "1893",
+   "z": "?",
+   "village": "Radwanka",
+   "places": [
+    "Radwanka"
+   ]
   },
   "ant": {
    "name": "Antoni Gierach",
@@ -367,8 +689,16 @@
    "maiden": "",
    "status": "Różne źródła",
    "alias": "Gerach",
-   "bio": "Urodzenie zgłoszono 18 czerwca, dzień po narodzinach. W chwili ślubu mieszkał z matką w Radwance. Według rodziny później wyjechał z bliskimi na Polesie.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1897&kt=1&plik=071-074.jpg"
+   "bio": "W dniu ślubu z Antoniną Najder, 29 stycznia 1918 r., mieszkał w Radwance. Rodzina wspomina późniejszy wyjazd na Polesie, w okolice Małoryty. Nie ustaliliśmy daty ani powodu tej przeprowadzki. Związek z osadnictwem w okresie międzywojennym to trop do sprawdzenia.",
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1897&kt=1&plik=071-074.jpg",
+   "a": "1897",
+   "z": "~1939",
+   "village": "Radwanka",
+   "yr": 1897,
+   "last": 1938,
+   "places": [
+    "Radwanka"
+   ]
   },
   "kn": {
    "name": "Karol Najder",
@@ -379,7 +709,15 @@
    "bp": "",
    "dp": "",
    "maiden": "",
-   "status": "Odpis aktu"
+   "status": "Odpis aktu",
+   "yr": 1827,
+   "last": 1865,
+   "a": "~1827",
+   "z": "przed 1892",
+   "village": "Dziurdzioły",
+   "places": [
+    "Dziurdzioły"
+   ]
   },
   "ab": {
    "name": "Anna Brudzińska",
@@ -390,7 +728,15 @@
    "bp": "",
    "dp": "",
    "maiden": "",
-   "status": "Odpis aktu"
+   "status": "Odpis aktu",
+   "yr": 1825,
+   "last": 1865,
+   "a": "~1825",
+   "z": "przed 1892",
+   "village": "Dziurdzioły",
+   "places": [
+    "Dziurdzioły"
+   ]
   },
   "mk": {
    "name": "Michał Kucharski",
@@ -401,7 +747,13 @@
    "bp": "",
    "dp": "",
    "maiden": "",
-   "status": "Odpis aktu"
+   "status": "Odpis aktu",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "przed 1892",
+   "village": "",
+   "places": []
   },
   "wn": {
    "name": "Wawrzyniec Najder",
@@ -414,7 +766,16 @@
    "maiden": "",
    "status": "Odpis aktu",
    "mil": "W akcie ślubu określony jako szeregowy rezerwy.",
-   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1865&kt=1&plik=43-46.jpg"
+   "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1865&kt=1&plik=43-46.jpg",
+   "a": "1865",
+   "z": "?",
+   "village": "Dziurdzioły",
+   "yr": 1865,
+   "last": 1918,
+   "places": [
+    "Dziurdzioły",
+    "Leopoldów"
+   ]
   },
   "zk": {
    "name": "Zofia Kucharska",
@@ -425,7 +786,17 @@
    "bp": "Bogusławki Małe",
    "dp": "",
    "maiden": "",
-   "status": "Różne źródła"
+   "status": "Różne źródła",
+   "a": "1872?",
+   "z": "?",
+   "village": "Dziurdzioły",
+   "yr": 1872,
+   "last": 1892,
+   "places": [
+    "Dziurdzioły",
+    "Bogusławki Małe",
+    "Leopoldów"
+   ]
   },
   "an": {
    "name": "Antonina Gierach",
@@ -437,7 +808,15 @@
    "dp": "",
    "maiden": "Najder",
    "status": "Odpis aktu",
-   "bio": "W dniu ślubu miała według aktu 19 lat. Pochodziła z Dziurdziołów. Przy zawarciu małżeństwa obecny był jej ojciec Wawrzyniec."
+   "bio": "W dniu ślubu miała według aktu 19 lat. Pochodziła z Dziurdziołów. Przy zawarciu małżeństwa obecny był jej ojciec Wawrzyniec.",
+   "a": "~1899",
+   "z": "?",
+   "village": "Dziurdzioły",
+   "yr": 1899,
+   "last": 1923,
+   "places": [
+    "Dziurdzioły"
+   ]
   },
   "wac": {
    "name": "Wacław Gierach",
@@ -452,8 +831,16 @@
    "alias": "Wacek, Gerach",
    "grave": "Cmentarz parafialny w Wereszczynie · D 1562",
    "link": "https://mogily.pl/wereszczyn/GierachWacław_2685807",
-   "bio": "Syn Antoniego i Antoniny. Według rodziny po wojnie mieszkał w Wincencinie.",
-   "mil": "Bliscy wspominają służbę sapera w 2. Armii Wojska Polskiego, Nysę Łużycką i zakończenie wojny w Pradze. Jednostka oraz odznaczenia pozostają do ustalenia."
+   "bio": "Syn Antoniego i Antoniny. Według rodziny po wojnie mieszkał w Wincencinie. Bliscy wspominają służbę sapera w 2. Armii Wojska Polskiego i zakończenie wojny w Pradze. Jednostka oraz odznaczenia pozostają do ustalenia.",
+   "a": "1923",
+   "z": "1995",
+   "village": "Radwanka",
+   "yr": 1923,
+   "last": 1995,
+   "places": [
+    "Radwanka",
+    "Wincencin"
+   ]
   },
   "sew": {
    "name": "Seweryna Gierach",
@@ -468,21 +855,37 @@
    "alias": "Gierah",
    "grave": "Cmentarz parafialny w Wereszczynie · D 1382 (?)",
    "link": "https://mogily.pl/wereszczyn/GierahSeweryna_2685509",
-   "bio": "Według rodziny pierwsza żona Wacława. Na tablicy widnieje pisownia „Seweryna Gierah z rodziny Błaszczuków”. Powiązanie z rodziną wymaga potwierdzenia w metrykach."
+   "bio": "Według rodziny pierwsza żona Wacława. Na tablicy widnieje pisownia „Seweryna Gierah z rodziny Błaszczuków”. Powiązanie z rodziną wymaga potwierdzenia w metrykach.",
+   "a": "?",
+   "z": "1949?",
+   "village": "",
+   "yr": null,
+   "last": 1949,
+   "places": []
   },
   "zof": {
    "name": "Zofia Gierach",
    "b": "1931",
    "d": "13.04.1967",
    "r": "Wincencin",
-   "src": "Relacja rodzinna i indeks cmentarny wskazują rok 1931. Na tablicy w Wereszczynie (D 1560) podano wiek 36 lat i datę zgonu 13 kwietnia 1967 r. Dokładna data i miejsce urodzenia, data i miejsce ślubu oraz miejsce zgonu pozostają nieustalone.",
+   "src": "Relacja córki Zofii i indeks cmentarny. Tablica w Wereszczynie, D 1560. Rok urodzenia jest przybliżony.",
    "bp": "",
    "dp": "",
    "maiden": "Wilczyńska",
    "status": "W trakcie badań",
    "grave": "Cmentarz parafialny w Wereszczynie · D 1560",
    "link": "https://mogily.pl/wereszczyn/GierachZofia_2685804",
-   "bio": "Zofia, z domu Wilczyńska, była według rodziny drugą żoną Wacława Gieracha. Bliscy wiążą jej pochodzenie z Lubelszczyzną i wspominają wspólne życie w Wincencinie. Na cmentarzu w Wereszczynie jej imię widnieje na wspólnej tablicy z Krzysztofem. Nadal szukamy aktu urodzenia Zofii i aktu jej ślubu z Wacławem."
+   "bio": "Według córki Zofia urodziła się w Wólce Gonciarskiej. Rodzina wskazuje jako jej rodziców Józefa Wilczyńskiego i Antoninę Ruszkowską. Zofia była drugą żoną Wacława. Mieszkali w Wincencinie. Potwierdzenia pochodzenia Zofii szukamy w metryce urodzenia lub ślubu.",
+   "a": "~1931",
+   "z": "1967",
+   "village": "Wincencin",
+   "yr": 1931,
+   "last": 1967,
+   "places": [
+    "Wincencin",
+    "Wólka Gonciarska",
+    "Wereszczyn"
+   ]
   },
   "krz": {
    "name": "Krzysztof Gierach",
@@ -495,7 +898,719 @@
    "maiden": "",
    "status": "Inskrypcja",
    "grave": "Cmentarz parafialny w Wereszczynie · D 1560",
-   "link": "https://mogily.pl/wereszczyn/GierachKrzysztof_2685805"
+   "link": "https://mogily.pl/wereszczyn/GierachKrzysztof_2685805",
+   "yr": null,
+   "last": 2007,
+   "a": "?",
+   "z": "2007",
+   "village": "",
+   "places": []
+  },
+  "jw": {
+   "a": "1885",
+   "z": "1980",
+   "village": "Wólka Gonciarska",
+   "yr": 1885,
+   "last": 1980,
+   "name": "Józef Wilczyński",
+   "b": "21.02.1885",
+   "d": "27.06.1980",
+   "bp": "Wólka Gonciarska",
+   "places": [
+    "Wólka Gonciarska",
+    "Kowalków"
+   ],
+   "src": "Odechów, U27/1885. Kowalków, grób 449. Relacja rodzinna.",
+   "bio": "Według rodziny ojciec Zofii. Wiek i imiona rodziców z metryki wspierają identyfikację. Wnuczka rozpoznała wspólny grób dziadków w Kowalkowie. Związek między pierwszą rodziną Józefa a rodziną Zofii jest bardzo prawdopodobny. Potrzebny jest jeszcze dokument łączący oba małżeństwa.",
+   "christ": "22.02.1885",
+   "grave": "Kowalków · 449",
+   "job": "Gospodarz w aktach urodzenia córek",
+   "sources": [
+    [
+     "Odechów · U27 / 1885",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=027-028.jpg&sy=1885"
+    ],
+    [
+     "Odechów · M52 / 1911",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=51-52.jpg&sy=1911"
+    ],
+    [
+     "Kowalków · grób 449",
+     "https://mogily.pl/start/res3/?p=kowalkow/449/2.JPG"
+    ]
+   ]
+  },
+  "ar": {
+   "a": "1900",
+   "z": "1986",
+   "village": "Kowalków",
+   "yr": 1900,
+   "last": 1986,
+   "name": "Antonina Ruszkowska",
+   "b": "27.09.1900",
+   "d": "17.01.1986",
+   "bp": "Kowalków",
+   "dp": "Iłża",
+   "places": [
+    "Kowalków",
+    "Iłża"
+   ],
+   "src": "Odechów, U199/1900. USC Iłża, Z11/86. Kowalków, grób 449.",
+   "bio": "Według rodziny matka Zofii. Dopisek na marginesie jej metryki urodzenia wskazuje Iłżę i tę samą datę śmierci, którą odczytano z rodzinnego nagrobka.",
+   "christ": "30.09.1900",
+   "grave": "Kowalków · 449",
+   "sources": [
+    [
+     "Odechów · U199 / 1900",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=199-202.jpg&sy=1900"
+    ],
+    [
+     "Kowalków · grób 449",
+     "https://mogily.pl/start/res3/?p=kowalkow/449/2.JPG"
+    ]
+   ]
+  },
+  "cec": {
+   "name": "Cecylia Płocka",
+   "bio": "Córka Sebastiana i Łucji, wymieniona w akcie małżeństwa z Janem.",
+   "sources": [
+    [
+     "Żelechlinek · M9 / 1812",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=2&op=pg&plik=008-009.jpg&sy=1812"
+    ],
+    [
+     "Żelechlinek · zapowiedzi 9 / 1812",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=4&op=pg&plik=009-010.jpg&sy=1812"
+    ]
+   ],
+   "src": "Żelechlinek · M9 / 1812, Żelechlinek · zapowiedzi 9 / 1812",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "tres": {
+   "name": "Teresa Reszkówna",
+   "alias": "Teresa Reszka",
+   "r": "Żelechlin",
+   "d": "przed 05.05.1821",
+   "bio": "W zapowiedziach miała 19 lat. Przy drugim ślubie męża odnotowano, że był wdowcem po Teresie z Reszków.",
+   "sources": [
+    [
+     "Żelechlinek · M8 / 1816",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=8&op=pg&plik=008-009.jpg&sy=1813"
+    ],
+    [
+     "Żelechlinek · zapowiedzi 8 / 1816",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=16&op=pg&plik=009-012.jpg&sy=1813"
+    ],
+    [
+     "Żelechlinek · M10 / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=2&op=pg&plik=009-010.jpg&sy=1821"
+    ]
+   ],
+   "src": "Żelechlinek · M8 / 1816, Żelechlinek · zapowiedzi 8 / 1816, Żelechlinek · M10 / 1821",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "przed 1821",
+   "village": "Żelechlin",
+   "places": [
+    "Żelechlin"
+   ]
+  },
+  "mjan": {
+   "name": "Marianna Janeczkówna",
+   "alias": "Marianna Janeczek, Gierachowa, Woźniak",
+   "r": "Czerwonka",
+   "bp": "Żelechlinek",
+   "bio": "Przy ślubie z Karolem Woźniakiem zapisano rodziców Marianny jako Józefa Janeczka i Katarzynę z Cyniaków. Imię Katarzyna pojawia się też w zapowiedziach z 1821 r. W tekście ślubu z 1821 r. imię matki można odczytać inaczej.",
+   "sources": [
+    [
+     "Żelechlinek · zapowiedzi 10 / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=4&op=pg&plik=008-010.jpg&sy=1821"
+    ],
+    [
+     "Żelechlinek · M10 / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=2&op=pg&plik=009-010.jpg&sy=1821"
+    ],
+    [
+     "Żelechlinek · U66 / 1825",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=1&op=pg&plik=066-070.jpg&sy=1825"
+    ],
+    [
+     "Żelechlinek · U39 / 1830",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=1&op=pg&plik=038-044.jpg&sy=1830"
+    ],
+    [
+     "Żelechlinek · M44 / 1832",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=2&op=pg&plik=043-044.jpg&sy=1832"
+    ],
+    [
+     "Żelechlinek · Z8 / 1812",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=3&op=pg&plik=004-009.jpg&sy=1812"
+    ]
+   ],
+   "src": "Żelechlinek · zapowiedzi 10 / 1821, Żelechlinek · M10 / 1821, Żelechlinek · U66 / 1825, Żelechlinek · U39 / 1830, Żelechlinek · M44 / 1832, Żelechlinek · Z8 / 1812",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "Żelechlinek",
+   "places": [
+    "Żelechlinek",
+    "Czerwonka"
+   ]
+  },
+  "kwo": {
+   "name": "Karol Woźniak",
+   "bp": "Dziurdzioły",
+   "bio": "W akcie ślubu z Marianną podano 25 lat. Rodzicami Karola byli Kazimierz i Rozalia z Ambrozików.",
+   "sources": [
+    [
+     "Żelechlinek · M44 / 1832",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=2&op=pg&plik=043-044.jpg&sy=1832"
+    ]
+   ],
+   "src": "Żelechlinek · M44 / 1832",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "Dziurdzioły",
+   "places": [
+    "Dziurdzioły"
+   ]
+  },
+  "jjk": {
+   "name": "Józef Janeczek",
+   "bio": "W 1812 r. w Żelechlinku odnotowano zgon Józefa Janeczka, męża Katarzyny z Cyniaków. Powiązanie tego zgonu z ojcem Marianny wymaga weryfikacji.",
+   "sources": [
+    [
+     "Żelechlinek · M44 / 1832",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=2&op=pg&plik=043-044.jpg&sy=1832"
+    ],
+    [
+     "Żelechlinek · Z8 / 1812",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=3&op=pg&plik=004-009.jpg&sy=1812"
+    ],
+    [
+     "Żelechlinek · zapowiedzi 10 / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=4&op=pg&plik=008-010.jpg&sy=1821"
+    ]
+   ],
+   "src": "Żelechlinek · M44 / 1832, Żelechlinek · Z8 / 1812, Żelechlinek · zapowiedzi 10 / 1821",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "kcy": {
+   "name": "Katarzyna Cyniak",
+   "alias": "Katarzyna Janeczkowa",
+   "sources": [
+    [
+     "Żelechlinek · M44 / 1832",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=2&op=pg&plik=043-044.jpg&sy=1832"
+    ],
+    [
+     "Żelechlinek · zapowiedzi 10 / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=4&op=pg&plik=008-010.jpg&sy=1821"
+    ],
+    [
+     "Żelechlinek · M10 / 1821",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=2&op=pg&plik=009-010.jpg&sy=1821"
+    ],
+    [
+     "Żelechlinek · Z8 / 1812",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=3&op=pg&plik=004-009.jpg&sy=1812"
+    ]
+   ],
+   "src": "Żelechlinek · M44 / 1832, Żelechlinek · zapowiedzi 10 / 1821, Żelechlinek · M10 / 1821, Żelechlinek · Z8 / 1812",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "p25": {
+   "name": "Paweł Gerach",
+   "b": "04.07.1825",
+   "bp": "Czerwonka",
+   "alias": "Paweł Gierach",
+   "bio": "Syn Stefana i Marianny. Urodził się o 18.00. Ojciec zgłosił narodziny następnego dnia. Nie ma dowodu, że to ojciec Antoniego urodzonego w 1845 r.",
+   "sources": [
+    [
+     "Żelechlinek · U66 / 1825",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=1&op=pg&plik=066-070.jpg&sy=1825"
+    ]
+   ],
+   "src": "Żelechlinek · U66 / 1825",
+   "yr": 1825,
+   "last": 1825,
+   "a": "1825",
+   "z": "?",
+   "village": "Czerwonka",
+   "places": [
+    "Czerwonka"
+   ]
+  },
+  "wo30": {
+   "name": "Wojciech Gerach",
+   "alias": "Wojciech Gierach",
+   "b": "03.04.1830",
+   "bp": "Czerwonka",
+   "christ": "04.04.1830",
+   "bio": "Rodzice w akcie zgonu nr 42 odpowiadają metryce urodzenia, ale podany wiek się różni. Datę śmierci pozostawiamy otwartą.",
+   "sources": [
+    [
+     "Żelechlinek · U39 / 1830",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=1&op=pg&plik=038-044.jpg&sy=1830"
+    ],
+    [
+     "Żelechlinek · Z42 / 1830",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=3&op=pg&plik=037-042.jpg&sy=1830"
+    ]
+   ],
+   "src": "Żelechlinek · U39 / 1830, Żelechlinek · Z42 / 1830",
+   "yr": 1830,
+   "last": 1830,
+   "a": "1830",
+   "z": "?",
+   "village": "Czerwonka",
+   "places": [
+    "Czerwonka"
+   ]
+  },
+  "mwi": {
+   "name": "Marcin Wilczyński",
+   "sources": [
+    [
+     "Odechów · U27 / 1885",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=027-028.jpg&sy=1885"
+    ],
+    [
+     "Odechów · M52 / 1911",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=51-52.jpg&sy=1911"
+    ]
+   ],
+   "src": "Odechów · U27 / 1885, Odechów · M52 / 1911",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "atr": {
+   "name": "Antonina Trzebińska",
+   "sources": [
+    [
+     "Odechów · U27 / 1885",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=027-028.jpg&sy=1885"
+    ],
+    [
+     "Odechów · M52 / 1911",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=51-52.jpg&sy=1911"
+    ]
+   ],
+   "src": "Odechów · U27 / 1885, Odechów · M52 / 1911",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "tru": {
+   "name": "Tomasz Ruszkowski",
+   "sources": [
+    [
+     "Odechów · U199 / 1900",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=199-202.jpg&sy=1900"
+    ]
+   ],
+   "src": "Odechów · U199 / 1900",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "fwlo": {
+   "name": "Franciszka Włodarska",
+   "sources": [
+    [
+     "Odechów · U199 / 1900",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=199-202.jpg&sy=1900"
+    ]
+   ],
+   "src": "Odechów · U199 / 1900",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "fru": {
+   "name": "Franciszka Urbańska",
+   "alias": "Franciszka Namielska, Franciszka Wilczyńska",
+   "r": "Kowalków",
+   "bio": "W pierwszym akcie ślubu występuje pod nazwiskiem Urbańska. W drugim jako wdowa Namielska. Zgodność imion i nazwisk rodziców pozwala rozpoznać tę samą Franciszkę.",
+   "sources": [
+    [
+     "Odechów · M17 / 1904",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=16-17.jpg&sy=1904"
+    ],
+    [
+     "Odechów · M52 / 1911",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=51-52.jpg&sy=1911"
+    ],
+    [
+     "Odechów · U55 / 1917",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=055-058.jpg&sy=1917"
+    ],
+    [
+     "Odechów · U96 / 1920",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=094-096.jpg&sy=1920"
+    ],
+    [
+     "Odechów · U138 / 1922",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=135-138.jpg&sy=1922"
+    ]
+   ],
+   "src": "Odechów · M17 / 1904, Odechów · M52 / 1911, Odechów · U55 / 1917, Odechów · U96 / 1920, Odechów · U138 / 1922",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "Kowalków",
+   "places": [
+    "Kowalków"
+   ]
+  },
+  "jnam": {
+   "name": "Józef Namielski",
+   "d": "przed 04.07.1911",
+   "sources": [
+    [
+     "Odechów · M17 / 1904",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=16-17.jpg&sy=1904"
+    ],
+    [
+     "Odechów · M52 / 1911",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=51-52.jpg&sy=1911"
+    ]
+   ],
+   "src": "Odechów · M17 / 1904, Odechów · M52 / 1911",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "przed 1911",
+   "village": "",
+   "places": []
+  },
+  "tur": {
+   "name": "Tomasz Urbański",
+   "sources": [
+    [
+     "Odechów · M17 / 1904",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=16-17.jpg&sy=1904"
+    ],
+    [
+     "Odechów · M52 / 1911",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=51-52.jpg&sy=1911"
+    ]
+   ],
+   "src": "Odechów · M17 / 1904, Odechów · M52 / 1911",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "abe": {
+   "name": "Agnieszka Bernaciak",
+   "sources": [
+    [
+     "Odechów · M17 / 1904",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=16-17.jpg&sy=1904"
+    ],
+    [
+     "Odechów · M52 / 1911",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=51-52.jpg&sy=1911"
+    ]
+   ],
+   "src": "Odechów · M17 / 1904, Odechów · M52 / 1911",
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "jwi": {
+   "name": "Janina Wilczyńska",
+   "alias": "Janina Binkowska",
+   "b": "27.03.1917",
+   "d": "2004",
+   "bp": "Kowalków",
+   "bio": "Na marginesie metryki odczytano 3 lipca 2004 r. W spisie cmentarnym podano 3 czerwca. Do czasu wyjaśnienia pozostawiamy sam rok.",
+   "sources": [
+    [
+     "Odechów · U55 / 1917",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=055-058.jpg&sy=1917"
+    ],
+    [
+     "Kowalków · grób 123",
+     "https://mogily.pl/start/res3/?p=kowalkow/123/2.JPG"
+    ]
+   ],
+   "src": "Odechów · U55 / 1917, Kowalków · grób 123",
+   "yr": 1917,
+   "last": 2004,
+   "a": "1917",
+   "z": "2004",
+   "village": "Kowalków",
+   "places": [
+    "Kowalków"
+   ]
+  },
+  "rwi": {
+   "name": "Rozalia Wilczyńska",
+   "b": "14.01.1920",
+   "d": "14.11.1972",
+   "bp": "Kowalków",
+   "dp": "Kowalków",
+   "bio": "Identyczna data zgonu widnieje na płycie Rozalii Stępień. Nazwisko po ślubie wymaga potwierdzenia.",
+   "sources": [
+    [
+     "Odechów · U96 / 1920",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=094-096.jpg&sy=1920"
+    ],
+    [
+     "Kowalków · grób 453",
+     "https://mogily.pl/start/res3/?p=kowalkow/453/2.JPG"
+    ]
+   ],
+   "src": "Odechów · U96 / 1920, Kowalków · grób 453",
+   "yr": 1920,
+   "last": 1972,
+   "a": "1920",
+   "z": "1972",
+   "village": "Kowalków",
+   "places": [
+    "Kowalków"
+   ]
+  },
+  "gwi": {
+   "name": "Genowefa Sokół",
+   "b": "28.06.1922",
+   "d": "02.03.2006",
+   "bp": "Kowalków",
+   "dp": "Iłża",
+   "christ": "09.07.1922",
+   "maiden": "Wilczyńska",
+   "bio": "Rodzina zapamiętała Genowefę pod nazwiskiem Sokół. Dopisek o zgonie w akcie urodzenia odpowiada dacie z nagrobka w Kowalkowie.",
+   "sources": [
+    [
+     "Odechów · U138 / 1922",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=135-138.jpg&sy=1922"
+    ],
+    [
+     "Kowalków · grób 378",
+     "https://mogily.pl/start/res3/?p=kowalkow/378/2.JPG"
+    ]
+   ],
+   "src": "Odechów · U138 / 1922, Kowalków · grób 378",
+   "yr": 1922,
+   "last": 2006,
+   "a": "1922",
+   "z": "2006",
+   "village": "Kowalków",
+   "places": [
+    "Kowalków",
+    "Iłża"
+   ]
+  },
+  "pg45": {
+   "name": "Paweł Gierach",
+   "job": "Rolnik",
+   "r": "Czerwonka",
+   "bio": "W akcie syna miał 20 lat. Sam wiek i miejsce nie pozwalają utożsamić go z Pawłem Gerachem urodzonym w 1825 r.",
+   "sources": [
+    [
+     "Żelechlinek · U54 / 1845",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=1&op=pg&plik=052-057.jpg&sy=1845"
+    ]
+   ],
+   "src": "Żelechlinek · U54 / 1845",
+   "separate": true,
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "Czerwonka",
+   "places": [
+    "Czerwonka"
+   ]
+  },
+  "gn45": {
+   "name": "Gertruda Nayder",
+   "alias": "Gertruda z Naydrów",
+   "bio": "Nie ustalono jej rodziców. Nie wiadomo, czy była spokrewniona z Agnieszką i Antoniną Nayder.",
+   "sources": [
+    [
+     "Żelechlinek · U54 / 1845",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=1&op=pg&plik=052-057.jpg&sy=1845"
+    ]
+   ],
+   "src": "Żelechlinek · U54 / 1845",
+   "separate": true,
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "ag45": {
+   "name": "Antoni Gierach",
+   "b": "31.05.1845",
+   "bp": "Czerwonka",
+   "bio": "Urodził się o 15.00. W innej rodzinie w 1857 r. w Lucjanowie urodził się jego imiennik, syn Rocha i Agaty.",
+   "sources": [
+    [
+     "Żelechlinek · U54 / 1845",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=1&op=pg&plik=052-057.jpg&sy=1845"
+    ]
+   ],
+   "src": "Żelechlinek · U54 / 1845",
+   "separate": true,
+   "yr": 1845,
+   "last": 1845,
+   "a": "1845",
+   "z": "?",
+   "village": "Czerwonka",
+   "places": [
+    "Czerwonka"
+   ]
+  },
+  "wcy": {
+   "name": "Wincenty Cyniak",
+   "bp": "Czerwonka",
+   "bio": "Według aktu małżeństwa syn Rocha i Franciszki. Nazwisko matki wymaga ponownego odczytu.",
+   "sources": [
+    [
+     "Żelechlinek · M18 / 1833",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=2&op=pg&plik=015-018.jpg&sy=1833"
+    ]
+   ],
+   "src": "Żelechlinek · M18 / 1833",
+   "separate": true,
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "Czerwonka",
+   "places": [
+    "Czerwonka"
+   ]
+  },
+  "agna": {
+   "name": "Agnieszka Nayder",
+   "bp": "Dziurdzioły",
+   "r": "Czerwonka",
+   "alias": "Agnieszka Najder",
+   "sources": [
+    [
+     "Żelechlinek · M18 / 1833",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=2&op=pg&plik=015-018.jpg&sy=1833"
+    ]
+   ],
+   "src": "Żelechlinek · M18 / 1833",
+   "separate": true,
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "Dziurdzioły",
+   "places": [
+    "Dziurdzioły",
+    "Czerwonka"
+   ]
+  },
+  "anna": {
+   "name": "Antonina Nayder",
+   "b": "22.05.1825",
+   "alias": "Antonina Najder",
+   "bio": "Te same dane rodziców występują w akcie małżeństwa Agnieszki. Prawdopodobnie były siostrami.",
+   "sources": [
+    [
+     "Żelechlinek · U52 / 1825",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=1&op=pg&plik=051-055.jpg&sy=1825"
+    ]
+   ],
+   "src": "Żelechlinek · U52 / 1825",
+   "separate": true,
+   "yr": 1825,
+   "last": 1825,
+   "a": "1825",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "kna": {
+   "name": "Kazimierz Nayder",
+   "alias": "Kazimierz Najder",
+   "sources": [
+    [
+     "Żelechlinek · M18 / 1833",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=2&op=pg&plik=015-018.jpg&sy=1833"
+    ],
+    [
+     "Żelechlinek · U52 / 1825",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=1&op=pg&plik=051-055.jpg&sy=1825"
+    ]
+   ],
+   "src": "Żelechlinek · M18 / 1833, Żelechlinek · U52 / 1825",
+   "separate": true,
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
+  },
+  "wmi": {
+   "name": "Wiktoria Mikołajczak",
+   "alias": "Wiktoria z Mikołayczaków",
+   "sources": [
+    [
+     "Żelechlinek · M18 / 1833",
+     "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=2&op=pg&plik=015-018.jpg&sy=1833"
+    ],
+    [
+     "Żelechlinek · U52 / 1825",
+     "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=1&op=pg&plik=051-055.jpg&sy=1825"
+    ]
+   ],
+   "src": "Żelechlinek · M18 / 1833, Żelechlinek · U52 / 1825",
+   "separate": true,
+   "yr": null,
+   "last": null,
+   "a": "?",
+   "z": "?",
+   "village": "",
+   "places": []
   }
  },
  "families": {
@@ -512,7 +1627,7 @@
    ],
    "event": "",
    "uncertain": [],
-   "quality": "Czterej synowie w Z32/1829. Pozostałe powiązania wymagają weryfikacji."
+   "quality": "Czterech synów wymienia akt zgonu Andrzeja. Nazwisko matki podają zapowiedzi Jana i akt ślubu Szczepana."
   },
   "f3": {
    "parents": [
@@ -659,7 +1774,11 @@
    "kids": [],
    "event": "",
    "uncertain": [],
-   "quality": "Pierwsze małżeństwo według rodziny."
+   "quality": "Pierwsze małżeństwo według rodziny.",
+   "order": {
+    "wac": 1
+   },
+   "tentative": true
   },
   "f18": {
    "parents": [
@@ -671,8 +1790,744 @@
    ],
    "event": "",
    "uncertain": [],
-   "quality": "Drugie małżeństwo według rodziny."
+   "quality": "Drugie małżeństwo według rodziny.",
+   "order": {
+    "wac": 2
+   },
+   "tentative": true
+  },
+  "f2": {
+   "parents": [
+    "jan1",
+    "cec"
+   ],
+   "kids": [],
+   "event": "22.11.1812 · Żelechlinek, M9",
+   "quality": "",
+   "uncertain": []
+  },
+  "s1": {
+   "parents": [
+    "stef",
+    "tres"
+   ],
+   "kids": [],
+   "event": "11.02.1816 · Żelechlinek, M8",
+   "quality": "Ślub Stefana. Identyfikacja ze Szczepanem jest prawdopodobna.",
+   "uncertain": [],
+   "order": {
+    "stef": 1
+   },
+   "tentative": true
+  },
+  "s2": {
+   "parents": [
+    "stef",
+    "mjan"
+   ],
+   "kids": [
+    "p25",
+    "wo30"
+   ],
+   "event": "05.05.1821 · Żelechlinek, M10",
+   "quality": "Ślub Szczepana. W metrykach synów ojciec występuje pod dwoma imionami.",
+   "uncertain": [],
+   "order": {
+    "stef": 2,
+    "mjan": 1
+   },
+   "tentative": true
+  },
+  "s3": {
+   "parents": [
+    "mjan",
+    "kwo"
+   ],
+   "kids": [],
+   "event": "listopad 1832 · Żelechlinek, M44",
+   "quality": "",
+   "uncertain": [],
+   "order": {
+    "mjan": 2
+   }
+  },
+  "jparents": {
+   "parents": [
+    "jjk",
+    "kcy"
+   ],
+   "kids": [
+    "mjan"
+   ],
+   "event": "",
+   "quality": "Rodzice według M44/1832 i zapowiedzi. Rozbieżność w M10/1821.",
+   "uncertain": [
+    "mjan"
+   ]
+  },
+  "wi0": {
+   "parents": [
+    "mwi",
+    "atr"
+   ],
+   "kids": [
+    "jw"
+   ],
+   "event": "",
+   "quality": "",
+   "uncertain": []
+  },
+  "ru0": {
+   "parents": [
+    "tru",
+    "fwlo"
+   ],
+   "kids": [
+    "ar"
+   ],
+   "event": "",
+   "quality": "",
+   "uncertain": []
+  },
+  "ur0": {
+   "parents": [
+    "tur",
+    "abe"
+   ],
+   "kids": [
+    "fru"
+   ],
+   "event": "",
+   "quality": "",
+   "uncertain": []
+  },
+  "u1": {
+   "parents": [
+    "fru",
+    "jnam"
+   ],
+   "kids": [],
+   "event": "17.08.1904 · Odechów, M17",
+   "quality": "",
+   "uncertain": [],
+   "order": {
+    "fru": 1
+   }
+  },
+  "wi1": {
+   "parents": [
+    "jw",
+    "fru"
+   ],
+   "kids": [
+    "jwi",
+    "rwi",
+    "gwi"
+   ],
+   "event": "04.07.1911 · Odechów, M52",
+   "quality": "Ślub i dzieci potwierdzają metryki. Tożsamość męża z ojcem Zofii jest bardzo prawdopodobna.",
+   "uncertain": [],
+   "order": {
+    "jw": 1,
+    "fru": 2
+   }
+  },
+  "f16": {
+   "parents": [
+    "jw",
+    "ar"
+   ],
+   "kids": [
+    "zof"
+   ],
+   "event": "",
+   "quality": "Rodzice Zofii według rodziny. Nie odnaleziono aktu ślubu rodziców ani metryki urodzenia Zofii.",
+   "uncertain": [
+    "zof"
+   ],
+   "tentative": true,
+   "order": {
+    "jw": 2
+   }
+  },
+  "cg": {
+   "parents": [
+    "pg45",
+    "gn45"
+   ],
+   "kids": [
+    "ag45"
+   ],
+   "event": "",
+   "quality": "",
+   "uncertain": []
+  },
+  "cn": {
+   "parents": [
+    "wcy",
+    "agna"
+   ],
+   "kids": [],
+   "event": "18.02.1833 · Żelechlinek, M18",
+   "quality": "",
+   "uncertain": []
+  },
+  "nn": {
+   "parents": [
+    "kna",
+    "wmi"
+   ],
+   "kids": [
+    "agna",
+    "anna"
+   ],
+   "event": "",
+   "quality": "Dane rodziców w dwóch aktach są zgodne. Pokrewieństwo sióstr jest prawdopodobne.",
+   "uncertain": [
+    "anna"
+   ]
   }
  },
- "posts": []
+ "posts": [],
+ "events": [
+  {
+   "id": "e0",
+   "label": "1600",
+   "title": "Wojna o Inflanty",
+   "yr": 1600,
+   "end": 1600,
+   "url": "https://zpe.gov.pl/watek/LP59ZRXQZ2/0/a/wojny-ze-szwecja-w-i-pol-xvii-wieku-zygmunt-iii-nie-rezygnuje-z-korony-szwedzkiej/D9P8862UP",
+   "description": "Spór Rzeczypospolitej ze Szwecją o Inflanty przerodził się w wojnę. Pięć lat później doszło do bitwy pod Kircholmem.",
+   "credit": "Józef Brandt, „Husarz”",
+   "art": "https://commons.wikimedia.org/wiki/File:Husarz%2C_J%C3%B3zef_Brandt%2C_1890.jpg",
+   "day": null
+  },
+  {
+   "id": "e1",
+   "label": "1605",
+   "title": "Bitwa pod Kircholmem",
+   "yr": 1605,
+   "end": 1605,
+   "url": "https://zpe.gov.pl/watek/LP59ZRXQZ2/0/a/wojny-ze-szwecja-w-i-pol-xvii-wieku-zygmunt-iii-nie-rezygnuje-z-korony-szwedzkiej/D9P8862UP",
+   "description": "Wojska Jana Karola Chodkiewicza pokonały liczniejszą armię szwedzką. O wyniku bitwy zdecydowało uderzenie jazdy.",
+   "credit": "January Suchodolski, bitwa pod Kircholmem",
+   "art": "https://commons.wikimedia.org/wiki/File:January_Sucholdovski_A_kircholmi_csata_%281858%29.jpg",
+   "day": null
+  },
+  {
+   "id": "e2",
+   "label": "1621",
+   "title": "Obrona Chocimia",
+   "yr": 1621,
+   "end": 1621,
+   "url": "https://zpe.gov.pl/watek/LP1DQcIn9I/6/a/wojny-rzeczypospolitej-polskiej-w-xvii-wieku/D1BkyapHF",
+   "description": "Wojska Rzeczypospolitej i Kozacy bronili obozu pod Chocimiem przed armią sułtana Osmana II.",
+   "credit": "Józef Brandt, „Bitwa pod Chocimiem”",
+   "art": "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Brandt%2C_Bitwa_pod_Chocimiem.jpg",
+   "day": null
+  },
+  {
+   "id": "e3",
+   "label": "1648",
+   "title": "Powstanie Chmielnickiego",
+   "yr": 1648,
+   "end": 1648,
+   "url": "https://zpe.gov.pl/watek/LP1DQcIn9I/6/a/wojny-rzeczypospolitej-polskiej-w-xvii-wieku/D1BkyapHF",
+   "description": "Na ziemiach dzisiejszej Ukrainy wybuchło powstanie kozackie pod wodzą Bohdana Chmielnickiego.",
+   "credit": "Józef Brandt, obóz zaporoski",
+   "art": "https://commons.wikimedia.org/wiki/File:Brandt_Zaporizhian_Camp.jpg",
+   "day": null
+  },
+  {
+   "id": "e4",
+   "label": "1655–1660",
+   "title": "Potop szwedzki",
+   "yr": 1655,
+   "end": 1660,
+   "url": "https://zpe.gov.pl/watek/LP7FQF4A69/1/a/szwedzki-najazd-na-rzeczpospolita/DA8G39J4Q",
+   "description": "Wojska szwedzkie wkroczyły do Rzeczypospolitej. Poza walkami mieszkańcy mierzyli się z utratą zbiorów i zniszczeniami gospodarstw.",
+   "credit": "Oblężenie Jasnej Góry w 1655 r.",
+   "art": "https://commons.wikimedia.org/wiki/File:Siege_of_Clari_Montis_%28Jasna_G%C3%B3ra%29_in_1655.png",
+   "day": null
+  },
+  {
+   "id": "e5",
+   "label": "1683",
+   "title": "Odsiecz wiedeńska",
+   "yr": 1683,
+   "end": 1683,
+   "url": "https://zpe.gov.pl/watek/LP1DQcIn9I/6/a/wojny-rzeczypospolitej-polskiej-w-xvii-wieku/D1BkyapHF",
+   "description": "12 września sprzymierzone wojska pod dowództwem Jana III Sobieskiego przerwały oblężenie Wiednia.",
+   "credit": "Jan Matejko, „Jan Sobieski pod Wiedniem”",
+   "art": "https://commons.wikimedia.org/wiki/File:King_John_III_Sobieski_sending_Message_of_Victory_to_the_Pope%2C_after_the_Battle_of_Vienna_111.png",
+   "day": null
+  },
+  {
+   "id": "e6",
+   "label": "1700–1721",
+   "title": "Wielka wojna północna",
+   "yr": 1700,
+   "end": 1721,
+   "url": "https://zpe.gov.pl/a/czasy-saskie---rzeczpospolita-wettynow/DRnqVLDEe",
+   "description": "Przez ziemie Rzeczypospolitej przemieszczały się armie walczące o przewagę nad Bałtykiem. Przemarsze wojsk oznaczały dla wsi obowiązek dostarczania żywności i koni.",
+   "credit": "Bitwa pod Połtawą w 1709 r.",
+   "art": "https://commons.wikimedia.org/wiki/File:Battle_of_Poltava_1709.PNG",
+   "day": null
+  },
+  {
+   "id": "e7",
+   "label": "1730",
+   "title": "Kościół jezuitów w Rawie",
+   "yr": 1730,
+   "end": 1730,
+   "url": "https://www.rawamazowiecka.pl/1818%2Czakon-jezuitow-i-kosciol-np-nmp",
+   "description": "Jezuici ukończyli w Rawie budowę murowanego kościoła. W mieście działały też ich szkoła i biblioteka. To dobry punkt wyjścia do poszukiwań dokumentów dotyczących okolicznych dóbr.",
+   "credit": "Kościół w Rawie Mazowieckiej współcześnie, fot. Januszk57",
+   "cc": "4.0",
+   "art": "https://commons.wikimedia.org/wiki/File:Rawa_Mazowiecka._Ko%C5%9Bci%C3%B3%C5%82_Niepokalanego_Pocz%C4%99cia_NMP_777.jpg",
+   "day": null
+  },
+  {
+   "id": "e8",
+   "label": "1764",
+   "title": "Elekcja Stanisława Augusta",
+   "yr": 1764,
+   "end": 1764,
+   "url": "https://zpe.gov.pl/a/wprowadzenie/Dq6s2uTyp",
+   "description": "Stanisław Antoni Poniatowski został wybrany na króla Polski. Przy koronacji przyjął imiona Stanisław August.",
+   "credit": "Marcello Bacciarelli, Stanisław August w stroju koronacyjnym",
+   "art": "https://commons.wikimedia.org/wiki/File:Marcello_Bacciarelli_-_Portrait_of_Stanislaus_Augustus_Poniatowski_in_Coronation_Robes_-_MNK_II-a-362_-_National_Museum_Krak%C3%B3w.jpg",
+   "day": null
+  },
+  {
+   "id": "e9",
+   "label": "1768–1772",
+   "title": "Konfederacja barska",
+   "yr": 1768,
+   "end": 1772,
+   "url": "https://zpe.gov.pl/a/upadek-rzeczypospolitej-obojga-narodow/DrSK5HUTC?contrast=0",
+   "description": "W Barze na Podolu szlachta zawiązała konfederację w obronie wiary katolickiej i przeciw ingerencji Rosji. Walki objęły liczne ziemie Rzeczypospolitej.",
+   "credit": "Artur Grottger, „Modlitwa konfederatów barskich”",
+   "art": "https://commons.wikimedia.org/wiki/File:Artur_Grottger_Modlitwa_konfederat%C3%B3w_barskich.PNG",
+   "day": null
+  },
+  {
+   "id": "e10",
+   "label": "1772",
+   "title": "I rozbiór Polski",
+   "yr": 1772,
+   "end": 1772,
+   "url": "https://zpe.gov.pl/a/pierwszy-rozbior-rzeczypospolitej/DD11NIKLg",
+   "description": "Rosja, Prusy i Austria podzieliły między siebie część ziem Rzeczypospolitej. Zmiany granic są ważną wskazówką, gdy szukamy dawnych ksiąg i nazw urzędów.",
+   "credit": "Alegoria pierwszego rozbioru Polski",
+   "art": "https://commons.wikimedia.org/wiki/File:Allegory_of_the_1st_partition_of_Poland.jpg",
+   "day": null
+  },
+  {
+   "id": "e11",
+   "label": "1773",
+   "title": "Kasata jezuitów",
+   "yr": 1773,
+   "end": 1773,
+   "url": "https://jezuici.pl/kasata-zakonu/",
+   "description": "Papież Klemens XIV ogłosił kasatę Towarzystwa Jezusowego. Co stało się z majątkami rawskiego kolegium? Szukamy w inwentarzach śladu gospodarstw Gierachów. Ich bezpośredni związek z zakonem pozostaje hipotezą.",
+   "credit": "Giovanni Domenico Porta, portret Klemensa XIV",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Porta_%E2%80%93_Ritratto_di_papa_Clemente_XIV_%28c._1770%29.jpg",
+   "day": null
+  },
+  {
+   "id": "e12",
+   "label": "1791",
+   "title": "Konstytucja 3 maja",
+   "yr": 1791,
+   "end": 1791,
+   "url": "https://zpe.gov.pl/a/sejm-wielki-konstytucja-3-maja/Dl7cPBnFM",
+   "description": "Sejm Wielki uchwalił ustawę rządową. Jej czwarty artykuł brał ludność chłopską pod opiekę prawa. Co mogło to oznaczać dla gospodarzy z okolic Czerwonki?",
+   "credit": "Jan Matejko, „Konstytucja 3 Maja 1791 roku”",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Konstytucja_3_Maja.jpg",
+   "day": 503
+  },
+  {
+   "id": "e13",
+   "label": "1793",
+   "title": "II rozbiór Polski",
+   "yr": 1793,
+   "end": 1793,
+   "url": "https://zpe.gov.pl/watek/LP5GDFHXXD/1/a/ii-rozbior-polski/D3NT9LVQ3",
+   "description": "W styczniu Rosja i Prusy uzgodniły kolejny podział ziem Rzeczypospolitej. W tym samym roku sejm obradujący w Grodnie pod naciskiem zaborców zatwierdził rozbiór.",
+   "credit": "Traktat Rzeczypospolitej z Prusami z 25 września 1793 r., reprodukcja Happa",
+   "art": "https://commons.wikimedia.org/wiki/File:Traktat_rozbiorowy_3.png",
+   "day": null
+  },
+  {
+   "id": "e14",
+   "label": "1794",
+   "title": "Insurekcja kościuszkowska",
+   "yr": 1794,
+   "end": 1794,
+   "url": "https://muzhp.pl/kalendarium/ogloszenie-aktu-powstania-przez-tadeusza-kosciuszke",
+   "description": "24 marca Tadeusz Kościuszko złożył przysięgę w Krakowie. W kwietniu pod Racławicami u boku regularnego wojska walczyli kosynierzy.",
+   "credit": "Józef Chełmoński, „Racławice”",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Che%C5%82mo%C5%84ski_Rac%C5%82awice.jpg",
+   "day": 324
+  },
+  {
+   "id": "e15",
+   "label": "1795",
+   "title": "III rozbiór Polski",
+   "yr": 1795,
+   "end": 1795,
+   "url": "https://zpe.gov.pl/a/sprawdz-sie/D1CysA2q3",
+   "description": "Po trzecim rozbiorze Rzeczpospolita zniknęła z mapy Europy. Gdy kolejna metryka pojawia się w innym państwie, rodzina mogła nadal mieszkać w tej samej wsi.",
+   "credit": "„Alegoria umarłej Polski”",
+   "art": "https://commons.wikimedia.org/wiki/File:Alegoria_Umarlej_Polski.jpg",
+   "day": null
+  },
+  {
+   "id": "e16",
+   "label": "1797",
+   "title": "Legiony Polskie we Włoszech",
+   "yr": 1797,
+   "end": 1797,
+   "url": "https://zpe.gov.pl/a/przeczytaj/D7fHPT2i2",
+   "description": "Jan Henryk Dąbrowski zaczął formować we Włoszech polskie oddziały. W tym samym roku Józef Wybicki napisał pieśń, która stała się polskim hymnem.",
+   "credit": "January Suchodolski, wjazd generała Dąbrowskiego do Rzymu",
+   "art": "https://commons.wikimedia.org/wiki/File:January_Suchodolski_-_Wjazd_genera%C5%82a_Jana_Henryka_D%C4%85browskiego_do_Rzymu.jpg",
+   "day": null
+  },
+  {
+   "id": "e17",
+   "label": "1807",
+   "title": "Księstwo Warszawskie",
+   "yr": 1807,
+   "end": 1807,
+   "url": "https://zpe.gov.pl/a/wprowadzenie/DOOMeYHaO",
+   "description": "Po pokoju w Tylży z części ziem zaboru pruskiego powstało Księstwo Warszawskie. W kolejnych latach pojawiły się świeckie akta stanu cywilnego.",
+   "credit": "Ułani Księstwa Warszawskiego",
+   "art": "https://commons.wikimedia.org/wiki/File:U%C5%82ani_Ksi%C4%99stwa_Warszawskiego.JPG",
+   "day": null
+  },
+  {
+   "id": "e18",
+   "label": "1815",
+   "title": "Kongres wiedeński",
+   "yr": 1815,
+   "end": 1815,
+   "url": "https://zpe.gov.pl/a/wprowadzenie/DBsn375e1",
+   "description": "Z większości ziem Księstwa Warszawskiego utworzono Królestwo Polskie połączone z Rosją osobą monarchy. W tym Królestwie cztery lata później przyszedł na świat Jacek Roch.",
+   "credit": "Obrady kongresu wiedeńskiego, Rijksmuseum",
+   "art": "https://commons.wikimedia.org/wiki/File:Afgevaardigden_op_het_Congres_van_Wenen%2C_1814-1815_Der_Wiener_Congress_1815._Sitzung_der_Bevollm%C3%A4chtigten_der_acht_an_dem_Tractate_von_Paris_betheiligten_M%C3%A4chte_%28titel_op_object%29%2C_RP-P-OB-87.274_%28cropped%29.jpg",
+   "day": null
+  },
+  {
+   "id": "e19",
+   "label": "1830–1831",
+   "title": "Powstanie listopadowe",
+   "yr": 1830,
+   "end": 1831,
+   "url": "https://zpe.gov.pl/a/odmowa-powstanie-listopadowe/D1DNoxoqm?contrast=1",
+   "description": "W nocy z 29 na 30 listopada w Warszawie wybuchło powstanie. Zdobycie Arsenału pozwoliło uzbroić mieszkańców miasta.",
+   "credit": "Marcin Zaleski, „Wzięcie Arsenału”",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Marcin_Zaleski%2C_Wzi%C4%99cie_Arsena%C5%82u.jpg",
+   "day": 1129
+  },
+  {
+   "id": "e20",
+   "label": "1848",
+   "title": "Wiosna Ludów",
+   "yr": 1848,
+   "end": 1848,
+   "url": "https://zpe.gov.pl/a/sprawdz-sie/DbXb4AKr0",
+   "description": "Fala wystąpień w Europie dotarła także do Wielkopolski. Pod Miłosławiem polscy powstańcy stoczyli bitwę z wojskami pruskimi.",
+   "credit": "Bitwa pod Miłosławiem",
+   "art": "https://commons.wikimedia.org/wiki/File:Miloslaw.jpg",
+   "day": null
+  },
+  {
+   "id": "e21",
+   "label": "1863–1864",
+   "title": "Powstanie styczniowe",
+   "yr": 1863,
+   "end": 1864,
+   "url": "https://www.rawamazowiecka.pl/3389%2C2023-1-kwartal",
+   "description": "22 stycznia 1863 roku rozpoczęło się powstanie przeciw władzy rosyjskiej. Już po kilkunastu dniach walki dotarły do Rawy.",
+   "credit": "Artur Grottger, „Bitwa”",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Bitwa_-_Grottger_%285579025%29.jpg",
+   "day": 122
+  },
+  {
+   "id": "e22",
+   "label": "1863",
+   "title": "Zdobycie koszar w Rawie",
+   "yr": 1863,
+   "end": 1863,
+   "url": "https://www.rawamazowiecka.pl/3389%2C2023-1-kwartal",
+   "description": "W nocy z 3 na 4 lutego oddział Antoniego Jeziorańskiego zaatakował rosyjskie koszary w Rawie Mazowieckiej. To wydarzenie rozegrało się w okolicy, z którą łączą się rodzinne metryki.",
+   "credit": "Rycina „Zdobycie koszar w Rawie”",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Zdobycie_koszar_w_Rawie_%2821142463%29_%28cropped%29.jpg",
+   "day": 204
+  },
+  {
+   "id": "e23",
+   "label": "1864",
+   "title": "Uwłaszczenie w Królestwie",
+   "yr": 1864,
+   "end": 1864,
+   "url": "https://zpe.gov.pl/a/uwlaszczenie-chlopow-w-zaborze-rosyjskim-pruskim-i-austriackim/DBdZsC41s",
+   "description": "W Królestwie Polskim ukaz uwłaszczeniowy przyznawał chłopom własność użytkowanej ziemi. Dla naszej rodziny warto byłoby odnaleźć tabelę likwidacyjną wsi i sprawdzić, jakie grunty w niej zapisano.",
+   "credit": "Józef Chełmoński, scena z życia wsi, ilustracja z epoki",
+   "art": "https://commons.wikimedia.org/wiki/File:Jozef_Chelmonski_-_Boy_with_a_horse-drawn_cart_against_the_background_of_a_cottage_-_MNK_III-r.a-12017_%28263126%29.jpg",
+   "day": null
+  },
+  {
+   "id": "e24",
+   "label": "1905",
+   "title": "Rewolucja w Królestwie",
+   "yr": 1905,
+   "end": 1905,
+   "url": "https://zpe.gov.pl/a/przeczytaj/DL2dOZ8ZO",
+   "description": "W Królestwie Polskim wybuchły strajki i demonstracje. Uczniowie domagali się m.in. nauczania w języku polskim.",
+   "credit": "Stanisław Masłowski, „Świt 1906” („Wiosna 1905”)",
+   "art": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Mas%C5%82owski%2C_%C5%9Awit_1906_%28Wiosna_1905%29.jpg",
+   "day": null
+  },
+  {
+   "id": "e25",
+   "label": "1914–1918",
+   "title": "I wojna światowa",
+   "yr": 1914,
+   "end": 1918,
+   "url": "https://zpe.gov.pl/watek/LP89S1bENQ/1/a/sprawa-polska-w-czasie-i-wojny-swiatowej/DOHJI8MVk",
+   "description": "Przez ziemie polskie przebiegał front. Pod koniec wojny, 29 stycznia 1918 roku, Antoni Gierach i Antonina Najder pobrali się w parafii Boguszyce.",
+   "credit": "Legiony Polskie w Kielcach",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:LegionyWKielcach.jpg",
+   "day": 728
+  },
+  {
+   "id": "e26",
+   "label": "1918",
+   "title": "Odzyskanie niepodległości",
+   "yr": 1918,
+   "end": 1918,
+   "url": "https://zpe.gov.pl/watek/LPASCUFZZ3/3/a/ustroj-polityczny-odrodzonego-panstwa/D58PDD6HT",
+   "description": "11 listopada Rada Regencyjna oddała Józefowi Piłsudskiemu władzę wojskową. W kolejnych miesiącach trwała walka o kształt granic odrodzonej Polski.",
+   "credit": "Polski rząd w 1918 roku",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Rzad_1918.jpg",
+   "day": 1111
+  },
+  {
+   "id": "e27",
+   "label": "1918–1919",
+   "title": "Powstanie wielkopolskie",
+   "yr": 1918,
+   "end": 1919,
+   "url": "https://zpe.gov.pl/a/wprowadzenie/DNtRQ1sPv",
+   "description": "27 grudnia w Poznaniu wybuchło powstanie. Dzień wcześniej mieszkańcy witali Ignacego Jana Paderewskiego.",
+   "credit": "Przyjazd Ignacego Jana Paderewskiego do Poznania",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Przyjazd_Ignacego_Jana_Paderewskiego_do_Poznania_%281-H-319-2%29.jpg",
+   "day": 1227
+  },
+  {
+   "id": "e28",
+   "label": "1919–1921",
+   "title": "Wojna polsko-bolszewicka",
+   "yr": 1919,
+   "end": 1921,
+   "url": "https://edukacja.ipn.gov.pl/edu/oben/warszawa/materialy-edukacyjne/teki-i-materialy-dydakt/140524%2CWojna-polsko-bolszewicka-1919-1921.html",
+   "description": "Walki o wschodnią granicę Polski zakończył pokój w Rydze. W rodzinie zachowała się opowieść o wyjeździe Antoniego na Polesie. Nie znamy jeszcze daty przeprowadzki ani jej związku z wojną.",
+   "credit": "Stanisław Kaczor-Batowski, bitwa pod Zadwórzem, reprodukcja Maciej Szczepańczyk (Mathiasrex)",
+   "cc": "4.0",
+   "art": "https://commons.wikimedia.org/wiki/File:Battle_of_Zadw%C3%B3rze_%281920%29_by_Stanis%C5%82aw_Kaczor-Batowski.png",
+   "day": null
+  },
+  {
+   "id": "e29",
+   "label": "1920",
+   "title": "Bitwa Warszawska",
+   "yr": 1920,
+   "end": 1920,
+   "url": "https://wystawy.ipn.gov.pl/wys/elementarne/wystawy-elementarne/184128%2CWojna-z-bolszewikami-Bitwa-Warszawska-1920.html",
+   "description": "W sierpniu Wojsko Polskie zatrzymało ofensywę Armii Czerwonej. O wyniku bitwy zdecydowały m.in. działania na przedpolach Warszawy i kontruderzenie znad Wieprza.",
+   "credit": "Polski pociąg pancerny z 1920 roku",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Polski_improwizowany_pociag_pancerny_z_1920r.jpg",
+   "day": 813
+  },
+  {
+   "id": "e30",
+   "label": "1924",
+   "title": "Złoty zastępuje markę",
+   "yr": 1924,
+   "end": 1924,
+   "url": "https://pamiecpolski.archiwa.gov.pl/polska-jednostka-monetarna/",
+   "description": "Reforma walutowa Władysława Grabskiego wprowadziła do obiegu złotego w miejsce marki polskiej. Warto o tym pamiętać przy czytaniu starych umów kupna ziemi.",
+   "credit": "Rząd Władysława Grabskiego w 1924 roku",
+   "art": "https://commons.wikimedia.org/wiki/File:Rzad_RP_Wladyslawa_Grabskiego_1924.jpg",
+   "day": null
+  },
+  {
+   "id": "e31",
+   "label": "1925",
+   "title": "Ustawa o reformie rolnej",
+   "yr": 1925,
+   "end": 1925,
+   "url": "https://eli.gov.pl/eli/DU/1926/1/ogl/pol",
+   "description": "Ustawa z 28 grudnia określała zasady parcelacji ziemi. Czy wyjazd rodziny Antoniego z Radwanki miał z tym jakikolwiek związek? Żeby to ustalić, potrzebujemy dokumentów dotyczących ziemi i daty przeprowadzki.",
+   "credit": "Mapa udziału wielkiej własności prywatnej w powierzchni powiatów. Mathiasrex (Maciej Szczepańczyk), na podstawie warstw Mix321",
+   "cc": "4.0",
+   "art": "https://commons.wikimedia.org/wiki/File:The_percentage_of_large_private_property_in_relation_to_the_total_area_of_the_poviats_of_the_Second_Polish_Republic_in_1925.png",
+   "day": 1228
+  },
+  {
+   "id": "e32",
+   "label": "1939–1945",
+   "title": "II wojna światowa",
+   "yr": 1939,
+   "end": 1945,
+   "url": "https://ipn.gov.pl/pl/dla-mediow/materialy-do-pobrania/218454%2CII-wojna-swiatowa-Polacy-pod-okupacja-niemiecka-i-sowiecka-1-i-17-wrzesnia-1939-.html",
+   "description": "1 września 1939 roku Niemcy napadły na Polskę. 17 września od wschodu wkroczyła Armia Czerwona. Dzień po niemieckim ataku Wacław kończył szesnaście lat.",
+   "credit": "Bitwa nad Bzurą, wrzesień 1939 roku",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:WBK_-battle_of_Bzura_1939.jpg",
+   "day": 901
+  },
+  {
+   "id": "e33",
+   "label": "1940",
+   "title": "Zbrodnia katyńska",
+   "yr": 1940,
+   "end": 1940,
+   "url": "https://ipn.gov.pl/pl/sledztwa-i-lustracja/sciganie-zbrodni-przeciwko-nar/sledztwa-1/wybrane-sledztwa/zbrodnia-katynska/24212%2CZbrodnia-Katynska.html",
+   "description": "5 marca władze ZSRR podjęły decyzję o zamordowaniu tysięcy polskich jeńców i więźniów. Jednym z miejsc egzekucji był Katyń.",
+   "credit": "Pierwsza strona dokumentu z 5 marca 1940 roku",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Katyn_-_decision_of_massacre_p1.jpg",
+   "day": 305
+  },
+  {
+   "id": "e34",
+   "label": "1943",
+   "title": "Powstanie w getcie warszawskim",
+   "yr": 1943,
+   "end": 1943,
+   "url": "https://ipn.gov.pl/pl/historia-z-ipn/217511%2CPowstanie-w-getcie-warszawskim.html",
+   "description": "19 kwietnia w getcie warszawskim rozpoczęło się powstanie. Żydowscy bojownicy stawili opór Niemcom przystępującym do ostatecznej likwidacji getta.",
+   "credit": "Płonące getto warszawskie w maju 1943 roku",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Warsaw_Ghetto_burning_1943_05.jpg",
+   "day": 419
+  },
+  {
+   "id": "e35",
+   "label": "1944",
+   "title": "Powstanie warszawskie",
+   "yr": 1944,
+   "end": 1944,
+   "url": "https://www.1944.pl/index.php/artykul/liczby-powstania-warszawskiego%2C5669.html",
+   "description": "1 sierpnia w Warszawie wybuchło powstanie przeciw niemieckiemu okupantowi. Walki trwały 63 dni.",
+   "credit": "Żołnierze Kedywu na Stawkach, fot. Juliusz Bogdan Deczkowski",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Warsaw_Uprising_by_Deczkowki_-_Kolegium_A_-15861.jpg",
+   "day": 801
+  },
+  {
+   "id": "e36",
+   "label": "1956",
+   "title": "Poznański Czerwiec",
+   "yr": 1956,
+   "end": 1956,
+   "url": "https://edukacja.ipn.gov.pl/edu/materialy-edukacyjne/infografiki-historyczn/polskie-miesiace",
+   "description": "28 czerwca robotnicy poznańskich zakładów wyszli na ulice, domagając się poprawy warunków życia i pracy. Protest został krwawo stłumiony.",
+   "credit": "Poznań, czerwiec 1956 roku",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Poznan_1956.jpg",
+   "day": 628
+  },
+  {
+   "id": "e37",
+   "label": "1970",
+   "title": "Grudzień na Wybrzeżu",
+   "yr": 1970,
+   "end": 1970,
+   "url": "https://edukacja.ipn.gov.pl/edu/materialy-edukacyjne/infografiki-historyczn/polskie-miesiace",
+   "description": "Podwyżki cen żywności wywołały protesty w miastach Wybrzeża. Wojsko i milicja użyły broni przeciw demonstrantom.",
+   "credit": "Gdynia, pochód po śmierci Zbyszka Godlewskiego",
+   "art": "https://commons.wikimedia.org/wiki/File:Polish_1970_protests_-_Zbyszek_Godlewski_body.jpg",
+   "day": null
+  },
+  {
+   "id": "e38",
+   "label": "1976",
+   "title": "Protesty w Radomiu",
+   "yr": 1976,
+   "end": 1976,
+   "url": "https://edukacja.ipn.gov.pl/edu/materialy-edukacyjne/infografiki-historyczn/polskie-miesiace",
+   "description": "Zapowiedź podwyżek cen wywołała protesty m.in. w Radomiu, Ursusie i Płocku. Radom jest ważnym punktem na mapie okolic, z których pochodziła rodzina Zofii.",
+   "credit": "Radom po protestach 25 czerwca, zasób AGAD",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:AGAD_foto_operacyjne_dok_zniszczenia_w_Radomiu_po_25_06_f-1.png",
+   "day": 625
+  },
+  {
+   "id": "e39",
+   "label": "1980",
+   "title": "Narodziny „Solidarności”",
+   "yr": 1980,
+   "end": 1980,
+   "url": "https://edukacja.ipn.gov.pl/edu/materialy-edukacyjne/infografiki-historyczn/polskie-miesiace",
+   "description": "W sierpniu fala strajków objęła kraj. Porozumienia umożliwiły powstanie niezależnych związków zawodowych, a we wrześniu przyjęto wspólną nazwę „Solidarność”.",
+   "credit": "Brama Stoczni Gdańskiej, sierpień 1980",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Solidarity_August_1980_gate_of_Gda%C5%84sk_Shipyard.jpg",
+   "day": 917
+  },
+  {
+   "id": "e40",
+   "label": "1981–1983",
+   "title": "Stan wojenny",
+   "yr": 1981,
+   "end": 1983,
+   "url": "https://edukacja.ipn.gov.pl/edu/materialy-edukacyjne/infografiki-historyczn/polskie-miesiace",
+   "description": "13 grudnia 1981 roku wprowadzono stan wojenny. Ograniczono swobodę podróżowania, wyłączono telefony i internowano tysiące osób.",
+   "credit": "Obwieszczenie o wprowadzeniu stanu wojennego",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Stan_wojenny_obwieszczenie.jpg",
+   "day": 1213
+  },
+  {
+   "id": "e41",
+   "label": "1989",
+   "title": "Obrady Okrągłego Stołu",
+   "yr": 1989,
+   "end": 1989,
+   "url": "https://zpe.gov.pl/watek/LP190LTbYE/108/a/wybory-czerwcowe---budowa-iii-rp/DCcsF27CT",
+   "description": "Od lutego do kwietnia przedstawiciele władz i opozycji negocjowali zmiany ustrojowe. Jednym z ustaleń było przeprowadzenie wyborów do Sejmu i przywróconego Senatu.",
+   "credit": "Okrągły Stół w Pałacu Prezydenckim w 2019 r., fot. Dawid Drabik",
+   "cc": "3.0/pl",
+   "art": "https://commons.wikimedia.org/wiki/File:Okr%C4%85g%C5%82y_St%C3%B3%C5%82_Pa%C5%82ac_Prezydencki_2019.jpg",
+   "day": 206
+  },
+  {
+   "id": "e42",
+   "label": "1989",
+   "title": "Wybory 4 czerwca",
+   "yr": 1989,
+   "end": 1989,
+   "url": "https://zpe.gov.pl/a/wprowadzenie/DZsr7AvZd",
+   "description": "Wybory do Sejmu były częściowo wolne, a do Senatu w pełni wolne. Tu kończy się historyczne tło tej kroniki.",
+   "credit": "Materiały wyborcze z 1989 roku",
+   "cc": "",
+   "art": "https://commons.wikimedia.org/wiki/File:Wybpar1989.jpg",
+   "day": 604
+  }
+ ]
 }

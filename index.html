@@ -1,28 +1,50 @@
 <!doctype html>
-<html lang="pl" data-site="pages"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kronika Gierachów · Drzewo genealogiczne</title>
-<meta name="description" content="Historia Gierachów i rodzin spokrewnionych. Poznaj kolejne pokolenia i źródła rodzinnej kroniki.">
-<meta name="robots" content="noindex, noarchive">
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="theme-color" content="#0d211c"><link rel="icon" href="smok.webp">
-<link rel="stylesheet" href="styl.css?v=2"><script defer src="layout.js"></script><script defer src="kronika.js?v=2"></script></head>
+<title>Kronika Gierachów · Rodzina na tle historii</title>
+<meta name="robots" content="noindex, noarchive"><meta name="theme-color" content="#0c241c"><meta name="description" content="Kronika Gierachów i rodzin spokrewnionych. Drzewo genealogiczne, metryki i wydarzenia z lat 1600–1989.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="smok.webp"><link rel="stylesheet" href="styl.css?v=261228d"><link rel="preload" href="drzewo.json?v=261228d" as="fetch" crossorigin>
+<script defer src="layout.js?v=261228d"></script><script defer src="kronika.js?v=261228d"></script>
+</head>
 <body>
 <header>
-<button id="logo" aria-label="Kronika Gierachów, wróć do Wacława">
-<svg viewBox="0 0 64 64" class="oak" aria-hidden="true"><defs><g id="branch"><path d="M32 46Q32 32 16 25M32 33Q30 19 22 13M27 34Q18 36 13 29M24 30Q23 21 18 19M30 26L29 13M32 45Q24 48 16 44M31 45L18 52M30 47L24 54"/><g fill="currentColor" stroke="none"><path id="leaf" d="M16 26Q9 27 9 20Q16 19 16 26"/><use href="#leaf" x="5" y="-7"/><use href="#leaf" x="6" y="-14"/><use href="#leaf" x="-4" y="7"/><use href="#leaf" x="12" y="5"/><use href="#leaf" x="12" y="-9"/><path d="M11 29Q9 34 4 32Q5 27 11 29M20 34Q16 40 10 36Q15 32 20 34M27 37Q24 43 19 42Q21 37 27 37M26 24Q28 18 23 15Q22 21 26 24"/></g></g></defs>
-<g stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round"><use href="#branch"/><use href="#branch" transform="translate(64 0) scale(-1 1)"/><path d="M32 8V49L32 56M32 41Q25 48 17 48M32 40Q39 48 47 48M5 38A28 28 0 0 0 59 38M5 22Q10 8 24 5M59 22Q54 8 40 5"/><path fill="currentColor" d="M32 13Q27 8 32 2Q37 8 32 13M32 32Q35 46 37 49L32 47L27 49Q31 44 32 32"/></g></svg>
-<span>Kronika Gierachów</span></button>
-<nav><button class="current" id="home" data-i="tree">Drzewo</button><button id="persons" data-i="users">Osoby</button><button id="archive" data-i="book">Źródła</button></nav>
-<div id="search"><input id="query" type="search" placeholder="Szukaj osoby…" aria-label="Szukaj osoby" autocomplete="off"><kbd>/</kbd><div id="results" hidden></div></div>
-<button id="openSearch" data-i="search" aria-label="Szukaj"></button>
+<button class="brand" data-action="start" title="Wróć do Wacława i Zofii"><svg viewBox="0 0 64 64" class="oak" aria-hidden="true"><defs><g id="branch"><path d="M32 46Q32 32 16 25M32 33Q30 19 22 13M27 34Q18 36 13 29M24 30Q23 21 18 19M30 26L29 13M32 45Q24 48 16 44M31 45L18 52M30 47L24 54"/><g fill="currentColor" stroke="none"><path id="leaf" d="M16 26Q9 27 9 20Q16 19 16 26"/><use href="#leaf" x="5" y="-7"/><use href="#leaf" x="6" y="-14"/><use href="#leaf" x="-4" y="7"/><use href="#leaf" x="12" y="5"/><use href="#leaf" x="12" y="-9"/><path d="M11 29Q9 34 4 32Q5 27 11 29M20 34Q16 40 10 36Q15 32 20 34M27 37Q24 43 19 42Q21 37 27 37M26 24Q28 18 23 15Q22 21 26 24"/></g></g></defs>
+<g stroke="currentColor" fill="none" stroke-width="1.6" stroke-linecap="round"><use href="#branch"/><use href="#branch" transform="translate(64 0) scale(-1 1)"/><path d="M32 8V49L32 56M32 41Q25 48 17 48M32 40Q39 48 47 48M5 38A28 28 0 0 0 59 38M5 22Q10 8 24 5M59 22Q54 8 40 5"/><path fill="currentColor" d="M32 13Q27 8 32 2Q37 8 32 13M32 32Q35 46 37 49L32 47L27 49Q31 44 32 32"/></g></svg><span>Kronika Gierachów</span></button>
+<nav>
+<button data-action="start" class="chosen"><i data-i="branch"></i>Drzewo</button>
+<button data-action="people"><i data-i="person"></i>Osoby</button>
+<button data-action="events"><i data-i="book"></i>Wydarzenia</button>
+<button data-action="sources"><i data-i="paper"></i>Źródła</button></nav>
+<div class="tools">
+<button class="lookup" title="Szukaj osoby, miejsca lub wydarzenia" aria-label="Szukaj" data-action="search"><i data-i="zoom"></i><span>Szukaj…</span><kbd>/</kbd></button>
+<button id="history" title="Pokaż lub ukryj wydarzenia" aria-label="Tło historyczne" aria-pressed="true" data-action="history"><span>Tło historyczne</span><b></b></button>
+</div>
 </header>
-<main id="stage" tabindex="0" aria-label="Drzewo genealogiczne. Przesuwaj myszą, gestem lub klawiszami strzałek.">
-<div id="world"><svg id="edges"></svg><div id="nodes"></div></div>
-</main>
-<div id="view"><button id="scope" data-i="tree"><span>Całe drzewo</span></button><div id="count"></div></div>
-<button id="map" title="Mapa całego drzewa. Wskaż miejsce, by tam przejść." aria-label="Mapa całego drzewa"><svg id="mini" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg></button>
-<div id="tools"><button id="minus" data-i="minus" aria-label="Oddal" title="Oddal"></button><button id="zoom" title="Skala rzeczywista">100%</button><button id="plus" data-i="plus" aria-label="Przybliż" title="Przybliż"></button><i></i><button id="fit" data-i="fit" title="Dopasuj widok" aria-label="Dopasuj widok"></button><button id="target" data-i="target" aria-label="Wróć do Wacława" title="Wróć do Wacława"></button></div>
-<button id="contact" aria-label="Napisz do mnie" title="Napisz do mnie" data-i="mail">Napisz do mnie</button><button id="help" aria-label="Pomoc" title="Jak korzystać z drzewa">?</button>
-<dialog id="modal"><div id="panel"></div></dialog><div id="toast" role="status" hidden></div>
+<main id="stage" tabindex="0" aria-label="Drzewo i wydarzenia historyczne. Przeciągnij widok, użyj kółka lub dwóch palców, aby zmienić skalę.">
+<div id="size"><div id="world">
+<div class="boughs"></div>
+<div id="lead"><small>1600 &nbsp; – &nbsp; 1989</small><h1>Rodzina na tle historii</h1><p>Ślady Gierachów prowadzą nas do XVIII wieku.<br>Co działo się na tych ziemiach wcześniej?</p></div>
+<div id="portraits"></div>
+<svg id="edges" width="1500" height="4110" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="nodes"></div>
+<div id="end"><small>1989</small><h2>Tu zamykamy kronikę wydarzeń</h2><button data-action="start">Wróć do Wacława i Zofii <i data-i="up"></i></button></div>
+</div></div></main>
+<footer>
+<div id="jumpbar"><button id="map" title="Mapa drzewa" aria-label="Mapa drzewa" data-action="map"><i data-i="map"></i><span>Mapa</span></button><button id="help" title="Jak czytać drzewo" aria-label="Jak czytać drzewo" data-action="help"><i data-i="info"></i><span>Jak czytać drzewo</span></button>
+<button id="mail" title="Napisz do mnie" aria-label="Napisz do mnie" data-action="mail"><i data-i="mail"></i><span>Kontakt</span></button></div><div id="rail" aria-label="Przejdź do roku"></div>
+<div class="zooms">
+<button data-action="out" title="Pomniejsz" aria-label="Pomniejsz"><i data-i="minus"></i></button>
+<button data-action="fit" title="Całe drzewo lub powrót do Wacława" id="scale">100%</button>
+<button data-action="in" title="Powiększ" aria-label="Powiększ"><i data-i="plus"></i></button>
+</div>
+</footer>
+<aside id="drawer" aria-label="Szczegóły" hidden>
+<div id="cap"><button id="back" data-action="back"><i data-i="left"></i>Wróć</button><small id="kind"></small><button data-action="close" id="close" title="Zamknij" aria-label="Zamknij"><i data-i="cross"></i></button></div>
+<div id="sheet"></div>
+</aside>
+
 </body></html>
