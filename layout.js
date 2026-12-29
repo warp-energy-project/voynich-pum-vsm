@@ -19,18 +19,18 @@ group(-1130,3000,'m85 st wg',257);group(-275,3000,'ant an',270);
 group(265,3060,'ar:98 jw fru:51 jnam',270);
 group(-265,3650,'sew:50 wac zof:104',265);
 group(-790,3650,'wa sta',255);group(535,3650,'cz wl jan zs',255);group(1740,3620,'jwi rwi gwi',250);
-group(-125,4060,'cor1 krz cor2',260);
+group(-645,4060,'kaz luc cor1 krz cor2',260);
 const art=[
 [-630,170],[-274,299],[140,326],[497,366],[265,530],[-133,580],[-518,652],[535,690],
 [-900,929],[-568,999],[372,950],[710,1015],[-1340,1300],[-362,1322],[2,1410],[-154,1680],[202,1745],[-475,1735],[556,1660],
 [-1125,2340],[-775,2360],[-1430,2600],[-438,2400],[10,2415],[-1360,3000],
 [-883,3245],[40,3255],[949,3340],[-570,3255],[-1190,3500],[-610,3400],[1358,3375],
-[-1210,3730],[1420,3785],[-545,3860],[584,3895],[-197,4015],[-652,4180],[542,4166],[-323,4298],[230,4338],[-684,4444],[714,4448]
+[-1210,3730],[1420,3785],[-545,3860],[584,3895],[-197,4015],[-652,4180],[542,4166],[-323,4298],[230,4338],[-985,4444],[714,4448]
 ];
 for(let p of P)if(p.y>2300)p.y+=270;for(let a of art)if(a[1]>2500)a[1]+=270;
 const taken=P.map(d=>[d.x,d.y-67,d.y+170,108]);
 const scenes=[];
-let tracks={f1:1140,f3:1950,f4:1530,f9:2305,f10:2360,f12:2420,f13:2480,f11:2812,f14:2845,f15:3525,f18:3960,s2:1890,jparents:1410,wi0:2870,ru0:2815,ur0:2920,wi1:3480,f16:3400,cg:1982,nn:2680};
+let tracks={f1:1140,f3:1950,f4:1530,f9:2305,f10:2360,f12:2420,f13:2480,f11:2812,f14:2845,f15:3525,f17:3920,f18:3960,s2:1890,jparents:1410,wi0:2870,ru0:2815,ur0:2920,wi1:3480,f16:3400,cg:1982,nn:2680};
 for(let k in tracks)if(tracks[k]>2300)tracks[k]+=270;
 const wires=[];
 function span(x,y,u,v,dash){
@@ -38,7 +38,7 @@ function span(x,y,u,v,dash){
  if(y===tracks.f15&&v===y&&x<265&&u>265){wires.push([x,y,256,y,dash],[274,y,u,v,dash]);return}
  wires.push([x,y,u,v,dash])
 }
-let rings=[],dots=[];
+let rings=[],dots=[],twinLabels=[];
 for(let [id,f] of Object.entries(F)){
  let pp=f.parents.map(k=>at[k]).sort((a,b)=>a.x-b.x),[a,b]=pp,mid=b?(a.x+b.x)/2:a.x,y=b?Math.max(a.y,b.y):a.y+145;
  if(b){
@@ -57,6 +57,14 @@ for(let [id,f] of Object.entries(F)){
  if(!f.kids.length)continue;
  let children=f.kids.map(k=>at[k]),t=tracks[id]??(y+Math.min(...children.map(c=>c.y)))/2;
  let xs=[mid,...children.map(c=>c.x)],dash=f.tentative||f.kids.every(k=>f.uncertain?.includes(k));
+ if(f.twins&&children.length===2){
+  const fork=(children[0].x+children[1].x)/2;
+  span(mid,y+(b?6:0),mid,t,dash);
+  span(mid,t,fork,t,dash);
+  dots.push([fork,t]);twinLabels.push([fork,t-15]);
+  for(let child of children)span(fork,t,child.x,child.y-54,false);
+  continue;
+ }
  span(mid,y+(b?6:0),mid,t,dash);
  span(Math.min(...xs),t,Math.max(...xs),t,dash);dots.push([mid,t]);
  for(let c of children)span(c.x,t,c.x,c.y-54,f.uncertain?.includes(c.id))
@@ -78,7 +86,7 @@ for(let [i,e] of E.filter(d=>!d.glyph).entries()){
 function syFromYear(y){return 170+(y-1600)*10}
 const origin=Math.max(2800,...[...P,...E].map(d=>Math.abs(d.glyph?d.offset:d.x)+240)),W=2*origin,H=Math.max(4950,...[...P,...E].map(d=>d.y+255));
 for(let d of [...P,...E])d.x=(d.glyph?d.offset:d.x)+origin;
-return {at,W,H,origin,wires,rings,dots}
+return {at,W,H,origin,wires,rings,dots,twinLabels}
 }
 if(typeof module==='object')module.exports=positionTree;
 

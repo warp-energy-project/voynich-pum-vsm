@@ -13,15 +13,16 @@ document.querySelectorAll('[data-i]').forEach(el=>el.innerHTML=ic(el.dataset.i))
 const esc=s=>String(s||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function ext(url,label){return /^https:\/\//.test(url)?'<a href="'+esc(url)+'" rel="noreferrer noopener" target="_blank">'+esc(label)+' ↗</a>':''}
 const st=$('stage'),world=$('world'),dr=$('drawer'),sheet=$('sheet'),rail=$('rail'),all=[...P,...E],byId=Object.fromEntries(all.map(d=>[d.id,d])),hist=$('history');
-const {at,W,H,origin,wires,rings:bands,dots}=positionTree(P,F,E);
+const {at,W,H,origin,wires,rings:bands,dots,twinLabels}=positionTree(P,F,E);
 world.style.width=W+'px';world.style.height=H+'px';
 const layer=$('edges');layer.setAttribute('width',W);layer.setAttribute('height',H);
 layer.innerHTML='<g transform="translate('+origin+' 0)">'+wires.map(([x,y,u,v,soft])=>'<path d="M'+x+' '+y+'L'+u+' '+v+'" '+(soft?'stroke-dasharray="6 6"':'')+'/>').join('')+
 dots.map(([x,y])=>'<path d="M'+x+' '+(y-4)+'l4 4-4 4-4-4Z" fill="#e1be77"/>').join('')+
+twinLabels.map(([x,y])=>'<text class="twins" text-anchor="middle" style="font-size:19px" x="'+x+'" y="'+y+'">Bliźnięta</text>').join('')+
 bands.map(([x,y,order])=>'<circle cx="'+(x-3)+'" cy="'+y+'" r="5.5"/><circle cx="'+(x+3)+'" cy="'+y+'" r="5.5"/>'+(order?'<text text-anchor="middle" x="'+x+'" y="'+(y-15)+'">'+order+'</text>':'')).join('')+'</g>';
 const base=()=>Math.min(1.18,Math.max(.69,Math.min(.90,st.clientWidth/462),st.clientWidth/1490));
 const minZoom=()=>Math.min(st.clientHeight/H,st.clientWidth/W),maxZoom=()=>Math.max(2.25,base()*2);
-function start(){closePanel();setHistory(true);resizeWorld(base());let span=st.clientHeight/sc;let mid=span>600?Math.max(at.wac.y+148,at.krz.y+139-span/2):at.wac.y+86;pan(origin+(st.clientWidth<605?131:8),mid,false);updateRail()}
+function start(){closePanel();setHistory(true);resizeWorld(base());let span=st.clientHeight/sc;let mid=span>600?Math.max(at.wac.y+148,at.krz.y+139-span/2):at.wac.y+86;pan(origin+(st.clientWidth<605?0:-112),mid,false);updateRail()}
 function browseSources(){
  const all=P.filter(p=>p.src||p.link||p.sources).sort((a,b)=>a.name.localeCompare(b.name,'pl'));
  return '<h2>Źródła rodzinne</h2><p class="sub">Każde nazwisko prowadzi do opisu osoby i dokumentów. W metrykach U oznacza urodzenie, M małżeństwo, Z zgon.</p><input id="filter" type="search" aria-label="Filtruj źródła" placeholder="Nazwisko, parafia lub akt…"><div id="matches">'+all.map(p=>row(p.id,p.name,p.a)).join('')+'</div>'
@@ -42,6 +43,7 @@ function age(p,e){
 function matchTerms(s,q){let hay=normalize(s);return normalize(q).trim().split(/\s+/).every(t=>hay.includes(t))}
 function displayName(p){return p.name+(p.maiden?' z d. '+p.maiden:'')}
 function hint(p){
+ if(p.id==='luc'||p.id==='kaz')return p.alias+' · bliźnięta';
  if(p.id==='jan')return 'brat Wacława';
  if(p.id==='jan1')return 'mąż Cecylii';
  if(p.id==='zs')return 'siostra Wacława';
@@ -52,7 +54,7 @@ const byName=(a,b)=>a.name.localeCompare(b.name,'pl')||(a.yr||0)-(b.yr||0);
 function number(a){return a.length>5?'<em class="'+(a.length>8?'tiny':'')+'">'+a+'</em>':a}
 function medal(d){if(d.kinOnly)return '<span class="medal"><span class="inside mono">'+esc(d.name[0])+'</span></span>';return '<span class="medal"><span class="inside">'+number(d.a)+'<u></u>'+number(d.z)+'</span></span>'}
 const loc=n=>'v'+n;
-$('nodes').innerHTML=P.map(p=>'<div class="person '+(p.separate?"separate ":"")+(p.name.length>17?'long':'')+'" id="n'+p.id+'" style="left:'+p.x+'px;top:'+(p.y-63)+'px"><button class="who" data-go="'+p.id+'" aria-label="'+p.name+(p.kinOnly?'':' '+p.a+' – '+p.z)+'">'+medal(p)+'<span class="name">'+p.name+'</span>'+(p.maiden?'<span class="maiden">z d. '+p.maiden+'</span>':'')+'</button>'+(p.village?'<button class="village" data-go="'+loc(p.village)+'">'+ic('pin')+p.village+'</button>':'')+'</div>').join('');
+$('nodes').innerHTML=P.map(p=>'<div class="person '+(p.separate?"separate ":"")+(p.name.length>17?'long':'')+'" id="n'+p.id+'" style="left:'+p.x+'px;top:'+(p.y-63)+'px"><button class="who" data-go="'+p.id+'" aria-label="'+p.name+(p.kinOnly?'':' '+p.a+' – '+p.z)+'">'+medal(p)+'<span class="name">'+p.name+'</span>'+((p.id==='luc'||p.id==='kaz')?'<span class="maiden">„'+esc(p.alias)+'”</span>':'')+(p.maiden?'<span class="maiden">z d. ' +p.maiden+'</span>':'')+'</button>'+(p.village?'<button class="village" data-go="'+loc(p.village)+'">'+ic('pin')+p.village+'</button>':'')+'</div>').join('');
 $('portraits').innerHTML=E.map(e=>'<button id="n'+e.id+'" data-go="'+e.id+'" class="event '+(e.glyph?"chronicle ": "")+([1764,1772,1773,1940,1943,1981].includes(e.yr)?'vert':'')+'" style="left:'+e.x+'px;top:'+e.y+'px">'+cover(e)+'<span class="year">'+e.label+'</span><span class="ename">'+e.title+'</span></button>').join('');
 const years=[1600,1683,1773,1791,1811,1822,1830,1845,1863,1892,1918,1920,1939,1956,1989].map(y=>[y,E.findLastIndex(e=>e.yr===y && (y!==1918||e.end===1918))]).filter(([,i])=>i>=0);
 const beh=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth';
@@ -92,10 +94,10 @@ function family(id){
  for(let f of own){
  let spouse=f.parents.find(k=>k!==id),n=f.order?.[id];
  if(spouse) h+='<h3>'+(n?(n===1?'Pierwsze':'Drugie')+' małżeństwo':'Małżeństwo')+'</h3>'+kin(spouse)+(f.event?'<div class="date">'+esc(f.event)+'</div>':'')+(f.quality?'<p class="sub">'+esc(f.quality)+'</p>':'');
- if(!spouse&&f.quality)h+='<p class="sub">'+esc(f.quality)+'</p>';if(f.kids.length)h+='<h3>'+(f.kids.length>1?'Dzieci':'Dziecko')+'</h3>'+f.kids.map(k=>kin(k,f)).join('')
+ if(!spouse&&f.quality)h+='<p class="sub">'+esc(f.quality)+'</p>';if(f.kids.length)h+='<h3>'+(f.twins?'Dzieci · bliźnięta':f.kids.length>1?'Dzieci':'Dziecko')+'</h3>'+f.kids.map(k=>kin(k,f)).join('')
  }
- if(sib.length)h+='<h3>'+(home.uncertain.includes(id)?'Możliwe rodzeństwo':'Rodzeństwo')+'</h3>'+sib.map(k=>kin(k,home)).join('');
- if(half.length)h+='<h3>Prawdopodobne rodzeństwo przyrodnie</h3>'+half.map(k=>kin(k)).join('');
+ if(sib.length)h+='<h3>'+(home.twins?'Brat bliźniak':home.uncertain.includes(id)?'Możliwe rodzeństwo':'Rodzeństwo')+'</h3>'+sib.map(k=>kin(k,home)).join('');
+ if(half.length)h+='<h3>'+([F.f17,F.f18].includes(home)?'Rodzeństwo przyrodnie':'Prawdopodobne rodzeństwo przyrodnie')+'</h3>'+half.map(k=>kin(k)).join('');
  return h
 }
 const contact=name=>'<div class="sources"><small>Archiwum rodzinne</small>Masz zdjęcie, metrykę lub wspomnienie? <a href="mailto:tomasz.grab37@gmail.com?subject='+encodeURIComponent('Kronika Gierachów'+(name?' — '+name:''))+'">Napisz do Tomasza</a></div>';
@@ -108,7 +110,7 @@ function details(p){
 function person(p){
  const events=E.filter(e=>cue(p,e)||overlap(p,e));mark(p.id,[...events.map(e=>e.id),...relatives(p.id).near]);
  let t='<div class="profile">'+medal(p)+'<div><h2>'+esc(p.name)+'</h2>'+(p.maiden?'<div class="intro">z domu '+esc(p.maiden)+'</div>':'')+jump(p)+'</div></div>';
- if(p.kinOnly)return t+(p.id==='zs'?'<p>Siostra Wacława Gieracha</p>':'')+'<section id="kin">'+family(p.id)+'</section>';
+ if(p.kinOnly)return t+(p.id==='luc'?'<p>W rodzinie nazywany Lutkiem. Brat bliźniak Kazimierza.</p>':'')+(p.id==='zs'?'<p>Siostra Wacława Gieracha</p>':'')+'<section id="kin">'+family(p.id)+'</section>';
  if(p.status)t+='<div class="badge">'+esc(p.status)+'</div>';if(p.separate)t+='<p class="note">Osobna rodzina z metryk. Nie ustaliliśmy jej pokrewieństwa z przodkami Wacława.</p>';
  if(p.b)t+='<div>Ur. '+(p.id==='zof'?'ok. ':'')+esc(p.b)+(p.bp?' · '+esc(p.bp):'')+'</div>';
  if(p.christ)t+='<div>Chrzest '+esc(p.christ)+'</div>';
@@ -240,4 +242,4 @@ function fromHash(){let id=location.hash.match(/^#osoba-([a-z0-9]+)$/)?.[1];if(i
 start();viewBeforeResize=center();fromHash();window.addEventListener('hashchange',fromHash);
 
 }
-fetch('drzewo.json?v=261229p').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(readTree).catch(e=>{console.error(e);document.querySelector('main').innerHTML='<p style="padding:30px">Nie udało się wczytać drzewa. Odśwież stronę, by ponowić próbę.</p>'});
+fetch('drzewo.json?v=261229t').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(readTree).catch(e=>{console.error(e);document.querySelector('main').innerHTML='<p style="padding:30px">Nie udało się wczytać drzewa. Odśwież stronę, by ponowić próbę.</p>'});

@@ -967,7 +967,7 @@
     "Wincencin"
    ],
    "memory": "Bliscy wspominają Wacława jako sapera 2. Armii Wojska Polskiego. Według ich relacji koniec wojny zastał go w Pradze. Po wojnie osiadł w Wincencinie. Przez pierwsze lata mieszkał tam w innym domu. Rodzina datuje objęcie gospodarstwa na około 1949–1952. Dokładna data, powierzchnia ziemi i podstawa jej przyznania wymagają potwierdzenia.",
-   "research": "Według rodziny pierwszą żoną Wacława była Seweryna z Błaszczuków, a drugą Zofia z Wilczyńskich. Z Zofią miał Marię, Krzysztofa i Mirosławę. Wacław zmarł w wieku 72 lat. Na jego tablicy w Wereszczynie widnieje data 18 października 1995 r."
+   "research": "Według rodziny Wacław i jego pierwsza żona, Seweryna z Błaszczuków, mieli bliźniaków Kazimierza i Lucjana. Z drugą żoną, Zofią z Wilczyńskich, miał troje dzieci, Marię, Krzysztofa i Mirosławę. Wacław zmarł w wieku 72 lat. Na jego tablicy w Wereszczynie widnieje data 18 października 1995 r."
   },
   "sew": {
    "name": "Seweryna Gierach",
@@ -982,14 +982,15 @@
    "alias": "Gierah",
    "grave": "Cmentarz parafialny w Wereszczynie · D 1382 (?)",
    "link": "https://mogily.pl/wereszczyn/GierahSeweryna_2685509",
-   "bio": "Według rodziny pierwsza żona Wacława. Na tablicy widnieje pisownia „Seweryna Gierah z rodziny Błaszczuków”. Powiązanie z rodziną wymaga potwierdzenia w metrykach. Wacław był już wdowcem, gdy poznał Zofię Wilczyńską. Nie odnaleźliśmy jeszcze aktu pierwszego ślubu ani dokumentu wyjaśniającego, skąd pochodziła Seweryna.",
+   "bio": "Według rodziny Seweryna z Błaszczuków była pierwszą żoną Wacława Gieracha i matką bliźniaków Kazimierza i Lucjana. Na tablicy widnieje pisownia „Seweryna Gierah z rodziny Błaszczuków”. Powiązanie z rodziną wymaga potwierdzenia w metrykach. Wacław był już wdowcem, gdy poznał Zofię Wilczyńską. Nie odnaleźliśmy jeszcze aktu pierwszego ślubu ani dokumentu wyjaśniającego, skąd pochodziła Seweryna.",
    "a": "?",
    "z": "1949?",
    "village": "",
    "yr": null,
    "last": 1949,
    "places": [],
-   "research": "Przy nazwisku na tablicy i w indeksie cmentarnym pojawiają się różne odczyty wieku. Nie wyliczamy na tej podstawie roku urodzenia. Data zgonu i numer grobu dotyczą prawdopodobnego dopasowania."
+   "research": "Przy nazwisku na tablicy i w indeksie cmentarnym pojawiają się różne odczyty wieku. Nie wyliczamy na tej podstawie roku urodzenia. Data zgonu i numer grobu dotyczą prawdopodobnego dopasowania.",
+   "memory": "Bliscy opowiadali, że Seweryna zmarła przy porodzie synów. Tablica na cmentarzu w Wereszczynie nie podaje przyczyny śmierci. Nie wiemy, czy zapisana na niej data jest również dniem narodzin bliźniąt."
   },
   "zof": {
    "name": "Zofia Gierach",
@@ -1035,7 +1036,7 @@
    "z": "2007",
    "village": "",
    "places": [],
-   "bio": "Syn Wacława Gieracha i Zofii z Wilczyńskich, brat Marii i Mirosławy. Rodzice mieszkali w Wincencinie. Nie ustaliliśmy dotąd, gdzie urodził się Krzysztof ani gdzie mieszkał w dorosłym życiu.",
+   "bio": "Syn Wacława Gieracha i Zofii z Wilczyńskich, brat Marii i Mirosławy. Z pierwszego małżeństwa ojca miał dwóch przyrodnich braci, bliźniaków Kazimierza i Lucjana. Rodzice mieszkali w Wincencinie. Nie ustaliliśmy dotąd, gdzie urodził się Krzysztof ani gdzie mieszkał w dorosłym życiu.",
    "research": "Zmarł 8 stycznia 2007 r. i został pochowany z matką w Wereszczynie. Tablica podaje 53 lata życia, indeks cmentarny rok urodzenia 1954. Jeśli wiek oznacza ukończone lata, urodził się między 9 stycznia 1953 a 8 stycznia 1954 r."
   },
   "jw": {
@@ -1892,6 +1893,33 @@
    "link": "https://mogily.pl/wereszczyn/GierachJan_2685806",
    "memory": "Rodzina wiąże Jana z Wincencinem i rozpoznaje jego grób w sektorze D na cmentarzu parafialnym w Wereszczynie. Z rodzinnych opowieści wynika, że przez pewien czas mógł mieszkać z matką. Nie wiadomo, czy rzeczywiście prowadzili wspólny dom.",
    "research": "Na tablicy widnieje data 18 kwietnia 1967 r. i wiek 35 lat. Jeśli były to ukończone lata, Jan urodził się między 19 kwietnia 1931 a 18 kwietnia 1932 r. Indeks podaje rok 1932. Nie odnaleźliśmy jeszcze jego metryki urodzenia ani potwierdzenia miejsca narodzin. Grób nr 1561 sąsiaduje w numeracji z grobem Zofii i Krzysztofa oraz z grobem Wacława."
+  },
+  "kaz": {
+   "name": "Kazimierz Gierach",
+   "alias": "Kazik",
+   "a": "~1949",
+   "z": "?",
+   "b": "ok. 1949",
+   "yr": 1949,
+   "last": null,
+   "village": "",
+   "places": [],
+   "status": "Relacja rodzinna",
+   "bio": "Kazimierz, nazywany w rodzinie Kazikiem, i jego brat bliźniak Lucjan, zwany Lutkiem, byli synami Wacława Gieracha i jego pierwszej żony Seweryny z Błaszczuków. Z drugiego małżeństwa ojca z Zofią Wilczyńską mieli troje przyrodniego rodzeństwa. Byli to Maria, Krzysztof i Mirosława.",
+   "memory": "Rodzina wspomina, że Seweryna zmarła przy porodzie bliźniąt. Nie znamy jeszcze dokładnej daty ani miejsca ich urodzenia. Nie udało się też ustalić, gdzie Kazimierz mieszkał w dorosłym życiu.",
+   "research": "Na cmentarzu w Wereszczynie znajduje się grób Kazimierza Gieracha (sektor F, nr 601). Według napisu na tablicy zmarł 23 października 2006 r. w wieku 57 lat. Rocznik 1949 podany w indeksie pasuje do relacji rodziny. Nie potwierdziliśmy, czy w tym grobie spoczywa brat Lucjana, dlatego data jego śmierci pozostaje otwarta.",
+   "src": "Relacje rodzinne z 26 i 29 grudnia 2026 r. o synach Wacława i Seweryny. Fotografia tablicy oraz indeks parafialny w Wereszczynie dotyczą możliwego dopasowania. Szukamy aktów urodzenia lub chrztu bliźniąt.",
+   "sources": [
+    [
+     "Grób F 601 w Wereszczynie · do sprawdzenia",
+     "https://mogily.pl/wereszczyn/GierachKazimierz_2684306"
+    ]
+   ]
+  },
+  "luc": {
+   "name": "Lucjan",
+   "alias": "Lutek",
+   "kinOnly": true
   }
  },
  "families": {
@@ -2058,14 +2086,18 @@
     "sew",
     "wac"
    ],
-   "kids": [],
+   "kids": [
+    "kaz",
+    "luc"
+   ],
    "event": "",
    "uncertain": [],
-   "quality": "Pierwsze małżeństwo według rodziny.",
+   "quality": "Pierwsze małżeństwo i narodziny bliźniąt znamy z relacji rodziny.",
    "order": {
     "wac": 1
    },
-   "tentative": true
+   "tentative": true,
+   "twins": true
   },
   "f18": {
    "parents": [
@@ -3609,7 +3641,7 @@
    "url": "https://muzeumwarszawy.pl/swieto-starego-miasta-2019/",
    "day": 722,
    "glyph": 66,
-   "offset": -998,
+   "offset": -1250,
    "y": 4320
   },
   {
@@ -3985,6 +4017,9 @@
   },
   "wa": {
    "1918": "Rok urodzenia i chrztu"
+  },
+  "kaz": {
+   "1949": "Przybliżony rok urodzenia według relacji rodziny"
   }
  }
 }
