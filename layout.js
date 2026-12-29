@@ -19,7 +19,7 @@ group(-1130,3000,'m85 st wg',257);group(-275,3000,'ant an',270);
 group(265,3060,'ar:98 jw fru:51 jnam',270);
 group(-265,3650,'sew:50 wac zof:104',265);
 group(900,3620,'jwi rwi gwi',250);
-group(135,4060,'krz');
+group(-125,4060,'cor1 krz cor2',260);
 const art=[
 [-630,170],[-274,299],[140,326],[497,366],[265,530],[-133,580],[-518,652],[535,690],
 [-900,929],[-568,999],[372,950],[710,1015],[-1340,1300],[-362,1322],[2,1410],[-154,1680],[202,1745],[-475,1735],[556,1660],
@@ -58,7 +58,7 @@ for(let [id,f] of Object.entries(F)){
  for(let c of children)span(c.x,t,c.x,c.y-54,f.uncertain?.includes(c.id))
 }
 const blocks=[...taken,...wires.map(([x,y,u,v])=>[(x+u)/2,Math.min(y,v)-1,Math.max(y,v)+1,Math.abs(u-x)/2+3])];
-for(let [i,e] of E.entries()){
+for(let [i,e] of E.filter(d=>!d.glyph).entries()){
  const [sx,sy]=art[i]||[400+325*(i%4),syFromYear(e.yr)];
  let best=Infinity;
  for(let dx=-960;dx<=960;dx+=12)for(let dy=-220;dy<=220;dy+=10){
@@ -72,8 +72,8 @@ for(let [i,e] of E.entries()){
  scenes.push([e.x,e.y])
 }
 function syFromYear(y){return 170+(y-1600)*10}
-const origin=Math.max(2800,...[...P,...E].map(d=>Math.abs(d.x)+240)),W=2*origin,H=Math.max(4950,...[...P,...E].map(d=>d.y+255));
-for(let d of [...P,...E])d.x+=origin;
+const origin=Math.max(2800,...[...P,...E].map(d=>Math.abs(d.glyph?d.offset:d.x)+240)),W=2*origin,H=Math.max(4950,...[...P,...E].map(d=>d.y+255));
+for(let d of [...P,...E])d.x=(d.glyph?d.offset:d.x)+origin;
 return {at,W,H,origin,wires,rings,dots}
 }
 if(typeof module==='object')module.exports=positionTree;

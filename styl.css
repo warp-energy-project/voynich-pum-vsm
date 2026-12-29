@@ -510,3 +510,17 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 */
+/* Rocznik rodzinny */
+.event.chronicle{width:196px;height:130px;transform:translate(-50%,-50%);justify-content:center;align-items:center;gap:2px;padding:0;background:radial-gradient(ellipse closest-side,rgba(207,166,89,.10),transparent)}
+.event.chronicle .year{margin:0;font-size:28px}
+.event.chronicle .year:before,.event.chronicle .year:after{width:32px}
+.event.chronicle .ename{font:16px/1.15 Lo,serif;max-width:194px;margin:0;text-wrap:balance}
+.sigil{height:35px;width:51px;color:#d9b676;opacity:.89;filter:drop-shadow(0 1px 3px #081f19);transition:transform .2s}
+.event.chronicle:is(:hover,.lit,.sel,:focus-visible) .sigil{color:#ffe2a6;opacity:1;transform:translateY(-3px)}
+.imprint .sigil{width:77px;height:54px}
+#sheet .annual{border-left:2px solid #af8d5280;padding-left:14px;margin:21px 0}
+#sheet .annual small{color:#d5c5a4;line-height:1.4}
+#sheet .annual .row{font:20px/1.14 Cg;color:#f3d497;padding:6px 0;min-height:44px;border-bottom:0;gap:4px}
+#sheet .annual p{margin:3px 0;line-height:1.55}
+#sheet .sources a{overflow-wrap:anywhere}
+#sheet .profile .inside.mono,.inside.mono{font:34px/1 Cg;color:#ffdfa1}

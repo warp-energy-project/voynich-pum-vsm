@@ -1611,6 +1611,14 @@
    "z": "?",
    "village": "",
    "places": []
+  },
+  "cor1": {
+   "name": "Maria",
+   "kinOnly": true
+  },
+  "cor2": {
+   "name": "Mirosława",
+   "kinOnly": true
   }
  },
  "families": {
@@ -1786,7 +1794,9 @@
     "zof"
    ],
    "kids": [
-    "krz"
+    "cor1",
+    "krz",
+    "cor2"
    ],
    "event": "",
    "uncertain": [],
@@ -2088,6 +2098,32 @@
    "day": null
   },
   {
+   "id": "h1739",
+   "yr": 1739,
+   "end": 1739,
+   "label": "1739",
+   "title": "Pokój w Belgradzie",
+   "description": "Austria i Imperium Osmańskie zakończyły wojnę. Według postanowień traktatu północna Serbia z Belgradem wróciła pod rządy osmańskie.",
+   "url": "https://www.mi.sanu.ac.rs/muzej.beograd/d/eng/sad/hron_6.htm",
+   "day": null,
+   "glyph": "c",
+   "offset": -1044,
+   "y": 709
+  },
+  {
+   "id": "h1750",
+   "yr": 1750,
+   "end": 1750,
+   "label": "1750",
+   "title": "Śmierć Jana Sebastiana Bacha",
+   "description": "28 lipca w Lipsku zmarł Jan Sebastian Bach. Przez ostatnie 27 lat życia był tam kantorem kościoła św. Tomasza.",
+   "url": "https://bibliotekapiosenki.pl/osoby/Bach_Johann_Sebastian",
+   "day": 728,
+   "glyph": "m",
+   "offset": 1030,
+   "y": 816
+  },
+  {
    "id": "e8",
    "label": "1764",
    "title": "Elekcja Stanisława Augusta",
@@ -2135,6 +2171,58 @@
    "cc": "",
    "art": "https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Porta_%E2%80%93_Ritratto_di_papa_Clemente_XIV_%28c._1770%29.jpg",
    "day": null
+  },
+  {
+   "id": "h1785",
+   "yr": 1785,
+   "end": 1785,
+   "label": "1785",
+   "title": "Balet na dworze króla",
+   "description": "Do Warszawy przybyła grupa tancerzy ze szkoły Antoniego Tyzenhauza. Pod opieką Stanisława Augusta stworzyli królewski zespół baletowy.",
+   "url": "https://teatrwielki.pl/en/polish-national-ballet/polish-national-ballet-history/anniversaries",
+   "day": null,
+   "glyph": "m",
+   "offset": -1290,
+   "y": 1030
+  },
+  {
+   "id": "h1788",
+   "yr": 1788,
+   "end": 1788,
+   "label": "1788",
+   "title": "Początek Sejmu Wielkiego",
+   "description": "6 października w Warszawie rozpoczęły się obrady Sejmu Czteroletniego. W czasie tych obrad posłowie uchwalili później Konstytucję 3 maja.",
+   "url": "https://orka.sejm.gov.pl/kronika.nsf/0/E4835938EFE84EACC1258749002A9732/%24File/kronika021_9.pdf#page=9",
+   "day": 1006,
+   "glyph": "c",
+   "offset": -1560,
+   "y": 1090
+  },
+  {
+   "id": "h1789",
+   "yr": 1789,
+   "end": 1789,
+   "label": "1789",
+   "title": "Czarna procesja",
+   "description": "Przedstawiciele miast królewskich ubrani na czarno upomnieli się w Warszawie o prawa mieszczan. Na ich czele stanął Jan Dekert.",
+   "url": "https://dzieje.pl/kalendarz-historyczny/13/01",
+   "day": null,
+   "glyph": "c",
+   "offset": -1720,
+   "y": 1290
+  },
+  {
+   "id": "h1790",
+   "yr": 1790,
+   "end": 1790,
+   "label": "1790",
+   "title": "Przymierze z Prusami",
+   "description": "29 marca Rzeczpospolita zawarła z Prusami układ o wzajemnej pomocy. Trwały wtedy obrady Sejmu Wielkiego.",
+   "url": "https://muzhp.pl/kalendarium/zawarcie-przymierza-polsko-pruskiego",
+   "day": 329,
+   "glyph": "c",
+   "offset": -1065,
+   "y": 1130
   },
   {
    "id": "e12",
@@ -2211,6 +2299,97 @@
    "day": null
   },
   {
+   "id": "h1808",
+   "yr": 1808,
+   "end": 1808,
+   "label": "1808",
+   "title": "Urzędowe księgi metrykalne",
+   "description": "W Księstwie Warszawskim wprowadzono świecką rejestrację stanu cywilnego według Kodeksu Napoleona. Przy aktach ślubu gromadzono też odpisy metryk, dziś pomocne przy szukaniu wcześniejszych pokoleń.",
+   "url": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/96476",
+   "day": null,
+   "glyph": "b",
+   "offset": -2339,
+   "y": 1380
+  },
+  {
+   "id": "h1809",
+   "yr": 1809,
+   "end": 1809,
+   "label": "1809",
+   "title": "Bitwa pod Raszynem",
+   "description": "19 kwietnia na drodze do Warszawy wojska księcia Józefa Poniatowskiego stawiły opór liczniejszej armii austriackiej.",
+   "url": "https://bazhum.muzhp.pl/media/texts/scripta-historica-d-supskie-studia-historyczne/2022-tom-28/5-piecyk_7269VKf.pdf#page=1",
+   "day": 419,
+   "glyph": "c",
+   "offset": -2097,
+   "y": 1290
+  },
+  {
+   "id": "h1810",
+   "yr": 1810,
+   "end": 1810,
+   "label": "1810",
+   "title": "Chopin w Żelazowej Woli",
+   "description": "W oficynie dworu w Żelazowej Woli urodził się Fryderyk Chopin. Jeszcze w tym samym roku jego rodzina przeniosła się do Warszawy.",
+   "url": "https://chopin.nifc.pl/en/chopin/osoba/1_chopin_fryderyk",
+   "day": null,
+   "glyph": "m",
+   "offset": -1855,
+   "y": 1445
+  },
+  {
+   "id": "h1811",
+   "yr": 1811,
+   "end": 1811,
+   "label": "1811",
+   "title": "Szkoła Bogusławskiego",
+   "description": "W Warszawie Wojciech Bogusławski otworzył szkołę dla przyszłych aktorów. Uczniowie mogli po raz pierwszy w mieście uczyć się zawodu w osobnej szkole teatralnej.",
+   "url": "https://akademia.at.edu.pl/historia/",
+   "day": null,
+   "glyph": "m",
+   "offset": -2339,
+   "y": 1655
+  },
+  {
+   "id": "h1812",
+   "yr": 1812,
+   "end": 1812,
+   "label": "1812",
+   "title": "Wyprawa na Rosję",
+   "description": "Wielka Armia Napoleona, a wraz z nią oddziały polskie, ruszyła na Rosję. Podczas wyprawy coraz trudniej było dostarczać wojsku żywność i zaopatrzenie.",
+   "url": "https://dzieje.pl/aktualnosci/200-rocznica-kampanii-rosyjskiej-napoleona-bonaparte",
+   "day": null,
+   "glyph": "c",
+   "offset": 1340,
+   "y": 975
+  },
+  {
+   "id": "h1813",
+   "yr": 1813,
+   "end": 1813,
+   "label": "1813",
+   "title": "Poniatowski pod Lipskiem",
+   "description": "19 października, podczas odwrotu wojsk Napoleona po bitwie pod Lipskiem, w nurtach Elstery zginął książę Józef Poniatowski.",
+   "url": "https://dzieje.pl/aktualnosci/200-lat-temu-pod-lipskiem-polegl-ksiaze-jozef-poniatowski",
+   "day": 1019,
+   "glyph": "c",
+   "offset": -2097,
+   "y": 1740
+  },
+  {
+   "id": "h1814",
+   "yr": 1814,
+   "end": 1814,
+   "label": "1814",
+   "title": "Dyplomaci w Wiedniu",
+   "description": "Do Wiednia zjechali przedstawiciele państw europejskich. Jednym z pytań, na które mieli odpowiedzieć, był dalszy los Księstwa Warszawskiego.",
+   "url": "https://zpe.gov.pl/a/przeczytaj/Dx736h2AQ",
+   "day": null,
+   "glyph": "c",
+   "offset": -1855,
+   "y": 1640
+  },
+  {
    "id": "e18",
    "label": "1815",
    "title": "Kongres wiedeński",
@@ -2221,6 +2400,188 @@
    "credit": "Obrady kongresu wiedeńskiego, Rijksmuseum",
    "art": "https://commons.wikimedia.org/wiki/File:Afgevaardigden_op_het_Congres_van_Wenen%2C_1814-1815_Der_Wiener_Congress_1815._Sitzung_der_Bevollm%C3%A4chtigten_der_acht_an_dem_Tractate_von_Paris_betheiligten_M%C3%A4chte_%28titel_op_object%29%2C_RP-P-OB-87.274_%28cropped%29.jpg",
    "day": null
+  },
+  {
+   "id": "h1816",
+   "yr": 1816,
+   "end": 1816,
+   "label": "1816",
+   "title": "Uniwersytet w Warszawie",
+   "description": "19 listopada Aleksander I podpisał akt założenia uczelni. Na pięciu wydziałach można było studiować między innymi prawo, medycynę i sztuki piękne.",
+   "url": "https://www.uw.edu.pl/historia/xix/1816-2/",
+   "day": 1119,
+   "glyph": "b",
+   "offset": 878,
+   "y": 1370
+  },
+  {
+   "id": "h1817",
+   "yr": 1817,
+   "end": 1817,
+   "label": "1817",
+   "title": "Pierwszy druk Chopina",
+   "description": "W Warszawie ukazał się drukiem Polonez g-moll siedmioletniego Fryderyka Chopina. Był to pierwszy wydany utwór kompozytora.",
+   "url": "https://www.chopin.pl/wydawnictwa_nutowe.pl.html",
+   "day": null,
+   "glyph": "m",
+   "offset": -1855,
+   "y": 1850
+  },
+  {
+   "id": "h1818",
+   "yr": 1818,
+   "end": 1818,
+   "label": "1818",
+   "title": "Inauguracja uczelni",
+   "description": "14 maja odbyło się uroczyste otwarcie Królewskiego Uniwersytetu Warszawskiego. Od podpisania aktu założycielskiego minęło półtora roku.",
+   "url": "https://www.uw.edu.pl/uniwersytet/historia-uw/?highlight=wyk%2F%2F%2Fpage%2F4%2Fpage%2F4%2Fpage%2F3%2Fpage%2F3%2Fpage%2F3%2Fpage%2F2%2Fpage%2F36%2Fpage%2F4%2Fpage%2F4%2Fpage%2F40%2Fpage%2F3",
+   "day": 514,
+   "glyph": "b",
+   "offset": 625,
+   "y": 1280
+  },
+  {
+   "id": "h1819",
+   "yr": 1819,
+   "end": 1819,
+   "label": "1819",
+   "title": "Cenzura w Królestwie",
+   "description": "Władze Królestwa Polskiego wprowadziły cenzurę prasy. Redakcje musiały przedstawiać teksty urzędnikom przed oddaniem ich do druku.",
+   "url": "https://zpe.gov.pl/pdf/PIZ4OCNJA#page=15",
+   "day": null,
+   "glyph": "b",
+   "offset": -1613,
+   "y": 1609
+  },
+  {
+   "id": "h1820",
+   "yr": 1820,
+   "end": 1820,
+   "label": "1820",
+   "title": "Plan osad fabrycznych",
+   "description": "18 września namiestnik Józef Zajączek podpisał zarządzenie o zakładaniu osad fabrycznych. Otworzyło ono drogę do przemysłowego rozwoju Łodzi.",
+   "url": "https://lodz.pl/artykul/jak-powstawala-lodz-przemyslowa-rocznica-podpisania-zarzadzenia-wedlug-rembielinskiego-63971/",
+   "day": 918,
+   "glyph": "f",
+   "offset": -1141,
+   "y": 1880
+  },
+  {
+   "id": "h1821",
+   "yr": 1821,
+   "end": 1821,
+   "label": "1821",
+   "title": "Sukiennicy w Łodzi",
+   "description": "Władze Królestwa Polskiego wybrały Łódź na osadę dla sukienników. Na południe od starej zabudowy zaczęto planować miejsce na domy i warsztaty.",
+   "url": "https://uml.lodz.pl/files/public/user_upload2/2025/12/Mapa_szlak_architektoniczny.pdf#page=1",
+   "day": null,
+   "glyph": "f",
+   "offset": -1129,
+   "y": 1650
+  },
+  {
+   "id": "h1822",
+   "yr": 1822,
+   "end": 1822,
+   "label": "1822",
+   "title": "„Ballady i romanse”",
+   "description": "W wileńskiej drukarni Józefa Zawadzkiego wyszedł pierwszy tom „Poezji” Adama Mickiewicza. Zawarte w nim „Ballady i romanse” wyznaczają początek polskiego romantyzmu.",
+   "url": "https://www.bn.org.pl/wystawa-skarbow-biblioteki-narodowej/wystawa-stala/obiekty/sala-literatury/ballady-i-romanse/",
+   "day": null,
+   "glyph": "b",
+   "offset": -899,
+   "y": 1875
+  },
+  {
+   "id": "h1823",
+   "yr": 1823,
+   "end": 1823,
+   "label": "1823",
+   "title": "Nowe Miasto w Łodzi",
+   "description": "Dobiegło końca wytyczanie osady sukienniczej na południe od rzeki Łódki. Jej centrum stanowił ośmioboczny rynek, dzisiejszy plac Wolności.",
+   "url": "https://bip.uml.lodz.pl/uploads/tx_edgeregisters/467400/15468/BAr_Nowe-Miasto_20241220.pdf#page=2",
+   "day": null,
+   "glyph": "f",
+   "offset": -887,
+   "y": 1720
+  },
+  {
+   "id": "h1824",
+   "yr": 1824,
+   "end": 1824,
+   "label": "1824",
+   "title": "Proces filomatów",
+   "description": "W Wilnie zakończyło się śledztwo w sprawie tajnych stowarzyszeń młodzieży. Wśród skazanych na wyjazd w głąb Rosji był Adam Mickiewicz.",
+   "url": "https://zpe.gov.pl/watek/LP491JJ1BM/188/a/linia-chronologiczna/DBXUSAMO5",
+   "day": null,
+   "glyph": "b",
+   "offset": -645,
+   "y": 1890
+  },
+  {
+   "id": "h1825",
+   "yr": 1825,
+   "end": 1825,
+   "label": "1825",
+   "title": "Kredyt dla ziemian",
+   "description": "W Warszawie powstało Towarzystwo Kredytowe Ziemskie. Właściciele majątków mogli zaciągać długoterminowe pożyczki zabezpieczone na ziemi.",
+   "url": "https://www.warszawa1939.pl/node/97447",
+   "day": null,
+   "glyph": "b",
+   "offset": 1900,
+   "y": 1845
+  },
+  {
+   "id": "h1826",
+   "yr": 1826,
+   "end": 1826,
+   "label": "1826",
+   "title": "Chopin u Elsnera",
+   "description": "Jesienią Fryderyk Chopin rozpoczął naukę w warszawskiej Szkole Głównej Muzyki. Jego nauczycielem kompozycji był Józef Elsner.",
+   "url": "https://sklep.uw.edu.pl/wp-content/uploads/2015/02/chopin_uw_eng_spreads.pdf#page=2",
+   "day": null,
+   "glyph": "m",
+   "offset": -645,
+   "y": 1645
+  },
+  {
+   "id": "h1827",
+   "yr": 1827,
+   "end": 1827,
+   "label": "1827",
+   "title": "Spis miast i wsi",
+   "description": "Wydano „Tabellę miast, wsi, osad Królestwa Polskiego”. Można w niej sprawdzić, ile domów i mieszkańców liczyły nawet małe wsie z rodzinnych metryk.",
+   "url": "https://stat.gov.pl/spisy-powszechne/narodowe-spisy-powszechne/historia-spisow/",
+   "day": null,
+   "glyph": "b",
+   "offset": 970,
+   "y": 1876
+  },
+  {
+   "id": "h1828",
+   "yr": 1828,
+   "end": 1828,
+   "label": "1828",
+   "title": "Otwarcie Banku Polskiego",
+   "description": "6 maja w Warszawie zaczął działać Bank Polski. Oprócz emisji pieniądza zajmował się finansowaniem rozwoju przemysłu.",
+   "url": "https://nbp.pl/wp-content/uploads/2022/05/zarys-historii-polskiej-bankowosci-centralnej.pdf#page=9",
+   "day": 506,
+   "glyph": "b",
+   "offset": -403,
+   "y": 1700
+  },
+  {
+   "id": "h1829",
+   "yr": 1829,
+   "end": 1829,
+   "label": "1829",
+   "title": "Koronacja w Warszawie",
+   "description": "24 maja w Zamku Królewskim w Warszawie car Mikołaj I koronował się na króla Polski.",
+   "url": "https://muzhp.pl/kalendarium/w-warszawie-odbyla-sie-koronacja-cara-mikolaja-i-na-krola-polski",
+   "day": 524,
+   "glyph": "c",
+   "offset": -403,
+   "y": 1890
   },
   {
    "id": "e19",
@@ -2236,6 +2597,227 @@
    "day": 1129
   },
   {
+   "id": "h1831",
+   "yr": 1831,
+   "end": 1831,
+   "label": "1831",
+   "title": "Olszynka Grochowska",
+   "description": "25 lutego na przedpolach Warszawy wojsko polskie powstrzymało natarcie armii rosyjskiej. Bitwa pod Grochowem należała do największych starć powstania listopadowego.",
+   "url": "https://muzhp.pl/kalendarium/bitwa-pod-olszynka-grochowska",
+   "day": 225,
+   "glyph": "c",
+   "offset": -2190,
+   "y": 2295
+  },
+  {
+   "id": "h1832",
+   "yr": 1832,
+   "end": 1832,
+   "label": "1832",
+   "title": "Statut Organiczny",
+   "description": "Po klęsce powstania listopadowego Mikołaj I zastąpił konstytucję Królestwa Polskiego Statutem Organicznym. Królestwo utraciło własny sejm i odrębne wojsko.",
+   "url": "https://zpe.gov.pl/pdf/PBZRlMV11#page=6",
+   "day": null,
+   "glyph": "c",
+   "offset": 454,
+   "y": 2290
+  },
+  {
+   "id": "h1833",
+   "yr": 1833,
+   "end": 1833,
+   "label": "1833",
+   "title": "Otwarcie Teatru Wielkiego",
+   "description": "24 lutego publiczność zobaczyła pierwszy spektakl operowy w nowym Teatrze Wielkim w Warszawie. Na scenie wystawiono „Cyrulika sewilskiego” Rossiniego.",
+   "url": "https://teatrwielki.pl/teatr/aktualnosci/aktualnosc/rocznica-pierwszego-spektaklu-w-teatrze-wielkim/",
+   "day": 224,
+   "glyph": "m",
+   "offset": 1440,
+   "y": 2350
+  },
+  {
+   "id": "h1834",
+   "yr": 1834,
+   "end": 1834,
+   "label": "1834",
+   "title": "„Pan Tadeusz” w Paryżu",
+   "description": "Adam Mickiewicz ukończył w Paryżu „Pana Tadeusza”. Jeszcze w tym samym roku ukazało się pierwsze, dwutomowe wydanie poematu.",
+   "url": "https://dzieje.pl/kultura-i-sztuka/litwa-inwokacje-z-pana-tadeusza-przeczytano-w-27-jezykach",
+   "day": null,
+   "glyph": "b",
+   "offset": 492,
+   "y": 2445
+  },
+  {
+   "id": "h1835",
+   "yr": 1835,
+   "end": 1835,
+   "label": "1835",
+   "title": "Budowa Białej Fabryki",
+   "description": "Przy ulicy Piotrkowskiej w Łodzi Ludwik Geyer rozpoczął budowę fabryki włókienniczej. Tynkowane na biało ściany dały początek jej dzisiejszej nazwie.",
+   "url": "https://uml.lodz.pl/files/public/uploads/pomnik_historii_przewodnik_mini.pdf#page=10",
+   "day": null,
+   "glyph": "f",
+   "offset": 713,
+   "y": 2470
+  },
+  {
+   "id": "h1836",
+   "yr": 1836,
+   "end": 1836,
+   "label": "1836",
+   "title": "Zaręczyny Chopina",
+   "description": "9 września w Dreźnie Fryderyk Chopin oświadczył się Marii Wodzińskiej. Rodzina przyjęła oświadczyny pod warunkiem zachowania ich w tajemnicy.",
+   "url": "https://www.chopin.pl/np/in_painting.en.html",
+   "day": 909,
+   "glyph": "m",
+   "offset": -2490,
+   "y": 2350
+  },
+  {
+   "id": "h1837",
+   "yr": 1837,
+   "end": 1837,
+   "label": "1837",
+   "title": "Od województw do guberni",
+   "description": "W Królestwie Polskim województwa przemianowano na gubernie. To dlatego ta sama wieś w kolejnych metrykach może mieć różne określenia przynależności administracyjnej.",
+   "url": "https://www.szukajwarchiwach.gov.pl/zespol?_Zespol_id_zespolu=141040&_Zespol_javax.portlet.action=zmienWidok&p_p_id=Zespol&p_p_lifecycle=1&p_p_mode=view&p_p_state=normal",
+   "day": null,
+   "glyph": "b",
+   "offset": -1980,
+   "y": 2450
+  },
+  {
+   "id": "h1838",
+   "yr": 1838,
+   "end": 1838,
+   "label": "1838",
+   "title": "Plany kolei do Wiednia",
+   "description": "25 listopada powołano spółkę, która miała zbudować kolej z Warszawy w stronę granicy austriackiej. Wśród inicjatorów był przemysłowiec Piotr Steinkeller.",
+   "url": "https://warszawa.ap.gov.pl/pociag-do-archiwum/",
+   "day": 1125,
+   "glyph": "t",
+   "offset": -1440,
+   "y": 2440
+  },
+  {
+   "id": "h1839",
+   "yr": 1839,
+   "end": 1839,
+   "label": "1839",
+   "title": "Para w łódzkiej przędzalni",
+   "description": "Ludwik Geyer sprowadził z belgijskiego Liège maszyny dla swojej przędzalni w Łodzi. Do napędu urządzeń w Białej Fabryce posłużyła maszyna parowa.",
+   "url": "https://lodz.pl/ua/stattja/rozwoj-wlokiennictwa-w-krolestwie-polskim-jaka-role-odegrala-lodz-58059/",
+   "day": null,
+   "glyph": "f",
+   "offset": 673,
+   "y": 2275
+  },
+  {
+   "id": "h1840",
+   "yr": 1840,
+   "end": 1840,
+   "label": "1840",
+   "title": "Rusza budowa kolei",
+   "description": "Rozpoczęły się prace przy budowie Drogi Żelaznej Warszawsko-Wiedeńskiej. Kłopoty finansowe spółki wkrótce przerwały roboty.",
+   "url": "https://warszawa.ap.gov.pl/pociag-do-archiwum/",
+   "day": null,
+   "glyph": "t",
+   "offset": 1010,
+   "y": 2390
+  },
+  {
+   "id": "h1841",
+   "yr": 1841,
+   "end": 1841,
+   "label": "1841",
+   "title": "Norwid w prasie",
+   "description": "„Biblioteka Warszawska” drukowała utwory młodego Cypriana Norwida. Jego wiersze trafiały do czytelników na łamach czasopism.",
+   "url": "https://www.kul.pl/files/667/bibliografia/03_WYDANIA_1840-2017.pdf#page=5",
+   "day": null,
+   "glyph": "b",
+   "offset": -2340,
+   "y": 2540
+  },
+  {
+   "id": "h1842",
+   "yr": 1842,
+   "end": 1842,
+   "label": "1842",
+   "title": "Z Wrocławia do Oławy",
+   "description": "22 maja otwarto linię kolejową z Wrocławia do Oławy. Była to pierwsza publiczna kolej parowa na obszarze dzisiejszej Polski.",
+   "url": "https://www.pkp.pl/pl/grupa-pkp/fundacja/2366-177-lat-na-linii-wroclaw-olawa",
+   "day": 522,
+   "glyph": "t",
+   "offset": -2010,
+   "y": 2650
+  },
+  {
+   "id": "h1843",
+   "yr": 1843,
+   "end": 1843,
+   "label": "1843",
+   "title": "Pociągi docierają do Opola",
+   "description": "29 maja uruchomiono odcinek Kolei Górnośląskiej z Brzegu do Opola. Pociągi z Wrocławia mogły teraz dotrzeć dalej na wschód.",
+   "url": "https://wroclaw.ipn.gov.pl/download/89/800193/piekne-uzyteczne-zbedne.pdf#page=53",
+   "day": 529,
+   "glyph": "t",
+   "offset": -1660,
+   "y": 2670
+  },
+  {
+   "id": "h1844",
+   "yr": 1844,
+   "end": 1844,
+   "label": "1844",
+   "title": "Pociąg w Pruszkowie",
+   "description": "28 listopada przez Pruszków przejechał pierwszy pociąg. Było to jeszcze przed otwarciem regularnej linii z Warszawy do Grodziska.",
+   "url": "https://www.pruszkow.pl/wydarzenia/z-dziejow-pruszkowa-otwarcie-pierwszego-odcinka-drogi-zelaznej-warszawsko-wiedenskiej/",
+   "day": 1128,
+   "glyph": "t",
+   "offset": 1760,
+   "y": 2340
+  },
+  {
+   "id": "h1845",
+   "yr": 1845,
+   "end": 1845,
+   "label": "1845",
+   "title": "Z Warszawy do Grodziska",
+   "description": "14 czerwca z warszawskiego Dworca Wiedeńskiego odjechał pociąg do Grodziska. Na pierwszym odcinku nowej kolei podróżowało około 600 osób.",
+   "url": "https://stacjamuzeum.pl/wystawy-czasowe/pierwsze-koleje-180-lat-drogi-zelaznej-warszawsko-wiedenskiej/",
+   "day": 614,
+   "glyph": "t",
+   "offset": 2210,
+   "y": 2390
+  },
+  {
+   "id": "h1846",
+   "yr": 1846,
+   "end": 1846,
+   "label": "1846",
+   "title": "Powstanie krakowskie",
+   "description": "W lutym w Krakowie wybuchło powstanie. Po jego klęsce Wolne Miasto Kraków utraciło samodzielność i w listopadzie zostało wcielone do Austrii.",
+   "url": "https://dzieje.pl/kalendarz-dat/1846",
+   "day": null,
+   "glyph": "c",
+   "offset": -1250,
+   "y": 2670
+  },
+  {
+   "id": "h1847",
+   "yr": 1847,
+   "end": 1847,
+   "label": "1847",
+   "title": "Kolej za Częstochową",
+   "description": "1 grudnia otwarto regularny ruch między Częstochową a Ząbkowicami. Kolej Warszawsko-Wiedeńska była coraz bliżej granicy z Austrią.",
+   "url": "https://www.pok.sosnowiec.pl/maczki/historia/artykuly-o-maczkach/kolejowa-historia/",
+   "day": 1201,
+   "glyph": "t",
+   "offset": 1580,
+   "y": 2540
+  },
+  {
    "id": "e20",
    "label": "1848",
    "title": "Wiosna Ludów",
@@ -2246,6 +2828,32 @@
    "credit": "Bitwa pod Miłosławiem",
    "art": "https://commons.wikimedia.org/wiki/File:Miloslaw.jpg",
    "day": null
+  },
+  {
+   "id": "h1849",
+   "yr": 1849,
+   "end": 1849,
+   "label": "1849",
+   "title": "Śmierć Chopina",
+   "description": "17 października w Paryżu zmarł Fryderyk Chopin. Miał 39 lat. Pochowano go na cmentarzu Père-Lachaise.",
+   "url": "https://chopin.nifc.pl/en/chopin/osoba/1",
+   "day": 1017,
+   "glyph": "m",
+   "offset": -990,
+   "y": 2690
+  },
+  {
+   "id": "h1857",
+   "yr": 1857,
+   "end": 1857,
+   "label": "1857",
+   "title": "Uczeni w Poznaniu",
+   "description": "13 lutego odbyło się pierwsze zebranie Poznańskiego Towarzystwa Przyjaciół Nauk. Spotkało się 42 założycieli, którzy chcieli rozwijać polską naukę pod zaborem pruskim.",
+   "url": "https://ptpn.poznan.pl/strony/o-ptpn/historia.php",
+   "day": 213,
+   "glyph": "b",
+   "offset": -640,
+   "y": 2690
   },
   {
    "id": "e21",
@@ -2286,6 +2894,175 @@
    "day": null
   },
   {
+   "id": "h1865",
+   "yr": 1865,
+   "end": 1865,
+   "label": "1865",
+   "title": "Łódź łączy się z koleją",
+   "description": "Rozpoczęto budowę linii z Łodzi do Koluszek. Dzięki niej łódzkie fabryki zyskały połączenie z Koleją Warszawsko-Wiedeńską.",
+   "url": "https://lodz.pl/files/public/user_upload/LodzPL_336_104_net.pdf#page=16",
+   "day": null,
+   "glyph": "t",
+   "offset": 456,
+   "y": 2610
+  },
+  {
+   "id": "h1872",
+   "yr": 1872,
+   "end": 1872,
+   "label": "1872",
+   "title": "Akademia Umiejętności",
+   "description": "Franciszek Józef zatwierdził statut Akademii Umiejętności w Krakowie. Wybrano pierwsze władze nowej instytucji naukowej.",
+   "url": "https://jubileusz.pau.krakow.pl/o-jubileuszu/kalendarium/",
+   "day": null,
+   "glyph": "b",
+   "offset": 1350,
+   "y": 2680
+  },
+  {
+   "id": "h1875",
+   "yr": 1875,
+   "end": 1875,
+   "label": "1875",
+   "title": "Unici na Chełmszczyźnie",
+   "description": "Władze carskie zlikwidowały unicką diecezję chełmską. Jej parafie wcielono do rosyjskiej Cerkwi prawosławnej, mimo oporu wielu wiernych.",
+   "url": "https://muzhp.pl/en/calendar/likwidacja-kosciola-unickiego-w-krolestwie-polskim-en",
+   "day": null,
+   "glyph": "c",
+   "offset": -2150,
+   "y": 2860
+  },
+  {
+   "id": "h1876",
+   "yr": 1876,
+   "end": 1876,
+   "label": "1876",
+   "title": "Listy z Ameryki",
+   "description": "Henryk Sienkiewicz wyruszył do Stanów Zjednoczonych. Jego korespondencje z podróży czytelnicy w kraju poznawali dzięki „Gazecie Polskiej”.",
+   "url": "https://culture.pl/pl/tworca/henryk-sienkiewicz",
+   "day": null,
+   "glyph": "b",
+   "offset": -1240,
+   "y": 3095
+  },
+  {
+   "id": "h1885",
+   "yr": 1885,
+   "end": 1885,
+   "label": "1885",
+   "title": "Uniwersytet Latający",
+   "description": "Jadwiga Szczawińska uporządkowała tajne warszawskie kursy dla kobiet. Wykłady odbywały się w prywatnych mieszkaniach, a uczelnia zyskała nazwę Uniwersytetu Latającego.",
+   "url": "https://bazhum.muzhp.pl/media/files/Saeculum_Christianum_pismo_historyczne/Saeculum_Christianum_pismo_historyczne-r2010-t17-n1/Saeculum_Christianum_pismo_historyczne-r2010-t17-n1-s233-243/Saeculum_Christianum_pismo_historyczne-r2010-t17-n1-s233-243.pdf#page=6",
+   "day": null,
+   "glyph": "b",
+   "offset": -1470,
+   "y": 3095
+  },
+  {
+   "id": "h1891",
+   "yr": 1891,
+   "end": 1891,
+   "label": "1891",
+   "title": "Skłodowska na Sorbonie",
+   "description": "Maria Skłodowska wyjechała z Warszawy do Paryża. Na Sorbonie rozpoczęła studia, które w kraju były wówczas dla kobiet trudno dostępne.",
+   "url": "https://aulnaysousbois.orpeg.gov.pl/2021/05/20/kalendarium-zycia-marii-sklodowskiej-curie/",
+   "day": null,
+   "glyph": "b",
+   "offset": -1730,
+   "y": 3120
+  },
+  {
+   "id": "h1892",
+   "yr": 1892,
+   "end": 1892,
+   "label": "1892",
+   "title": "Bunt łódzki",
+   "description": "W maju robotnicy łódzkich fabryk przerwali pracę. Strajk objął wiele zakładów włókienniczych, a protestujący domagali się między innymi podwyżek płac.",
+   "url": "https://bc.wbp.lodz.pl/Content/56143/Dziennik_Lodzki_1947_118.pdf#page=9",
+   "day": null,
+   "glyph": "f",
+   "offset": -1630,
+   "y": 3320
+  },
+  {
+   "id": "h1893",
+   "yr": 1893,
+   "end": 1893,
+   "label": "1893",
+   "title": "Teatr Miejski w Krakowie",
+   "description": "21 października otwarto nową scenę przy placu Świętego Ducha. Dziś teatr ten nosi imię Juliusza Słowackiego.",
+   "url": "https://teatrwkrakowie.pl/opis-miejsca",
+   "day": 1021,
+   "glyph": "m",
+   "offset": -1850,
+   "y": 3300
+  },
+  {
+   "id": "h1897",
+   "yr": 1897,
+   "end": 1897,
+   "label": "1897",
+   "title": "Kino w parku Helenów",
+   "description": "11 czerwca w Łodzi urządzono pokaz z wykorzystaniem kinematografu braci Lumière. Widzowie oglądali ruchome obrazy w parku Helenów.",
+   "url": "https://lodz.pl/ua/stattja/kinematograf-braci-lumiere-w-parku-helenow-pierwszy-w-lodzi-pokaz-filmowy-68059/",
+   "day": 611,
+   "glyph": "m",
+   "offset": -1130,
+   "y": 3515
+  },
+  {
+   "id": "h1898",
+   "yr": 1898,
+   "end": 1898,
+   "label": "1898",
+   "title": "Odkrycie polonu",
+   "description": "18 lipca Maria Skłodowska-Curie i Pierre Curie ogłosili odkrycie nowego pierwiastka. Nazwę polon wybrali na cześć Polski.",
+   "url": "https://www.umcs.pl/pl/124-rocznica-odkrycia-polonu-przez-marie-curie-sklodowska%2C23641%2C124-rocznica-odkrycia-polonu-przez-marie-curie-sklodowska%2C119742.chtm",
+   "day": 718,
+   "glyph": "b",
+   "offset": -1770,
+   "y": 3480
+  },
+  {
+   "id": "h1899",
+   "yr": 1899,
+   "end": 1899,
+   "label": "1899",
+   "title": "„Ziemia obiecana”",
+   "description": "Wydano w postaci książki „Ziemię obiecaną” Władysława Reymonta. Bohaterowie powieści próbują zbudować własną fabrykę w przemysłowej Łodzi.",
+   "url": "https://bc.wbp.lodz.pl/dlibra/publication/130318/edition/124579",
+   "day": null,
+   "glyph": "b",
+   "offset": -1480,
+   "y": 3590
+  },
+  {
+   "id": "h1900",
+   "yr": 1900,
+   "end": 1900,
+   "label": "1900",
+   "title": "Wesele w Bronowicach",
+   "description": "20 listopada w Krakowie pobrali się Jadwiga Mikołajczykówna i Lucjan Rydel. Ich wesele w Bronowicach stało się inspiracją dla dramatu Stanisława Wyspiańskiego.",
+   "url": "https://muzeumkrakowa.pl/mhk-tv/osadzanie-chochola-w-rydlowce-2021",
+   "day": 1120,
+   "glyph": "b",
+   "offset": 1643,
+   "y": 3115
+  },
+  {
+   "id": "h1904",
+   "yr": 1904,
+   "end": 1904,
+   "label": "1904",
+   "title": "Protesty przeciw poborowi",
+   "description": "Podczas wojny Rosji z Japonią także mieszkańców Królestwa Polskiego obejmowała mobilizacja do armii carskiej. Jesienią w miastach zaczęły się manifestacje przeciw poborowi.",
+   "url": "https://bazhum.muzhp.pl/media/texts/przeglad-nauk-historycznych/2005-tom-4-numer-2/przeglad_nauk_historycznych-r2005-t4-n2-s127-146.pdf#page=3",
+   "day": null,
+   "glyph": "c",
+   "offset": 1330,
+   "y": 3270
+  },
+  {
    "id": "e24",
    "label": "1905",
    "title": "Rewolucja w Królestwie",
@@ -2296,6 +3073,19 @@
    "credit": "Stanisław Masłowski, „Świt 1906” („Wiosna 1905”)",
    "art": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Mas%C5%82owski%2C_%C5%9Awit_1906_%28Wiosna_1905%29.jpg",
    "day": null
+  },
+  {
+   "id": "h1911",
+   "yr": 1911,
+   "end": 1911,
+   "label": "1911",
+   "title": "Skauci we Lwowie",
+   "description": "22 maja Andrzej Małkowski powołał we Lwowie cztery drużyny skautowe. Jedna z nich skupiała dziewczęta.",
+   "url": "https://deby.swidnica.zhp.pl/?artykul=282",
+   "day": 522,
+   "glyph": "c",
+   "offset": 1630,
+   "y": 3320
   },
   {
    "id": "e25",
@@ -2309,6 +3099,19 @@
    "cc": "",
    "art": "https://commons.wikimedia.org/wiki/File:LegionyWKielcach.jpg",
    "day": 728
+  },
+  {
+   "id": "h1917",
+   "yr": 1917,
+   "end": 1917,
+   "label": "1917",
+   "title": "Armia Polska we Francji",
+   "description": "4 czerwca prezydent Francji podpisał dekret o stworzeniu Armii Polskiej. Od koloru mundurów ochotników formację nazwano Błękitną Armią.",
+   "url": "https://ipn.gov.pl/pl/historia-z-ipn/231218%2CBlekitna-armia-generala-Hallera.html",
+   "day": 604,
+   "glyph": "c",
+   "offset": 1710,
+   "y": 3540
   },
   {
    "id": "e26",
@@ -2363,6 +3166,32 @@
    "day": 813
   },
   {
+   "id": "h1922",
+   "yr": 1922,
+   "end": 1922,
+   "label": "1922",
+   "title": "Pierwszy prezydent Polski",
+   "description": "W grudniu Zgromadzenie Narodowe wybrało Gabriela Narutowicza na prezydenta. Pięć dni po zaprzysiężeniu zginął on w zamachu w warszawskiej Zachęcie.",
+   "url": "https://www.prezydent.pl/kancelaria/archiwum/andrzej-duda/aktualnosci/wydarzenia/prezydent-upamietnil-gabriela-narutowicza%2C62492",
+   "day": null,
+   "glyph": "c",
+   "offset": 1780,
+   "y": 3800
+  },
+  {
+   "id": "h1923",
+   "yr": 1923,
+   "end": 1923,
+   "label": "1923",
+   "title": "Otwarcie portu w Gdyni",
+   "description": "29 kwietnia odbyło się uroczyste otwarcie tymczasowego portu w Gdyni. Uczestniczyli w nim prezydent Stanisław Wojciechowski i premier Władysław Sikorski.",
+   "url": "https://dzieje.pl/aktualnosci/29-kwietnia-1923-r-uroczyscie-otwarto-port-w-gdyni",
+   "day": 429,
+   "glyph": "t",
+   "offset": -1260,
+   "y": 3880
+  },
+  {
    "id": "e30",
    "label": "1924",
    "title": "Złoty zastępuje markę",
@@ -2386,6 +3215,19 @@
    "cc": "4.0",
    "art": "https://commons.wikimedia.org/wiki/File:The_percentage_of_large_private_property_in_relation_to_the_total_area_of_the_poviats_of_the_Second_Polish_Republic_in_1925.png",
    "day": 1228
+  },
+  {
+   "id": "h1931",
+   "yr": 1931,
+   "end": 1931,
+   "label": "1931",
+   "title": "Drugi spis ludności",
+   "description": "9 grudnia odbył się drugi powszechny spis ludności w odrodzonej Polsce. Dane zapisywano według stanu z północy z 8 na 9 grudnia.",
+   "url": "https://bws.stat.gov.pl/BWS/Archiwum/gus_bws_32_Tematyka_i_organizacja_spisow_powszechnych_w_Polsce.pdf#page=29",
+   "day": 1209,
+   "glyph": "b",
+   "offset": 973,
+   "y": 4135
   },
   {
    "id": "e32",
@@ -2438,6 +3280,45 @@
    "cc": "",
    "art": "https://commons.wikimedia.org/wiki/File:Warsaw_Uprising_by_Deczkowki_-_Kolegium_A_-15861.jpg",
    "day": 801
+  },
+  {
+   "id": "h1949",
+   "yr": 1949,
+   "end": 1949,
+   "label": "1949",
+   "title": "Trasa W-Z w Warszawie",
+   "description": "22 lipca w Warszawie otwarto Trasę Wschód–Zachód. Nowa droga prowadziła przez most Śląsko-Dąbrowski i tunel pod placem Zamkowym.",
+   "url": "https://dzieje.pl/aktualnosci/trasa-w-z-i-most-slasko-dabrowski",
+   "day": 722,
+   "glyph": "t",
+   "offset": 951,
+   "y": 4300
+  },
+  {
+   "id": "h1953",
+   "yr": 1953,
+   "end": 1953,
+   "label": "1953",
+   "title": "Powrót na Stare Miasto",
+   "description": "22 lipca w Warszawie oddano do użytku pierwsze odbudowane kamienice Starego Miasta. Do zniszczonej w czasie wojny dzielnicy wracali mieszkańcy.",
+   "url": "https://muzeumwarszawy.pl/swieto-starego-miasta-2019/",
+   "day": 722,
+   "glyph": "f",
+   "offset": -998,
+   "y": 4320
+  },
+  {
+   "id": "h1954",
+   "yr": 1954,
+   "end": 1954,
+   "label": "1954",
+   "title": "Gromady zamiast gmin",
+   "description": "25 września uchwalono reformę administracji wsi. W miejsce dotychczasowych gmin wiejskich utworzono gromady i gromadzkie rady narodowe.",
+   "url": "https://api.sejm.gov.pl/eli/acts/DU/1954/191/text.html",
+   "day": 925,
+   "glyph": "b",
+   "offset": -1170,
+   "y": 4490
   },
   {
    "id": "e36",
@@ -2529,5 +3410,235 @@
    "art": "https://commons.wikimedia.org/wiki/File:Wybpar1989.jpg",
    "day": 604
   }
- ]
+ ],
+ "context": {
+  "andrzej": {
+   "1739": "Przybliżony rok urodzenia"
+  },
+  "mw": {
+   "1750": "Przybliżony rok urodzenia"
+  },
+  "dom": {
+   "1785": "Chrzest"
+  },
+  "fk": {
+   "1790": "Przybliżony rok urodzenia",
+   "1791": "Możliwy rok urodzenia"
+  },
+  "stef": {
+   "1788": "Chrzest",
+   "1816": "Ślub",
+   "1821": "Ślub"
+  },
+  "aug": {
+   "1791": "Chrzest"
+  },
+  "jan1": {
+   "1789": "Przybliżony rok urodzenia",
+   "1812": "Ślub"
+  },
+  "ag": {
+   "1821": "Przybliżony rok urodzenia",
+   "1838": "Ślub"
+  },
+  "roch": {
+   "1819": "Rok urodzenia",
+   "1838": "Ślub"
+  },
+  "mr": {
+   "1808": "Przybliżony rok urodzenia"
+  },
+  "pio": {
+   "1811": "Rok urodzenia"
+  },
+  "just": {
+   "1817": "Rok urodzenia"
+  },
+  "af": {
+   "1822": "Rok urodzenia"
+  },
+  "jad": {
+   "1824": "Rok urodzenia"
+  },
+  "bart": {
+   "1826": "Rok urodzenia"
+  },
+  "mik": {
+   "1829": "Rok urodzenia"
+  },
+  "kr": {
+   "1830": "Przybliżony rok urodzenia"
+  },
+  "m46": {
+   "1846": "Rok urodzenia"
+  },
+  "k49": {
+   "1849": "Rok urodzenia"
+  },
+  "asr": {
+   "1857": "Rok urodzenia",
+   "1876": "Prawdopodobny rok ślubu"
+  },
+  "jc": {
+   "1832": "Przybliżony rok urodzenia"
+  },
+  "kg": {
+   "1834": "Przybliżony rok urodzenia"
+  },
+  "mc": {
+   "1857": "Rok urodzenia",
+   "1876": "Prawdopodobny rok ślubu"
+  },
+  "m85": {
+   "1885": "Rok urodzenia"
+  },
+  "st": {
+   "1891": "Rok urodzenia"
+  },
+  "wg": {
+   "1893": "Rok urodzenia"
+  },
+  "ant": {
+   "1897": "Rok urodzenia",
+   "1918": "Ślub"
+  },
+  "kn": {
+   "1827": "Przybliżony rok urodzenia"
+  },
+  "ab": {
+   "1825": "Przybliżony rok urodzenia"
+  },
+  "wn": {
+   "1865": "Rok urodzenia",
+   "1892": "Ślub"
+  },
+  "zk": {
+   "1872": "Przybliżony rok urodzenia",
+   "1892": "Ślub"
+  },
+  "an": {
+   "1898": "Możliwy rok urodzenia",
+   "1899": "Przybliżony rok urodzenia",
+   "1918": "Ślub"
+  },
+  "wac": {
+   "1923": "Rok urodzenia"
+  },
+  "zof": {
+   "1931": "Przybliżony rok urodzenia"
+  },
+  "jw": {
+   "1885": "Rok urodzenia",
+   "1911": "Ślub"
+  },
+  "ar": {
+   "1900": "Rok urodzenia"
+  },
+  "p25": {
+   "1825": "Rok urodzenia"
+  },
+  "wo30": {
+   "1830": "Rok urodzenia"
+  },
+  "jwi": {
+   "1917": "Rok urodzenia"
+  },
+  "rwi": {
+   "1920": "Rok urodzenia"
+  },
+  "gwi": {
+   "1922": "Rok urodzenia"
+  },
+  "ag45": {
+   "1845": "Rok urodzenia"
+  },
+  "anna": {
+   "1825": "Rok urodzenia"
+  },
+  "cec": {
+   "1812": "Ślub"
+  },
+  "tres": {
+   "1816": "Ślub",
+   "1821": "Ponowny ślub męża. Teresa zmarła wcześniej"
+  },
+  "mjan": {
+   "1821": "Ślub",
+   "1832": "Ślub"
+  },
+  "kwo": {
+   "1832": "Ślub"
+  },
+  "fru": {
+   "1904": "Ślub",
+   "1911": "Ślub"
+  },
+  "jnam": {
+   "1904": "Ślub"
+  },
+  "wcy": {
+   "1833": "Ślub"
+  },
+  "agna": {
+   "1833": "Ślub"
+  },
+  "jjk": {
+   "1821": "Akt ślubu córki Marianny",
+   "1832": "Drugi ślub córki Marianny"
+  },
+  "kcy": {
+   "1821": "Akt ślubu córki Marianny",
+   "1832": "Drugi ślub córki Marianny"
+  },
+  "sr": {
+   "1875": "Akt zgonu żony Katarzyny. Stanisław zmarł wcześniej"
+  },
+  "rr": {
+   "1838": "Ślub córki Agaty. Roch zmarł wcześniej"
+  },
+  "mk": {
+   "1892": "Ślub córki Zofii. Michał zmarł wcześniej"
+  },
+  "pg45": {
+   "1845": "Narodziny syna Antoniego"
+  },
+  "gn45": {
+   "1845": "Narodziny syna Antoniego"
+  },
+  "kna": {
+   "1825": "Narodziny córki Antoniny",
+   "1833": "Ślub córki Agnieszki"
+  },
+  "wmi": {
+   "1825": "Narodziny córki Antoniny",
+   "1833": "Ślub córki Agnieszki"
+  },
+  "mwi": {
+   "1885": "Narodziny syna Józefa"
+  },
+  "atr": {
+   "1885": "Narodziny syna Józefa"
+  },
+  "tru": {
+   "1900": "Narodziny córki Antoniny"
+  },
+  "fwlo": {
+   "1900": "Narodziny córki Antoniny"
+  },
+  "tur": {
+   "1904": "Ślub córki Franciszki",
+   "1911": "Drugi ślub córki Franciszki"
+  },
+  "abe": {
+   "1904": "Ślub córki Franciszki",
+   "1911": "Drugi ślub córki Franciszki"
+  },
+  "sew": {
+   "1949": "Prawdopodobny rok śmierci według inskrypcji"
+  },
+  "krz": {
+   "1953": "Możliwy rok urodzenia według wieku podanego na nagrobku",
+   "1954": "Możliwy rok urodzenia według wieku podanego na nagrobku"
+  }
+ }
 }
