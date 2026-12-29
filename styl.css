@@ -515,12 +515,25 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 .event.chronicle .year{margin:0;font-size:28px}
 .event.chronicle .year:before,.event.chronicle .year:after{width:32px}
 .event.chronicle .ename{font:16px/1.15 Lo,serif;max-width:194px;margin:0;text-wrap:balance}
-.sigil{height:35px;width:51px;color:#d9b676;opacity:.89;filter:drop-shadow(0 1px 3px #081f19);transition:transform .2s}
-.event.chronicle:is(:hover,.lit,.sel,:focus-visible) .sigil{color:#ffe2a6;opacity:1;transform:translateY(-3px)}
-.imprint .sigil{width:77px;height:54px}
 #sheet .annual{border-left:2px solid #af8d5280;padding-left:14px;margin:21px 0}
 #sheet .annual small{color:#d5c5a4;line-height:1.4}
 #sheet .annual .row{font:20px/1.14 Cg;color:#f3d497;padding:6px 0;min-height:44px;border-bottom:0;gap:4px}
 #sheet .annual p{margin:3px 0;line-height:1.55}
 #sheet .sources a{overflow-wrap:anywhere}
 #sheet .profile .inside.mono,.inside.mono{font:34px/1 Cg;color:#ffdfa1}
+/* Miniatury rocznika, oddzielone od rodzinnych medalionów */
+.rycina{position:relative;display:block;overflow:hidden;aspect-ratio:1/1;isolation:isolate}
+.rycina:before{content:"";position:absolute;inset:-2%;background-image:var(--plansza);background-repeat:no-repeat;background-size:var(--rozmiar);background-position:var(--xy)}
+.rycina.a{--plansza:url("rocznik-a.webp")}
+.rycina.b{--plansza:url("rocznik-b.webp")}
+.rycina.c{--plansza:url("rocznik-c.webp")}
+.rycina.d{--plansza:url("rocznik-d.webp")}
+.rycina.e{--plansza:url("rocznik-e.webp")}
+.event.chronicle{justify-content:flex-start;gap:0;background:none}
+.event.chronicle .rycina{width:92px;height:92px;position:absolute;top:-10px;left:52px;z-index:-1;mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,black 32%,#000e 55%,#0009 72%,transparent 100%);filter:sepia(.2) saturate(.82);opacity:.92;transition:filter .2s,opacity .2s,transform .25s}
+.event.chronicle:is(:hover,.lit,.sel,:focus-visible) .rycina{opacity:1;filter:none;transform:scale(1.075)}
+.event.chronicle .year{margin-top:61px;line-height:1.02;color:#f4d18e}
+.event.chronicle .ename{line-height:1.15;font-size:16px}
+#sheet figure.kadr{margin:0 auto 17px;text-align:center}
+.kadr .rycina{width:min(100%,266px);margin:auto;border-radius:3px;box-shadow:0 0 0 1px #e2be7666,0 8px 26px #061e1899}
+#sheet figure.kadr figcaption{font:12px/1.45 Dm,sans-serif;color:#c2cbbf;margin-top:10px}

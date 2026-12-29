@@ -5,14 +5,14 @@
    "b": "ok. 1739",
    "d": "30.03.1829",
    "r": "Czerwonka",
-   "src": "Żelechlinek, Z32/1829",
+   "src": "Żelechlinek, Z32/1829. Żelechlinek, M9/1812.",
    "bp": "",
    "dp": "Czerwonka",
    "maiden": "",
    "status": "Odpis aktu",
    "alias": "Gerach",
    "job": "Gospodarz",
-   "bio": "W akcie zapisano „Andrzej Gerach”. Zmarł jako wdowiec 30 marca 1829 r. o 23.00 w Czerwonce. Zgon zgłosili 1 kwietnia jego synowie, Dominik z Zielonej i Jan z Czerwonki. Podali wiek 90 lat. Nie znamy miejsca urodzenia ani imion rodziców Andrzeja.",
+   "bio": "W akcie zapisano „Andrzej Gerach”. Zmarł jako wdowiec 30 marca 1829 r. o 23.00 w Czerwonce. Zgon zgłosili 1 kwietnia jego synowie, Dominik z Zielonej i Jan z Czerwonki. Podali wiek 90 lat. Nie znamy miejsca urodzenia ani imion rodziców Andrzeja. Jego żoną była Marianna z Włodarczyków. Akt ślubu syna Jana z 1812 r. opisuje Andrzeja jako włościanina osiadłego na gospodarstwie w Czerwonce. W akcie zgonu wymieniono czterech synów, Dominika, Stefana, Jana i Augustyna. Nie wiadomo, kto przejął gospodarstwo.",
    "a": "~1739",
    "z": "1829",
    "village": "Czerwonka",
@@ -33,6 +33,10 @@
     [
      "Żelechlinek · M10 / 1821",
      "https://skanoteka.genealodzy.pl/index.php?id=4301&kt=2&op=pg&plik=009-010.jpg&sy=1821"
+    ],
+    [
+     "Żelechlinek · Z7/1826, żona Marianna",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1826&kt=3&plik=007-016.jpg"
     ]
    ]
   },
@@ -41,13 +45,13 @@
    "b": "ok. 1750",
    "d": "24.02.1826",
    "r": "Czerwonka",
-   "src": "Żelechlinek, Z7/1826 i M9/1812",
+   "src": "Żelechlinek, Z7/1826, M9/1812 i M10/1821. Indeks chrztów, 1785, nr 9.",
    "bp": "",
    "dp": "Czerwonka",
    "maiden": "",
    "status": "Odpis aktu",
    "alias": "Gerachowa",
-   "bio": "W akcie zgonu podano wiek 76 lat. Nazwisko rodowe wymienia również akt ślubu Jana.",
+   "bio": "Żona Andrzeja Gieracha z Czerwonki. W zapowiedziach i w akcie ślubu syna Jana wymieniono ją z nazwiska rodowego. Pojawia się również w dokumentach małżeństwa Szczepana. Jej związek z Dominikiem potwierdza zestawienie indeksu jego chrztu z dokumentami rodziny. Zmarła trzy lata przed Andrzejem. W akcie zgonu podano 76 lat, stąd przybliżony rok urodzenia.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1826&kt=3&plik=007-016.jpg",
    "a": "~1750",
    "z": "1826",
@@ -81,7 +85,7 @@
    "christ": "01.08.1785 · Czerwonka",
    "job": "Rolnik, gospodarz",
    "alias": "Gerach, Gierasiak",
-   "bio": "W lutym 1811 roku mieszkał już w Zielonem. Metryki dzieci z lat 1817–1824 wskazują dom nr 2. W styczniu 1847 małżonkowie nadal prowadzili gospodarstwo. Ich zgonów nie datowano dokładnie. W 1829 r. zgłosił razem z bratem Janem śmierć ojca. W drzewie jest dziewięcioro możliwych dzieci tej pary. Przy siedmiorgu przypisanie do tej samej matki wymaga dalszych badań.",
+   "bio": "Syn Andrzeja Gieracha z Czerwonki. Indeks chrztów z Żelechlinka i dokumenty rodzeństwa wskazują, że matką była Marianna z Włodarczyków. Dzień 1 sierpnia 1785 r. dotyczy chrztu. Nie znamy dokładnej daty urodzenia.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1811&kt=1&plik=06-08.jpg",
    "a": "chrz. 1785",
    "z": "1847–75",
@@ -96,8 +100,25 @@
     [
      "Żelechlinek · Z32 / 1829",
      "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=3&op=pg&plik=024-034.jpg&sy=1829"
+    ],
+    [
+     "Boguszyce · 1817 · Justyna Gierach",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1817&kt=1&plik=12-16.jpg"
+    ],
+    [
+     "Boguszyce · 1822 · Antoni Filip Gierach",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1822&kt=1&plik=14-18.jpg"
+    ],
+    [
+     "Boguszyce · 1824 · Jadwiga Gierach",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1824&kt=1&plik=46-50.jpg"
+    ],
+    [
+     "Boguszyce · 1875 · Katarzyna Rochala",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=580&sy=1875&kt=3&plik=023-026.jpg"
     ]
-   ]
+   ],
+   "research": "17 lutego 1811 r. przy zgłaszaniu Piotra zapisano Dominika jako 27-letniego włościanina z Zielonego. W metrykach Justyny, Jacka Rocha, Antoniego Filipa i Jadwigi z lat 1817–1824 wymieniono dom nr 2. W 1829 r. razem z bratem Janem zgłosił śmierć ojca. Jeszcze w styczniu 1847 r. Dominik i Franciszka prowadzili gospodarstwo w Zielonem. W akcie zgonu Katarzyny z 1875 r. oboje są już wymienieni jako zmarli. Przy siedmiorgu z dziewięciorga dzieci pozostają wątpliwości dotyczące nazwiska matki."
   },
   "fk": {
    "name": "Franciszka Klimczak",
@@ -110,7 +131,7 @@
    "maiden": "",
    "status": "Odpis aktu",
    "alias": "Feliksiak, Felixiak, Klimek",
-   "bio": "W aktach dzieci występują różne nazwiska rodowe. Kilkakrotnie wujem nazwano Stanisława Klimczaka.",
+   "bio": "Żona Dominika, z którym prowadziła gospodarstwo w Zielonem. W 1811 r. przy narodzinach Piotra zapisano jej wiek jako 20 lat, a w sierpniu 1819 r. przy zgłoszeniu Jacka Rocha jako 28 lat. Z tych zapisów wynika przybliżony rok urodzenia. Adres rodziny w metrykach z lat 1817–1824 to dom nr 2.",
    "a": "~1790",
    "z": "1847–75",
    "village": "Zielone",
@@ -118,6 +139,25 @@
    "last": 1847,
    "places": [
     "Zielone"
+   ],
+   "research": "Przy nazwisku matki dzieci występują formy Klimczak, Feliksiak i Felixiak. W kilku aktach Stanisława Klimczaka nazwano wujem dziecka. To ważna wskazówka, ale nie rozstrzyga, czy wszystkie wpisy dotyczą tej samej kobiety. W styczniu 1847 r. Franciszka żyła, w 1875 r. jej córka Katarzyna została opisana jako córka zmarłych rodziców.",
+   "sources": [
+    [
+     "Boguszyce · 1817 · Justyna Gierach",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1817&kt=1&plik=12-16.jpg"
+    ],
+    [
+     "Boguszyce · 1822 · Antoni Filip Gierach",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1822&kt=1&plik=14-18.jpg"
+    ],
+    [
+     "Boguszyce · 1824 · Jadwiga Gierach",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1824&kt=1&plik=46-50.jpg"
+    ],
+    [
+     "Boguszyce · 1875 · Katarzyna Rochala",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=580&sy=1875&kt=3&plik=023-026.jpg"
+    ]
    ]
   },
   "stef": {
@@ -141,7 +181,7 @@
    ],
    "alias": "Stefan Gerach, Szczepan Gerach, Szczepan Gierach",
    "job": "Gospodarz w Czerwonce",
-   "bio": "W 1816 r. Stefan Gerach poślubił Teresę. W 1821 r. Szczepan Gerach występuje jako wdowiec po Teresie z Reszków i syn Andrzeja oraz Marianny. Przy Pawle zapisano imię Stefan, przy Wojciechu Szczepan. Obaj mieli matkę Mariannę z Janeczków. Najprawdopodobniej chodzi o jednego brata Dominika. Data zgonu pochodzi z aktu Szczepana Gieracha.",
+   "bio": "W 1816 r. Stefan Gerach poślubił Teresę. W 1821 r. Szczepan Gerach występuje jako wdowiec po Teresie z Reszków i syn Andrzeja oraz Marianny. Przy Pawle zapisano imię Stefan, przy Wojciechu Szczepan. Obaj mieli matkę Mariannę z Janeczków. Najprawdopodobniej chodzi o jednego brata Dominika. Data zgonu pochodzi z aktu Szczepana Gieracha. Przed ślubem z Teresą w zapowiedziach podano 28 lat. W 1821 r. Szczepan miał według pisarza 33 lata. Zgon zgłosili m.in. Jan Gierach i drugi gospodarz, a wdową została Marianna z Janeczków.",
    "sources": [
     [
      "Żelechlinek · zapowiedzi 8 / 1816",
@@ -209,7 +249,8 @@
      "Żelechlinek · Z32 / 1829",
      "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=3&op=pg&plik=024-034.jpg&sy=1829"
     ]
-   ]
+   ],
+   "bio": "Jeden z czterech synów Andrzeja Gieracha. Indeks Żelechlinka podaje chrzest w 1791 r. i miejscowość Czerwonka. Blisko 38 lat później jego imię znalazło się obok Dominika, Stefana i Jana w akcie zgonu ojca. Nie ustalono, w której wsi Augustyn mieszkał wtedy ani czy założył własną rodzinę."
   },
   "jan1": {
    "name": "Jan Gierach",
@@ -229,7 +270,7 @@
    "places": [
     "Czerwonka"
    ],
-   "bio": "W zapowiedziach ślubu z Cecylią podano 24 lata. W 1829 r. Jan, rolnik z Czerwonki, zgłaszał z Dominikiem zgon ojca. W akcie ślubu Jana Rochalę i Jakuba Cyniaka określono jako niespokrewnionych sąsiadów.",
+   "bio": "W zapowiedziach ślubu z Cecylią podano 24 lata. W 1829 r. Jan, rolnik z Czerwonki, zgłaszał z Dominikiem zgon ojca. W akcie ślubu Jana Rochalę i Jakuba Cyniaka określono jako niespokrewnionych sąsiadów. Zapowiedzi ogłoszono 8 i 15 listopada 1812 r. Jan mieszkał wówczas przy rodzicach, Andrzeju i Mariannie z Włodarczyków. Tydzień po drugiej zapowiedzi poślubił Cecylię Płocką w Żelechlinku. Nie udało się dotąd odnaleźć pewnego wpisu jego chrztu.",
    "sources": [
     [
      "Żelechlinek · zapowiedzi 9 / 1812",
@@ -243,7 +284,8 @@
      "Żelechlinek · Z32 / 1829",
      "https://skanoteka.genealodzy.pl/index.php?id=1950&kt=3&op=pg&plik=024-034.jpg&sy=1829"
     ]
-   ]
+   ],
+   "job": "Rolnik w Czerwonce"
   },
   "rr": {
    "name": "Roch Reszka",
@@ -260,7 +302,14 @@
    "a": "?",
    "z": "przed 1838",
    "village": "",
-   "places": []
+   "places": [],
+   "bio": "Ojciec Agaty Reszki. W akcie jej ślubu z Rochem Gierachem w 1838 r. jako rodziców podano Rocha i Brygidę z Krusiów. Roch już wtedy nie żył, a córka mieszkała przy matce w Wolicy. Rok 1838 jest datą ślubu córki. Dokładnej daty i miejsca jego zgonu jeszcze nie znamy.",
+   "sources": [
+    [
+     "Żelechlinek · M10/1838, córka Agata",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1838&kt=2&plik=007-010.jpg"
+    ]
+   ]
   },
   "ag": {
    "name": "Agata Reszka",
@@ -272,7 +321,7 @@
    "dp": "",
    "maiden": "",
    "status": "Odpis aktu",
-   "bio": "Przed ślubem mieszkała z matką w Wolicy. Rok urodzenia oszacowano z wieku podanego przy ślubie.",
+   "bio": "Przed ślubem mieszkała z matką w Wolicy. Rok urodzenia oszacowano z wieku podanego przy ślubie. Córka Rocha Reszki i Brygidy z Krusiów. Urodziła się w Żelechlinie. Kiedy 19 listopada 1838 r. poślubiła Rocha Gieracha, miała według aktu 17 lat. W metrykach dzieci pojawiają się Lucjanów i Wolica. Gdy w 1892 r. zmarł jej mąż, zapisano go już jako wdowca.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1838&kt=2&plik=007-010.jpg",
    "a": "~1821",
    "z": "przed 1892",
@@ -283,6 +332,12 @@
     "Wolica",
     "Żelechlin",
     "Lucjanów"
+   ],
+   "sources": [
+    [
+     "Żelechlinek · U36/1857, syn Antoni",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1857&kt=1&plik=036-039.jpg"
+    ]
    ]
   },
   "roch": {
@@ -297,7 +352,7 @@
    "status": "Odpis aktu",
    "alias": "Roch Gerach",
    "job": "Gospodarz",
-   "bio": "Przyszedł na świat w południe w domu nr 2. Wypis z księgi chrztów zachował się w załącznikach do ślubu z Agatą. W akcie ślubu wpisano 22 lata, choć wypis wskazuje 19 lat.",
+   "bio": "Przyszedł na świat w południe w domu nr 2. Wypis z księgi chrztów zachował się w załącznikach do ślubu z Agatą. W akcie ślubu wpisano 22 lata, choć wypis wskazuje 19 lat. Następnego dnia o czwartej po południu narodziny zgłosił 35-letni Dominik. Matka Franciszka z Klimczaków miała 28 lat. Wśród świadków był jej krewny Stanisław Klimczak, wuj dziecka.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=7000&kt=1838&plik=010.jpg",
    "a": "1819",
    "z": "1892",
@@ -308,7 +363,8 @@
     "Zielone",
     "Radwanka",
     "Lucjanów"
-   ]
+   ],
+   "research": "Przed ślubem z Agatą w Boguszycach trzykrotnie ogłaszano zapowiedzi, 4, 11 i 18 listopada 1838 r. W zapowiedziach Roch miał 19 lat i trzy miesiące. Później rodzina mieszkała m.in. w Lucjanowie. Roch zmarł jako wdowiec w Radwance o szóstej wieczorem. Zgon zgłosili dwa dni później miejscowi gospodarze Józef i Andrzej Gerach. W akcie podano wiek 74 lat, z metryki wynika 73."
   },
   "mr": {
    "name": "Marianna Róża Gierach",
@@ -319,8 +375,8 @@
    "bp": "",
    "dp": "",
    "maiden": "",
-   "status": "Różne źródła",
-   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "status": "Powiązanie z rodzicami do sprawdzenia",
+   "bio": "W akcie ślubu występuje jako Marianna Róża Gierasiakówna, panna z Zielonego. 5 lutego 1825 r. w Boguszycach poślubiła Walentego Kitlińskiego. Miała wówczas 16 lat i pięć miesięcy, co wskazuje na urodzenie około września 1808 r. Rodziców zapisano jako gospodarza Dominika Gierasiaka i Franciszkę z Felixiaków. Stanisław Klimczak z Zielonego wystąpił jako wuj.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1825&kt=2&plik=08-09.jpg",
    "yr": 1808,
    "last": 1825,
@@ -329,7 +385,8 @@
    "village": "Zielone",
    "places": [
     "Zielone"
-   ]
+   ],
+   "alias": "Marianna Róża Gierasiakówna"
   },
   "pio": {
    "name": "Piotr Gierach",
@@ -340,8 +397,8 @@
    "bp": "Dziurdzioły",
    "dp": "",
    "maiden": "",
-   "status": "Różne źródła",
-   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "status": "Powiązanie z rodzicami do sprawdzenia",
+   "bio": "Piotr urodził się u sołtysa w Dziurdziołach, w domu nr 12. Ojciec, Dominik Gierasiak, był 27-letnim włościaninem z Zielonego, a Franciszka z Klimczaków miała 20 lat. Wśród świadków wystąpił Antoni Młynarczyk, 60-letni mieszkaniec Dziurdziołów. Nazwano go dziadkiem Piotra, bez wskazania, z której strony.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1811&kt=1&plik=06-08.jpg",
    "yr": 1811,
    "last": 1811,
@@ -349,7 +406,8 @@
    "z": "?",
    "village": "Dziurdzioły",
    "places": [
-    "Dziurdzioły"
+    "Dziurdzioły",
+    "Zielone"
    ]
   },
   "just": {
@@ -361,8 +419,8 @@
    "bp": "Zielone",
    "dp": "",
    "maiden": "",
-   "status": "Różne źródła",
-   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "status": "Powiązanie z rodzicami do sprawdzenia",
+   "bio": "Przyszła na świat w domu nr 2 w Zielonem. Nazajutrz jej narodziny zgłosił Dominik, 33-letni gospodarz. Wuj dziecka Stanisław Klimczak miał 23 lata i sam był gospodarzem w tej wsi. Drugi świadek pracował w gorzelni w Bylinach.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1817&kt=1&plik=12-16.jpg",
    "yr": 1817,
    "last": 1817,
@@ -382,8 +440,8 @@
    "bp": "Zielone",
    "dp": "",
    "maiden": "",
-   "status": "Różne źródła",
-   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "status": "Powiązanie z rodzicami do sprawdzenia",
+   "bio": "W akcie urodzenia Antoniego Filipa zapisano dom nr 2 w Zielonem. Ten sam numer pojawia się przy narodzinach Justyny w 1817 r., Jacka Rocha w 1819 r. i Jadwigi w 1824 r. To jeden ze śladów łączących wpisy o dzieciach Dominika i Franciszki.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1822&kt=1&plik=14-18.jpg",
    "yr": 1822,
    "last": 1822,
@@ -403,8 +461,8 @@
    "bp": "Zielone",
    "dp": "",
    "maiden": "",
-   "status": "Różne źródła",
-   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "status": "Powiązanie z rodzicami do sprawdzenia",
+   "bio": "Urodziła się w domu nr 2 w Zielonem. W metryce Walenty Tomczyk występuje jako stryj. Nie ma go na liście synów Andrzeja Geracha w akcie zgonu z 1829 r. Nie ustalono jeszcze, w jakim dokładnie pokrewieństwie pozostawał z Jadwigą.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1824&kt=1&plik=46-50.jpg",
    "yr": 1824,
    "last": 1824,
@@ -420,12 +478,12 @@
    "b": "16.08.1826",
    "d": "",
    "r": "Zielone",
-   "src": "Boguszyce, U34/1826",
+   "src": "Boguszyce, U34/1826. Boguszyce, M8/1846.",
    "bp": "Zielone",
    "dp": "",
    "maiden": "",
-   "status": "Różne źródła",
-   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "status": "Powiązanie z rodzicami do sprawdzenia",
+   "bio": "W akcie urodzenia zapisano Zielone. Dwadzieścia lat później w tej samej wsi mieszkał Bartłomiej Gierach, gospodarz i wdowiec. 23 listopada 1846 r. w Boguszycach poślubił Annę Jabłońską. Jego rodzice, Dominik i Franciszka, nadal prowadzili wtedy gospodarstwo. Powiązanie tych dwóch wpisów wymaga sprawdzenia.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1826&kt=1&plik=34-39.jpg",
    "yr": 1826,
    "last": 1826,
@@ -441,12 +499,12 @@
    "b": "05.12.1829",
    "d": "",
    "r": "",
-   "src": "Boguszyce, U43/1829",
+   "src": "Boguszyce, U43/1829. Dla porównania Boguszyce, Z4/1847.",
    "bp": "Zielone",
    "dp": "",
    "maiden": "",
-   "status": "Różne źródła",
-   "bio": "Przypisanie do tej samej pary rodziców wymaga sprawdzenia wariantów nazwiska matki.",
+   "status": "Powiązanie z rodzicami do sprawdzenia",
+   "bio": "Mikołaj przyszedł na świat w Zielonem w grudniu 1829 r. W tej samej wsi w styczniu 1847 r. zmarł parobek Walenty Mikołaj Gerach, syn Dominika i Franciszki. Wpisano mu 27 lat. Chłopiec z metryki z 1829 r. miałby wtedy 17 lat, dlatego nie przypisujemy mu tego zgonu.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1829&kt=1&plik=41-45.jpg",
    "yr": 1829,
    "last": 1829,
@@ -476,7 +534,8 @@
    "places": [
     "Zielone",
     "Byliny"
-   ]
+   ],
+   "bio": "Zmarła w Bylinach jako wdowa po Stanisławie Rochali. W akcie zapisano, że urodziła się w Zielonem i była córką Dominika Geracha i Franciszki z Klimczaków. Oboje rodzice już wtedy nie żyli. Podany wiek 45 lat pozwala oszacować rok urodzenia na około 1830."
   },
   "sr": {
    "name": "Stanisław Rochala",
@@ -493,7 +552,14 @@
    "a": "?",
    "z": "przed 1875",
    "village": "",
-   "places": []
+   "places": [],
+   "bio": "Mąż Katarzyny z Gerachów, córki Dominika i Franciszki. Znamy go z aktu zgonu Katarzyny sporządzonego w parafii Boguszyce w 1875 r. Była wówczas wdową. Byliny są miejscem jej śmierci. Nie mamy jeszcze własnej metryki Stanisława, która wskazywałaby jego pochodzenie lub datę zgonu.",
+   "sources": [
+    [
+     "Boguszyce · Z26/1875, Katarzyna Rochala",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=580&sy=1875&kt=3&plik=023-026.jpg"
+    ]
+   ]
   },
   "m46": {
    "name": "Marianna Gierach",
@@ -513,7 +579,8 @@
    "village": "Lucjanów",
    "places": [
     "Lucjanów"
-   ]
+   ],
+   "bio": "Córka Rocha Gieracha i Agaty z Reszków. Urodziła się pod koniec grudnia w Lucjanowie. Dziesięć lat później w tej samej miejscowości urodził się jej brat Antoni. Jej metryka znajduje się w księdze urodzeń parafii Żelechlinek pod numerem 85."
   },
   "k49": {
    "name": "Katarzyna Gierach",
@@ -533,7 +600,8 @@
    "village": "Wolica",
    "places": [
     "Wolica"
-   ]
+   ],
+   "bio": "Córka Rocha Gieracha i Agaty z Reszków. Przyszła na świat w Wolicy, wsi, w której jej matka mieszkała przed ślubem. Jej rodzeństwo, Mariannę i Antoniego, zapisano w tej samej parafii jako dzieci urodzone w Lucjanowie."
   },
   "asr": {
    "name": "Antoni Gierach",
@@ -547,7 +615,7 @@
    "status": "Odpis aktu",
    "job": "Gospodarz",
    "alias": "Gerach",
-   "bio": "Zmarł miesiąc przed ślubem syna. Śmierć zgłoszono 31 grudnia. Akt zgonu podaje Czechowice i wiek 62 lata. Pierwszeństwo przyjęto dla metryki urodzenia z Lucjanowa.",
+   "bio": "Zmarł miesiąc przed ślubem syna. Śmierć zgłoszono 31 grudnia. Akt zgonu podaje Czechowice i wiek 62 lata. Pierwszeństwo przyjęto dla metryki urodzenia z Lucjanowa. Był synem Rocha Gieracha i Agaty z Reszków. Z Marianną Chodorowską prowadził gospodarstwo w Radwance, gdzie rodziły się ich dzieci. W akcie zgonu wymieniono oboje rodziców i pozostawioną żonę. Antoni zmarł 29 grudnia o piątej rano. Z metryki urodzenia wynika, że miał ukończone 60 lat.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1857&kt=1&plik=036-039.jpg",
    "a": "1857",
    "z": "1917",
@@ -576,6 +644,13 @@
    "village": "Petrynów",
    "places": [
     "Petrynów"
+   ],
+   "bio": "Mieszkał w Petrynowie. Z Katarzyną Golizdą miał córkę Mariannę, która urodziła się tam w grudniu 1857 r. i później zamieszkała w Radwance. Najważniejszym źródłem o Janie jest jej akt urodzenia z parafii Żelechlinek. Jego własny rok urodzenia jest przybliżony.",
+   "sources": [
+    [
+     "Żelechlinek · U76/1857, córka Marianna",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1857&kt=1&plik=076-079.jpg"
+    ]
    ]
   },
   "kg": {
@@ -595,6 +670,13 @@
    "village": "Petrynów",
    "places": [
     "Petrynów"
+   ],
+   "bio": "W grudniu 1857 r. w Petrynowie urodziła Mariannę, córkę Jana Chodorowskiego. Znamy Katarzynę z metryki córki w księdze parafii Żelechlinek. Petrynów był wówczas miejscem jej zamieszkania. Nie ustaliliśmy, czy się tam urodziła.",
+   "sources": [
+    [
+     "Żelechlinek · U76/1857, córka Marianna",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1857&kt=1&plik=076-079.jpg"
+    ]
    ]
   },
   "mc": {
@@ -602,7 +684,7 @@
    "b": "12.1857",
    "d": "",
    "r": "Radwanka",
-   "src": "Żelechlinek, U76/1857 i indeks M14/1876",
+   "src": "Żelechlinek, U76/1857 i indeks M14/1876. Żelechlinek, Z115/1917. Boguszyce, M1/1918.",
    "bp": "Petrynów",
    "dp": "",
    "maiden": "",
@@ -616,7 +698,9 @@
    "places": [
     "Petrynów",
     "Radwanka"
-   ]
+   ],
+   "bio": "Córka Jana Chodorowskiego i Katarzyny z Golizdów, urodzona w Petrynowie. W księdze urodzeń nie udało się jednoznacznie rozróżnić 4 i 6 grudnia. Indeks ślubów z 1876 r. wskazuje na małżeństwo z Antonim Gierachem. Później mieszkali w Radwance, gdzie w aktach dzieci mąż występuje jako gospodarz.",
+   "research": "W grudniu 1917 r. Marianna owdowiała. W styczniu 1918 r. przy ślubie jej syna Antoniego zapisano, że mieszkał przy matce w Radwance. To ostatni znany nam ślad jej życia."
   },
   "m85": {
    "name": "Marianna Gierach",
@@ -636,7 +720,8 @@
    "village": "Radwanka",
    "places": [
     "Radwanka"
-   ]
+   ],
+   "bio": "Córka Antoniego Gieracha, gospodarza z Radwanki, i Marianny z Chodorowskich. W księdze parafii Żelechlinek miejscowość zapisano jako Redwankę, a dzień urodzenia według dwóch kalendarzy jako 1 i 13 listopada. Była starszą siostrą Antoniego, ojca Wacława."
   },
   "st": {
    "name": "Stanisław Gierach",
@@ -656,7 +741,8 @@
    "village": "Radwanka",
    "places": [
     "Radwanka"
-   ]
+   ],
+   "bio": "Syn gospodarza Antoniego Gieracha i Marianny z Chodorowskich. W jego rosyjskojęzycznej metryce Radwankę zapisano jako Redwankę. Daty 16 i 28 kwietnia oznaczają ten sam dzień w dwóch kalendarzach. Był młodszym bratem Marianny i starszym bratem Wawrzyńca i Antoniego."
   },
   "wg": {
    "name": "Wawrzyniec Gierach",
@@ -676,7 +762,8 @@
    "village": "Radwanka",
    "places": [
     "Radwanka"
-   ]
+   ],
+   "bio": "Urodził się w Radwance w rodzinie Antoniego Gieracha i Marianny z Chodorowskich. W akcie urodzenia nr 72 zapisano 10 lipca według kalendarza juliańskiego i 22 lipca według gregoriańskiego. Był starszym bratem Antoniego, późniejszego męża Antoniny Najder."
   },
   "ant": {
    "name": "Antoni Gierach",
@@ -689,7 +776,7 @@
    "maiden": "",
    "status": "Różne źródła",
    "alias": "Gerach",
-   "bio": "W dniu ślubu z Antoniną Najder, 29 stycznia 1918 r., mieszkał w Radwance. Rodzina wspomina późniejszy wyjazd na Polesie, w okolice Małoryty. Nie ustaliliśmy daty ani powodu tej przeprowadzki. Związek z osadnictwem w okresie międzywojennym to trop do sprawdzenia.",
+   "bio": "Urodził się o trzeciej nad ranem w Radwance, w rosyjskim zapisie metryki nazywanej Redwanką. Następnego dnia ojciec, również Antoni, zgłosił narodziny chłopca. Oboje rodzice, Antoni Gierach i Marianna z Chodorowskich, mieli według aktu po 40 lat. Ojciec był gospodarzem.",
    "link": "https://skanoteka.genealodzy.pl/index.php?op=pg&id=1950&sy=1897&kt=1&plik=071-074.jpg",
    "a": "1897",
    "z": "~1939",
@@ -698,6 +785,15 @@
    "last": 1938,
    "places": [
     "Radwanka"
+   ],
+   "research": "Miesiąc po śmierci ojca Antoni poślubił w Boguszycach Antoninę Najder z Dziurdziołów. Mieszkał wtedy przy matce w Radwance. W akcie ślubu podano mu 21 lat, choć z daty urodzenia wynika, że miał ukończone 20. Jesienią 1918 r. w akcie córki Walerii zapisano go jako gospodarza. W Radwance urodziła się też w 1921 r. Stanisława.",
+   "memory": "Według rodziny małżonkowie wychowali liczną rodzinę i przenieśli się później na Polesie, w okolice Małoryty. Nie znamy dokładnej daty ani przyczyny wyjazdu. Przybliżony rok śmierci Antoniego pochodzi z przekazu rodzinnego.",
+   "job": "Gospodarz w Radwance w 1918 r.",
+   "sources": [
+    [
+     "Żelechlinek · U134/1918, córka Waleria",
+     "https://metryki.genealodzy.pl/index.php?op=pg&id=1950&sy=3530&kt=3&plik=133-134.jpg"
+    ]
    ]
   },
   "kn": {
@@ -717,6 +813,13 @@
    "village": "Dziurdzioły",
    "places": [
     "Dziurdzioły"
+   ],
+   "bio": "Z Anną z Brudzińskich mieszkał w Dziurdziołach. Tam w sierpniu 1865 r. urodził się ich syn Wawrzyniec. W lutym 1892 r., kiedy syn brał ślub z Zofią Kucharską w Rawie Mazowieckiej, oboje rodzice byli już wymienieni jako zmarli. Dokładnego roku śmierci Karola jeszcze nie znamy.",
+   "sources": [
+    [
+     "Boguszyce · U44/1865, syn Wawrzyniec",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1865&kt=1&plik=43-46.jpg"
+    ]
    ]
   },
   "ab": {
@@ -736,6 +839,13 @@
    "village": "Dziurdzioły",
    "places": [
     "Dziurdzioły"
+   ],
+   "bio": "Matka Wawrzyńca Najdera. W 1865 r. mieszkała z Karolem Najderem w Dziurdziołach, gdzie urodził się ich syn. Z aktu jego ślubu w 1892 r. znamy jej nazwisko rodowe i wiemy, że nie dożyła tego dnia. Miejsca urodzenia i pochówku Anny nie ustalono.",
+   "sources": [
+    [
+     "Boguszyce · U44/1865, syn Wawrzyniec",
+     "https://skanoteka.genealodzy.pl/index.php?op=pg&id=120&sy=1865&kt=1&plik=43-46.jpg"
+    ]
    ]
   },
   "mk": {
@@ -753,14 +863,15 @@
    "a": "?",
    "z": "przed 1892",
    "village": "",
-   "places": []
+   "places": [],
+   "bio": "Ojciec Zofii Kucharskiej. W akcie jej ślubu z Wawrzyńcem Najderem jako rodziców wymieniono Michała i Antoninę z Krzemińskich. Michał już wtedy nie żył. Córka, urodzona w Bogusławkach Małych, mieszkała z matką w Leopoldowie. Nie wiemy, czy Michał mieszkał w obu tych miejscowościach."
   },
   "wn": {
    "name": "Wawrzyniec Najder",
    "b": "19.08.1865",
    "d": "",
    "r": "Leopoldów, Dziurdzioły",
-   "src": "Boguszyce, U44/1865. Rawa Mazowiecka, M14/1892",
+   "src": "Boguszyce, U44/1865. Rawa Mazowiecka, M14/1892. Boguszyce, M1/1918.",
    "bp": "Dziurdzioły",
    "dp": "",
    "maiden": "",
@@ -775,14 +886,16 @@
    "places": [
     "Dziurdzioły",
     "Leopoldów"
-   ]
+   ],
+   "bio": "Syn Karola Najdera i Anny z Brudzińskich, urodzony w Dziurdziołach. Jako 26-letni kawaler mieszkał w Leopoldowie. 23 lutego 1892 r. o trzeciej po południu w Rawie Mazowieckiej ożenił się z Zofią Kucharską. Oboje jego rodzice już wówczas nie żyli. Małżonkowie nie zawarli umowy przedślubnej.",
+   "research": "W 1918 r. był obecny przy ślubie córki Antoniny z Antonim Gierachem w Boguszycach. W jej metryce ślubu Dziurdzioły występują jako wieś, w której się urodziła i mieszkała."
   },
   "zk": {
    "name": "Zofia Kucharska",
    "b": "13.02.1872 (?)",
    "d": "",
    "r": "Leopoldów, Dziurdzioły",
-   "src": "Rawa Mazowiecka, indeks U47/1872 i M14/1892",
+   "src": "Rawa Mazowiecka, indeks U47/1872 i M14/1892. Boguszyce, M1/1918.",
    "bp": "Bogusławki Małe",
    "dp": "",
    "maiden": "",
@@ -796,26 +909,38 @@
     "Dziurdzioły",
     "Bogusławki Małe",
     "Leopoldów"
-   ]
+   ],
+   "bio": "Córka Michała Kucharskiego i Antoniny z Krzemińskich. Pochodziła z Bogusławek Małych. Konkretna data urodzenia pochodzi z indeksu i wymaga sprawdzenia w oryginale. W lutym 1892 r. była 20-letnią panną i mieszkała z matką w Leopoldowie.",
+   "research": "Ojciec Zofii już nie żył. Matka wyraziła zgodę na jej małżeństwo z Wawrzyńcem Najderem. W 1918 r. w akcie ślubu ich córki Antoniny znów pojawia się nazwisko rodowe Zofii."
   },
   "an": {
    "name": "Antonina Gierach",
    "b": "ok. 1898–1899",
    "d": "",
    "r": "Dziurdzioły",
-   "src": "Boguszyce, M1/1918",
+   "src": "Boguszyce, M1/1918. Żelechlinek, U134/1918 i U179/1921. Wspomnienia wnuczki.",
    "bp": "Dziurdzioły",
    "dp": "",
    "maiden": "Najder",
    "status": "Odpis aktu",
-   "bio": "W dniu ślubu miała według aktu 19 lat. Pochodziła z Dziurdziołów. Przy zawarciu małżeństwa obecny był jej ojciec Wawrzyniec.",
+   "bio": "Jej rodzicami byli Wawrzyniec Najder i Zofia z Kucharskich. Poślubiła Antoniego jako 19-letnia panna z Dziurdziołów. Tam się urodziła i tam, zgodnie z aktem ślubu, jeszcze mieszkała. Na ślubie z Antonim Gierachem w Boguszycach 29 stycznia 1918 r. obecny był jej ojciec. W październiku tego roku w Radwance urodziła pierwszą córkę, Walerię. Trzy lata później w tej samej wsi przyszła na świat Stanisława.",
    "a": "~1899",
    "z": "?",
    "village": "Dziurdzioły",
    "yr": 1899,
    "last": 1923,
    "places": [
-    "Dziurdzioły"
+    "Dziurdzioły",
+    "Radwanka",
+    "Wincencin"
+   ],
+   "memory": "Wnuczka Antoniny zapamiętała kolejność siedmiorga dzieci. W rodzinie opowiadano o wyjeździe na Polesie, o ucieczce Antoniny z dziećmi do lasu i o późniejszym życiu w okolicy Wincencina. Nie udało się jeszcze ustalić daty ani okoliczności tej ucieczki. Według bliskich mogła mieszkać sama lub z synem Janem. Zmarła, gdy wnuczka była jeszcze małą dziewczynką.",
+   "research": "Według rodziny została pochowana w Wincencinie. W wykazie cmentarza parafialnego w Wereszczynie jest też grób Antoniny Gierach, D 1520, z podanym wiekiem 59 lat. Brakuje danych, które pozwoliłyby przypisać ten grób matce Wacława.",
+   "sources": [
+    [
+     "Żelechlinek · U134/1918, córka Waleria",
+     "https://metryki.genealodzy.pl/index.php?op=pg&id=1950&sy=3530&kt=3&plik=133-134.jpg"
+    ]
    ]
   },
   "wac": {
@@ -823,7 +948,7 @@
    "b": "02.09.1923",
    "d": "18.10.1995",
    "r": "Wincencin",
-   "src": "Urodzenie według rodziny. Napis na grobie D 1562.",
+   "src": "Relacje rodzinne, w tym wspomnienia córki. Inskrypcja w Wereszczynie, D 1562. W indeksie urodzeń z Żelechlinka jest wpis U168/1923 pod nazwiskiem Gerach. Tożsamość wymaga sprawdzenia w pełnym akcie. Nie potwierdzono jeszcze numeru jednostki wojskowej ani odznaczeń.",
    "bp": "Radwanka",
    "dp": "",
    "maiden": "",
@@ -831,7 +956,7 @@
    "alias": "Wacek, Gerach",
    "grave": "Cmentarz parafialny w Wereszczynie · D 1562",
    "link": "https://mogily.pl/wereszczyn/GierachWacław_2685807",
-   "bio": "Syn Antoniego i Antoniny. Według rodziny po wojnie mieszkał w Wincencinie. Bliscy wspominają służbę sapera w 2. Armii Wojska Polskiego i zakończenie wojny w Pradze. Jednostka oraz odznaczenia pozostają do ustalenia.",
+   "bio": "Syn Antoniego Gieracha i Antoniny z Najdrów. W rodzinnym domu wołano na niego Wacek. Wśród siedmiorga rodzeństwa był trzecim dzieckiem, po Walerii i Stanisławie. Według rodziny przyszedł na świat w Radwance 2 września 1923 r. Bliscy pamiętają późniejszy wyjazd rodziny na Polesie.",
    "a": "1923",
    "z": "1995",
    "village": "Radwanka",
@@ -840,7 +965,9 @@
    "places": [
     "Radwanka",
     "Wincencin"
-   ]
+   ],
+   "memory": "Bliscy wspominają Wacława jako sapera 2. Armii Wojska Polskiego. Według ich relacji koniec wojny zastał go w Pradze. Po wojnie osiadł w Wincencinie. Przez pierwsze lata mieszkał tam w innym domu. Rodzina datuje objęcie gospodarstwa na około 1949–1952. Dokładna data, powierzchnia ziemi i podstawa jej przyznania wymagają potwierdzenia.",
+   "research": "Według rodziny pierwszą żoną Wacława była Seweryna z Błaszczuków, a drugą Zofia z Wilczyńskich. Z Zofią miał Marię, Krzysztofa i Mirosławę. Wacław zmarł w wieku 72 lat. Na jego tablicy w Wereszczynie widnieje data 18 października 1995 r."
   },
   "sew": {
    "name": "Seweryna Gierach",
@@ -855,27 +982,28 @@
    "alias": "Gierah",
    "grave": "Cmentarz parafialny w Wereszczynie · D 1382 (?)",
    "link": "https://mogily.pl/wereszczyn/GierahSeweryna_2685509",
-   "bio": "Według rodziny pierwsza żona Wacława. Na tablicy widnieje pisownia „Seweryna Gierah z rodziny Błaszczuków”. Powiązanie z rodziną wymaga potwierdzenia w metrykach.",
+   "bio": "Według rodziny pierwsza żona Wacława. Na tablicy widnieje pisownia „Seweryna Gierah z rodziny Błaszczuków”. Powiązanie z rodziną wymaga potwierdzenia w metrykach. Wacław był już wdowcem, gdy poznał Zofię Wilczyńską. Nie odnaleźliśmy jeszcze aktu pierwszego ślubu ani dokumentu wyjaśniającego, skąd pochodziła Seweryna.",
    "a": "?",
    "z": "1949?",
    "village": "",
    "yr": null,
    "last": 1949,
-   "places": []
+   "places": [],
+   "research": "Przy nazwisku na tablicy i w indeksie cmentarnym pojawiają się różne odczyty wieku. Nie wyliczamy na tej podstawie roku urodzenia. Data zgonu i numer grobu dotyczą prawdopodobnego dopasowania."
   },
   "zof": {
    "name": "Zofia Gierach",
    "b": "1931",
    "d": "13.04.1967",
    "r": "Wincencin",
-   "src": "Relacja córki Zofii i indeks cmentarny. Tablica w Wereszczynie, D 1560. Rok urodzenia jest przybliżony.",
-   "bp": "",
+   "src": "Wspomnienia córki Zofii przekazane 28.12.2026. Fotografia wspólnego nagrobka Zofii i Krzysztofa oraz indeks cmentarza w Wereszczynie, D 1560.",
+   "bp": "Wólka Gonciarska (według córki)",
    "dp": "",
    "maiden": "Wilczyńska",
    "status": "W trakcie badań",
    "grave": "Cmentarz parafialny w Wereszczynie · D 1560",
    "link": "https://mogily.pl/wereszczyn/GierachZofia_2685804",
-   "bio": "Według córki Zofia urodziła się w Wólce Gonciarskiej. Rodzina wskazuje jako jej rodziców Józefa Wilczyńskiego i Antoninę Ruszkowską. Zofia była drugą żoną Wacława. Mieszkali w Wincencinie. Potwierdzenia pochodzenia Zofii szukamy w metryce urodzenia lub ślubu.",
+   "bio": "Córka Józefa Wilczyńskiego i Antoniny z Ruszkowskich. Według córki Zofii przyszła na świat w Wólce Gonciarskiej, gdzie mieszkali też jej rodzice. Rok 1931 podają rodzina i indeks cmentarny. Później jej rodzice mieszkali przez pewien czas w Wólce Wereszczyńskiej i wrócili w okolice Iłży.",
    "a": "~1931",
    "z": "1967",
    "village": "Wincencin",
@@ -885,14 +1013,16 @@
     "Wincencin",
     "Wólka Gonciarska",
     "Wereszczyn"
-   ]
+   ],
+   "memory": "W rodzinie zachowała się opowieść o tym, jak Zofia poznała Wacława. Znajomy o nazwisku Sokół opowiedział Wilczyńskim o gospodarzu z okolicy, który był wdowcem. Rodzice przywieźli Zofię, żeby go poznała. Została drugą żoną Wacława. Mieszkali w Wincencinie, gdzie wychowywali Marię, Krzysztofa i Mirosławę.",
+   "research": "Zofia zmarła 13 kwietnia 1967 r. Na tablicy zapisano, że żyła 36 lat. W tym samym grobie pochowano później jej syna Krzysztofa. Nie znamy jeszcze miejsca zgonu Zofii. Nadal poszukujemy jej metryki urodzenia oraz aktu małżeństwa."
   },
   "krz": {
    "name": "Krzysztof Gierach",
    "b": "",
    "d": "08.01.2007",
    "r": "",
-   "src": "Napis na grobie D 1560, wiek 53 lata",
+   "src": "Przekaz rodziny o dzieciach Wacława i Zofii. Wspólna tablica z matką, Wereszczyn D 1560. Indeks cmentarny.",
    "bp": "",
    "dp": "",
    "maiden": "",
@@ -904,7 +1034,9 @@
    "a": "?",
    "z": "2007",
    "village": "",
-   "places": []
+   "places": [],
+   "bio": "Syn Wacława Gieracha i Zofii z Wilczyńskich, brat Marii i Mirosławy. Rodzice mieszkali w Wincencinie. Nie ustaliliśmy dotąd, gdzie urodził się Krzysztof ani gdzie mieszkał w dorosłym życiu.",
+   "research": "Zmarł 8 stycznia 2007 r. i został pochowany z matką w Wereszczynie. Tablica podaje 53 lata życia, indeks cmentarny rok urodzenia 1954. Jeśli wiek oznacza ukończone lata, urodził się między 9 stycznia 1953 a 8 stycznia 1954 r."
   },
   "jw": {
    "a": "1885",
@@ -918,12 +1050,14 @@
    "bp": "Wólka Gonciarska",
    "places": [
     "Wólka Gonciarska",
-    "Kowalków"
+    "Kowalków",
+    "Wólka Wereszczyńska",
+    "Iłża"
    ],
-   "src": "Odechów, U27/1885. Kowalków, grób 449. Relacja rodzinna.",
-   "bio": "Według rodziny ojciec Zofii. Wiek i imiona rodziców z metryki wspierają identyfikację. Wnuczka rozpoznała wspólny grób dziadków w Kowalkowie. Związek między pierwszą rodziną Józefa a rodziną Zofii jest bardzo prawdopodobny. Potrzebny jest jeszcze dokument łączący oba małżeństwa.",
+   "src": "Odechów, U27/1885. Kowalków, grób 449. Relacja rodzinna. Odechów, M52/1911 oraz U55/1917, U96/1920, U138/1922.",
+   "bio": "Syn Marcina Wilczyńskiego i Antoniny z Trzebińskich. Urodził się w Wólce Gonciarskiej o czwartej po południu. Zgłoszenie i chrzest odbyły się następnego dnia w parafii Odechów. Jako 26-letni kawaler z tej wsi poślubił w 1911 r. Franciszkę Namielską, wdowę z Kowalkowa. Tam urodziły się Janina, Rozalia i Genowefa. W ich metrykach występował jako gospodarz.",
    "christ": "22.02.1885",
-   "grave": "Kowalków · 449",
+   "grave": "Cmentarz w Kowalkowie · D 449",
    "job": "Gospodarz w aktach urodzenia córek",
    "sources": [
     [
@@ -937,8 +1071,22 @@
     [
      "Kowalków · grób 449",
      "https://mogily.pl/start/res3/?p=kowalkow/449/2.JPG"
+    ],
+    [
+     "Odechów · U55 / 1917",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=055-058.jpg&sy=1917"
+    ],
+    [
+     "Odechów · U96 / 1920",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=094-096.jpg&sy=1920"
+    ],
+    [
+     "Odechów · U138 / 1922",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=135-138.jpg&sy=1922"
     ]
-   ]
+   ],
+   "memory": "Według rodziny Józef z Antoniną Ruszkowską miał czworo dzieci, wśród nich Zofię. Bliscy wymieniają Wólkę Gonciarską i Wólkę Wereszczyńską jako miejsca zamieszkania małżonków. Później powrócili w okolice Iłży. Wnuczka rozpoznała ich wspólny grób w Kowalkowie. Podany na nim wiek Józefa, 95 lat, zgadza się z metryką urodzenia.",
+   "research": "Imiona rodziców, wiek, miejscowość i wspomnienie o Genowefie Sokół silnie przemawiają za tym, że obie rodziny łączy ten sam Józef. Nadal brakuje aktu ślubu z Antoniną lub innego dokumentu wiążącego obie gałęzie."
   },
   "ar": {
    "a": "1900",
@@ -953,12 +1101,14 @@
    "dp": "Iłża",
    "places": [
     "Kowalków",
-    "Iłża"
+    "Iłża",
+    "Wólka Gonciarska",
+    "Wólka Wereszczyńska"
    ],
-   "src": "Odechów, U199/1900. USC Iłża, Z11/86. Kowalków, grób 449.",
-   "bio": "Według rodziny matka Zofii. Dopisek na marginesie jej metryki urodzenia wskazuje Iłżę i tę samą datę śmierci, którą odczytano z rodzinnego nagrobka.",
+   "src": "Odechów, U199/1900. USC Iłża, Z11/86. Kowalków, grób 449. Relacja wnuczki, 28.12.2026.",
+   "bio": "Córka Tomasza Ruszkowskiego i Franciszki z Włodarskich. Przyszła na świat o trzeciej po południu w Kowalkowie, a trzy dni później została ochrzczona. W akcie zapisano datę urodzenia podwójnie, 14 i 27 września, według kalendarza juliańskiego i gregoriańskiego.",
    "christ": "30.09.1900",
-   "grave": "Kowalków · 449",
+   "grave": "Cmentarz w Kowalkowie · D 449",
    "sources": [
     [
      "Odechów · U199 / 1900",
@@ -968,11 +1118,13 @@
      "Kowalków · grób 449",
      "https://mogily.pl/start/res3/?p=kowalkow/449/2.JPG"
     ]
-   ]
+   ],
+   "memory": "Według wnuczki Antonina i Józef Wilczyński mieszkali w Wólce Gonciarskiej, przez pewien czas także w Wólce Wereszczyńskiej. Następnie wrócili w okolice Iłży. Rodzina wymienia czworo dzieci tej pary, wśród nich Zofię, późniejszą żonę Wacława Gieracha.",
+   "research": "Dopisek w akcie urodzenia wskazuje na zgon w Iłży 17 stycznia 1986 r. Ta sama data widnieje na nagrobku rozpoznanym przez wnuczkę w Kowalkowie. Na płycie podano 86 lat. Z pełnych dat wynika, że Antonina miała ukończone 85 lat."
   },
   "cec": {
    "name": "Cecylia Płocka",
-   "bio": "Córka Sebastiana i Łucji, wymieniona w akcie małżeństwa z Janem.",
+   "bio": "Według aktu ślubu była córką Sebastiana i Łucji. Jej ślub z Janem Gierachem poprzedziły dwie listopadowe zapowiedzi. Pobrali się 22 listopada 1812 r. w Żelechlinku. Wśród świadków byli Jan Rochala i Jakub Cyniak, sąsiedzi z Czerwonki. Zapis o miejscu zamieszkania Jana nie przesądza o miejscu urodzenia Cecylii.",
    "sources": [
     [
      "Żelechlinek · M9 / 1812",
@@ -989,14 +1141,16 @@
    "a": "?",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [
+    "Żelechlinek"
+   ]
   },
   "tres": {
    "name": "Teresa Reszkówna",
    "alias": "Teresa Reszka",
    "r": "Żelechlin",
    "d": "przed 05.05.1821",
-   "bio": "W zapowiedziach miała 19 lat. Przy drugim ślubie męża odnotowano, że był wdowcem po Teresie z Reszków.",
+   "bio": "W zapowiedziach miała 19 lat. Przy drugim ślubie męża odnotowano, że był wdowcem po Teresie z Reszków. Przed ślubem mieszkała w Żelechlinie. Zapowiedzi ogłoszono 4 i 11 lutego 1816 r. Ślub odbył się w dniu drugiej zapowiedzi. Wśród świadków byli Andrzej Gerach i Dominik Cyniak. Dokładnej daty śmierci Teresy nie odnaleziono.",
    "sources": [
     [
      "Żelechlinek · M8 / 1816",
@@ -1026,7 +1180,7 @@
    "alias": "Marianna Janeczek, Gierachowa, Woźniak",
    "r": "Czerwonka",
    "bp": "Żelechlinek",
-   "bio": "Przy ślubie z Karolem Woźniakiem zapisano rodziców Marianny jako Józefa Janeczka i Katarzynę z Cyniaków. Imię Katarzyna pojawia się też w zapowiedziach z 1821 r. W tekście ślubu z 1821 r. imię matki można odczytać inaczej.",
+   "bio": "Przy ślubie z Karolem Woźniakiem zapisano rodziców Marianny jako Józefa Janeczka i Katarzynę z Cyniaków. Imię Katarzyna pojawia się też w zapowiedziach z 1821 r. W tekście ślubu z 1821 r. imię matki można odczytać inaczej. W 1821 r., gdy poślubiła Szczepana, w akcie podano jej 16 lat. W Czerwonce urodziła Pawła w 1825 r. i Wojciecha w 1830 r. Po śmierci męża występuje jako Gierachowa. W listopadzie 1832 r. wyszła za Karola Woźniaka.",
    "sources": [
     [
      "Żelechlinek · zapowiedzi 10 / 1821",
@@ -1067,7 +1221,7 @@
   "kwo": {
    "name": "Karol Woźniak",
    "bp": "Dziurdzioły",
-   "bio": "W akcie ślubu z Marianną podano 25 lat. Rodzicami Karola byli Kazimierz i Rozalia z Ambrozików.",
+   "bio": "W akcie ślubu z Marianną podano 25 lat. Rodzicami Karola byli Kazimierz i Rozalia z Ambrozików. Pochodził z Dziurdziołów. W listopadzie 1832 r. w Żelechlinku poślubił Mariannę z Janeczków, wdowę po Szczepanie Gierachu. To z tego aktu znamy także imiona rodziców Marianny.",
    "sources": [
     [
      "Żelechlinek · M44 / 1832",
@@ -1081,12 +1235,13 @@
    "z": "?",
    "village": "Dziurdzioły",
    "places": [
-    "Dziurdzioły"
+    "Dziurdzioły",
+    "Żelechlinek"
    ]
   },
   "jjk": {
    "name": "Józef Janeczek",
-   "bio": "W 1812 r. w Żelechlinku odnotowano zgon Józefa Janeczka, męża Katarzyny z Cyniaków. Powiązanie tego zgonu z ojcem Marianny wymaga weryfikacji.",
+   "bio": "W 1812 r. w Żelechlinku odnotowano zgon Józefa Janeczka, męża Katarzyny z Cyniaków. Powiązanie tego zgonu z ojcem Marianny wymaga weryfikacji. Według aktu drugiego ślubu Marianny ojciec miał na imię Józef. Wpis z lutego 1812 r. dotyczy 44-letniego Józefa, który zmarł w domu nr 4. Zgon zgłaszał jego brat Wincenty. Brakuje dokumentu potwierdzającego, że był to ten sam Józef.",
    "sources": [
     [
      "Żelechlinek · M44 / 1832",
@@ -1136,14 +1291,15 @@
    "a": "?",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [],
+   "bio": "W zapowiedziach z 1821 r. matka Marianny nosi imię Katarzyna. W akcie drugiego ślubu Marianny zapisano Katarzynę z Cyniaków i Józefa Janeczka. Wcześniejszy akt ślubu zawiera rozbieżność w imieniu matki. W Żelechlinku w 1812 r. wymieniono też 37-letnią Katarzynę z Cyniaków, żonę zmarłego Józefa. Nie wiadomo, czy chodzi o tę samą parę."
   },
   "p25": {
    "name": "Paweł Gerach",
    "b": "04.07.1825",
    "bp": "Czerwonka",
    "alias": "Paweł Gierach",
-   "bio": "Syn Stefana i Marianny. Urodził się o 18.00. Ojciec zgłosił narodziny następnego dnia. Nie ma dowodu, że to ojciec Antoniego urodzonego w 1845 r.",
+   "bio": "Syn Stefana i Marianny. Urodził się o 18.00. Ojciec zgłosił narodziny następnego dnia. Nie ma dowodu, że to ojciec Antoniego urodzonego w 1845 r. Ojca zapisano jako Stefana Geracha, a Marianna z Janeczków miała według metryki 20 lat. O pięć lat młodszy Wojciech przyszedł na świat w tej samej wsi.",
    "sources": [
     [
      "Żelechlinek · U66 / 1825",
@@ -1166,7 +1322,7 @@
    "b": "03.04.1830",
    "bp": "Czerwonka",
    "christ": "04.04.1830",
-   "bio": "Rodzice w akcie zgonu nr 42 odpowiadają metryce urodzenia, ale podany wiek się różni. Datę śmierci pozostawiamy otwartą.",
+   "bio": "Rodzice w akcie zgonu nr 42 odpowiadają metryce urodzenia, ale podany wiek się różni. Datę śmierci pozostawiamy otwartą. Przy zgłoszeniu narodzin Szczepan Gerach miał według aktu 40 lat, a Marianna z Janeczków 24. Przy chrzcie następnego dnia pojawiają się Paweł Łysakowski i Krystyna, której nazwisko trudno odczytać. Łysakowski był też świadkiem wraz z Kazimierzem Rochalą.",
    "sources": [
     [
      "Żelechlinek · U39 / 1830",
@@ -1205,7 +1361,11 @@
    "a": "?",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [
+    "Wólka Gonciarska",
+    "Odechów"
+   ],
+   "bio": "Z Antoniną z Trzebińskich miał syna Józefa, urodzonego w Wólce Gonciarskiej w 1885 r. Imiona rodziców podane w akcie urodzenia powtarzają się przy ślubie Józefa z Franciszką Namielską w 1911 r. Oba dokumenty pochodzą z parafii Odechów."
   },
   "atr": {
    "name": "Antonina Trzebińska",
@@ -1225,7 +1385,11 @@
    "a": "?",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [
+    "Wólka Gonciarska",
+    "Odechów"
+   ],
+   "bio": "Matka Józefa Wilczyńskiego. Urodziła go w Wólce Gonciarskiej 21 lutego 1885 r. W metryce urodzenia syna oraz w jego akcie ślubu z 1911 r. występuje razem z Marcinem Wilczyńskim. Te dwa dokumenty pozwalają odróżnić ich syna od innego Józefa Wilczyńskiego, który w tym samym roku brał ślub w Odechowie."
   },
   "tru": {
    "name": "Tomasz Ruszkowski",
@@ -1241,7 +1405,11 @@
    "a": "?",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [
+    "Kowalków",
+    "Odechów"
+   ],
+   "bio": "Ojciec Antoniny Ruszkowskiej. W metryce z parafii Odechów występuje razem z Franciszką z Włodarskich. Ich córka urodziła się w Kowalkowie i została ochrzczona 30 września 1900 r. Jej metryka łączy rodzinę Ruszkowskich z późniejszą rodziną Zofii Wilczyńskiej."
   },
   "fwlo": {
    "name": "Franciszka Włodarska",
@@ -1257,13 +1425,17 @@
    "a": "?",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [
+    "Kowalków",
+    "Odechów"
+   ],
+   "bio": "Matka Antoniny Ruszkowskiej i według przekazu rodzinnego babcia Zofii Wilczyńskiej. W Kowalkowie 27 września 1900 r. urodziła córkę Antoninę. Metryka córki z parafii Odechów podaje nazwisko rodowe Franciszki i imię ojca dziecka, Tomasza Ruszkowskiego."
   },
   "fru": {
    "name": "Franciszka Urbańska",
    "alias": "Franciszka Namielska, Franciszka Wilczyńska",
    "r": "Kowalków",
-   "bio": "W pierwszym akcie ślubu występuje pod nazwiskiem Urbańska. W drugim jako wdowa Namielska. Zgodność imion i nazwisk rodziców pozwala rozpoznać tę samą Franciszkę.",
+   "bio": "W pierwszym akcie ślubu występuje pod nazwiskiem Urbańska. W drugim jako wdowa Namielska. Zgodność imion i nazwisk rodziców pozwala rozpoznać tę samą Franciszkę. Pochodziła z Kowalkowa. Jej rodzicami byli Tomasz Urbański i Agnieszka z Bernaciaków. 17 sierpnia 1904 r. poślubiła Józefa Namielskiego. Jako wdowa 4 lipca 1911 r. wyszła za Józefa Wilczyńskiego. W Kowalkowie urodziła Janinę, Rozalię i Genowefę. Nie znamy jeszcze daty jej śmierci.",
    "sources": [
     [
      "Odechów · M17 / 1904",
@@ -1272,6 +1444,18 @@
     [
      "Odechów · M52 / 1911",
      "https://skanoteka.genealodzy.pl/index.php?id=840&kt=2&op=pg&plik=51-52.jpg&sy=1911"
+    ],
+    [
+     "Odechów · U55 / 1917",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=055-058.jpg&sy=1917"
+    ],
+    [
+     "Odechów · U96 / 1920",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=094-096.jpg&sy=1920"
+    ],
+    [
+     "Odechów · U138 / 1922",
+     "https://skanoteka.genealodzy.pl/index.php?id=840&kt=1&op=pg&plik=135-138.jpg&sy=1922"
     ],
     [
      "Odechów · U55 / 1917",
@@ -1315,7 +1499,10 @@
    "a": "?",
    "z": "przed 1911",
    "village": "",
-   "places": []
+   "places": [
+    "Odechów"
+   ],
+   "bio": "Pierwszy mąż Franciszki Urbańskiej z Kowalkowa. Pobrali się 17 sierpnia 1904 r. w parafii Odechów. Gdy Franciszka ponownie wyszła za mąż 4 lipca 1911 r., występowała jako wdowa po Józefie Namielskim. Te dwa akty wyznaczają czas, w którym zmarł."
   },
   "tur": {
    "name": "Tomasz Urbański",
@@ -1335,7 +1522,11 @@
    "a": "?",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [
+    "Odechów",
+    "Kowalków"
+   ],
+   "bio": "Ojciec Franciszki Urbańskiej z Kowalkowa. Wymieniony wraz z Agnieszką z Bernaciaków w obu aktach małżeństwa córki. W 1904 r. jej mężem został Józef Namielski, a w 1911 r. Józef Wilczyński. Zgodność danych rodziców pozwala połączyć oba wpisy."
   },
   "abe": {
    "name": "Agnieszka Bernaciak",
@@ -1355,7 +1546,11 @@
    "a": "?",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [
+    "Odechów",
+    "Kowalków"
+   ],
+   "bio": "Matka Franciszki Urbańskiej z Kowalkowa. W księgach parafii Odechów przy pierwszym ślubie jej córka nosiła nazwisko Urbańska, przy drugim Namielska. Nazwisko rodowe Agnieszki i dane Tomasza Urbańskiego zgadzają się w obu dokumentach."
   },
   "jwi": {
    "name": "Janina Wilczyńska",
@@ -1363,7 +1558,7 @@
    "b": "27.03.1917",
    "d": "2004",
    "bp": "Kowalków",
-   "bio": "Na marginesie metryki odczytano 3 lipca 2004 r. W spisie cmentarnym podano 3 czerwca. Do czasu wyjaśnienia pozostawiamy sam rok.",
+   "bio": "Najstarsza z trzech odnalezionych w księgach Odechowa córek Józefa Wilczyńskiego i Franciszki z Urbańskich. Przy jej narodzinach w Kowalkowie ojciec był 32-letnim gospodarzem. Dopisek na marginesie wskazuje na ślub z Władysławem Binkowskim w Kazanowie, prawdopodobnie 12 stycznia 1948 r.",
    "sources": [
     [
      "Odechów · U55 / 1917",
@@ -1381,8 +1576,11 @@
    "z": "2004",
    "village": "Kowalków",
    "places": [
-    "Kowalków"
-   ]
+    "Kowalków",
+    "Kazanów"
+   ],
+   "research": "W dopisku USC Kazanów nr 15/2004 odczytano 3 lipca, w indeksie cmentarnym 3 czerwca. Na tablicy jest prawdopodobnie rzymska siódemka. Do czasu wyjaśnienia różnicy w dacie zgonu pozostawiono sam rok.",
+   "grave": "Kowalków · A 123, Janina Binkowska"
   },
   "rwi": {
    "name": "Rozalia Wilczyńska",
@@ -1390,7 +1588,7 @@
    "d": "14.11.1972",
    "bp": "Kowalków",
    "dp": "Kowalków",
-   "bio": "Identyczna data zgonu widnieje na płycie Rozalii Stępień. Nazwisko po ślubie wymaga potwierdzenia.",
+   "bio": "Córka Józefa Wilczyńskiego i Franciszki z Urbańskich. Urodziła się w styczniu w Kowalkowie. Jej narodziny zgłoszono dopiero w kwietniu. Józef, gospodarz, miał wtedy 35 lat. Rozalia była młodszą siostrą Janiny i starszą siostrą Genowefy.",
    "sources": [
     [
      "Odechów · U96 / 1920",
@@ -1409,7 +1607,8 @@
    "village": "Kowalków",
    "places": [
     "Kowalków"
-   ]
+   ],
+   "research": "Dopisek w metryce wskazuje na zgon w Kowalkowie 14 listopada 1972 r., akt nr 156/1972. Tę samą datę nosi grób Rozalii Stępień, D 453. Na tablicy widnieją 53 lata, z metryki wynika 52. Nazwisko po ślubie oraz identyfikacja grobu wymagają potwierdzenia."
   },
   "gwi": {
    "name": "Genowefa Sokół",
@@ -1419,7 +1618,7 @@
    "dp": "Iłża",
    "christ": "09.07.1922",
    "maiden": "Wilczyńska",
-   "bio": "Rodzina zapamiętała Genowefę pod nazwiskiem Sokół. Dopisek o zgonie w akcie urodzenia odpowiada dacie z nagrobka w Kowalkowie.",
+   "bio": "Najmłodsza z trzech odnalezionych w księgach córek Józefa Wilczyńskiego i Franciszki z Urbańskich. Urodziła się w Kowalkowie. Przy zgłoszeniu i chrzcie 9 lipca 1922 r. Józef był 37-letnim gospodarzem. Bliscy Zofii wspominają Genowefę jako jej starszą przyrodnią siostrę, znaną pod nazwiskiem Sokół.",
    "sources": [
     [
      "Odechów · U138 / 1922",
@@ -1439,13 +1638,15 @@
    "places": [
     "Kowalków",
     "Iłża"
-   ]
+   ],
+   "research": "Datę zgonu w Iłży z dopisku USC nr 40/2006 potwierdza tablica w Kowalkowie. Na płycie wymieniono także Józefa Sokoła. Nie odnaleźliśmy jeszcze aktu ich ślubu. Z pełnych dat wynika, że Genowefa miała 83 ukończone lata, na nagrobku zapisano 84.",
+   "grave": "Kowalków · D 378"
   },
   "pg45": {
    "name": "Paweł Gierach",
    "job": "Rolnik",
    "r": "Czerwonka",
-   "bio": "W akcie syna miał 20 lat. Sam wiek i miejsce nie pozwalają utożsamić go z Pawłem Gerachem urodzonym w 1825 r.",
+   "bio": "W akcie syna miał 20 lat. Sam wiek i miejsce nie pozwalają utożsamić go z Pawłem Gerachem urodzonym w 1825 r. Był rolnikiem mieszkającym w Czerwonce. Z Gertrudą Nayder miał syna Antoniego. Wśród świadków jego narodzin wystąpili Sebastian Woźniak i Kazimierz Rochala.",
    "sources": [
     [
      "Żelechlinek · U54 / 1845",
@@ -1466,7 +1667,7 @@
   "gn45": {
    "name": "Gertruda Nayder",
    "alias": "Gertruda z Naydrów",
-   "bio": "Nie ustalono jej rodziców. Nie wiadomo, czy była spokrewniona z Agnieszką i Antoniną Nayder.",
+   "bio": "Nie ustalono jej rodziców. Nie wiadomo, czy była spokrewniona z Agnieszką i Antoniną Nayder. W 1845 r. mieszkała z Pawłem Gierachem w Czerwonce. Tam 31 maja urodziła Antoniego. Rodzicami chrzestnymi dziecka byli Florian Czarnecki i Marianna Dymkowska.",
    "sources": [
     [
      "Żelechlinek · U54 / 1845",
@@ -1486,7 +1687,7 @@
    "name": "Antoni Gierach",
    "b": "31.05.1845",
    "bp": "Czerwonka",
-   "bio": "Urodził się o 15.00. W innej rodzinie w 1857 r. w Lucjanowie urodził się jego imiennik, syn Rocha i Agaty.",
+   "bio": "Urodził się o 15.00. W innej rodzinie w 1857 r. w Lucjanowie urodził się jego imiennik, syn Rocha i Agaty. Jego rodzicami byli Paweł Gierach, dwudziestoletni rolnik z Czerwonki, i Gertruda Nayder. Przy chrzcie towarzyszyli mu Florian Czarnecki i Marianna Dymkowska.",
    "sources": [
     [
      "Żelechlinek · U54 / 1845",
@@ -1507,7 +1708,7 @@
   "wcy": {
    "name": "Wincenty Cyniak",
    "bp": "Czerwonka",
-   "bio": "Według aktu małżeństwa syn Rocha i Franciszki. Nazwisko matki wymaga ponownego odczytu.",
+   "bio": "Według aktu małżeństwa syn Rocha i Franciszki. Nazwisko matki wymaga ponownego odczytu. Pochodził z Czerwonki. W lutym 1833 r. poślubił Agnieszkę Nayder z Dziurdziołów. Według metryki miał 20 lat. Jednym ze świadków był 33-letni Kazimierz Rochala.",
    "sources": [
     [
      "Żelechlinek · M18 / 1833",
@@ -1546,13 +1747,14 @@
    "places": [
     "Dziurdzioły",
     "Czerwonka"
-   ]
+   ],
+   "bio": "Córka Kazimierza Naydera i Wiktorii z Mikołajczaków. Pochodziła z Dziurdziołów, a mieszkała w Czerwonce. Gdy 18 lutego 1833 r. poślubiła w Żelechlinku Wincentego Cyniaka, miała według aktu 18 lat. Dane rodziców przemawiają za tym, że Antonina Nayder była jej młodszą siostrą."
   },
   "anna": {
    "name": "Antonina Nayder",
    "b": "22.05.1825",
    "alias": "Antonina Najder",
-   "bio": "Te same dane rodziców występują w akcie małżeństwa Agnieszki. Prawdopodobnie były siostrami.",
+   "bio": "Te same dane rodziców występują w akcie małżeństwa Agnieszki. Prawdopodobnie były siostrami. Wpis o jej narodzinach z 22 maja 1825 r. wymienia Kazimierza Naydera i Wiktorię z Mikołajczaków. Narodziny zgłoszono dwa dni później. Wśród świadków był Tomasz Rochala.",
    "sources": [
     [
      "Żelechlinek · U52 / 1825",
@@ -1566,7 +1768,9 @@
    "a": "1825",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [
+    "Czerwonka"
+   ]
   },
   "kna": {
    "name": "Kazimierz Nayder",
@@ -1588,7 +1792,11 @@
    "a": "?",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [
+    "Czerwonka",
+    "Dziurdzioły"
+   ],
+   "bio": "Wraz z Wiktorią z Mikołajczaków występuje w metryce urodzenia Antoniny z 1825 r. i w akcie ślubu Agnieszki z 1833 r. Zapisy dotyczą Czerwonki i Dziurdziołów. Zbieżność imion i nazwisk rodziców przemawia za pokrewieństwem obu córek."
   },
   "wmi": {
    "name": "Wiktoria Mikołajczak",
@@ -1610,7 +1818,11 @@
    "a": "?",
    "z": "?",
    "village": "",
-   "places": []
+   "places": [
+    "Czerwonka",
+    "Dziurdzioły"
+   ],
+   "bio": "W dawnych zapisach spotykamy formę „z Mikołayczaków”. W 1825 r. z Kazimierzem Nayderem została wymieniona w akcie urodzenia Antoniny. Osiem lat później takie same dane rodziców wpisano przy ślubie Agnieszki Nayder z Wincentym Cyniakiem."
   },
   "cor1": {
    "name": "Maria",
@@ -1619,6 +1831,67 @@
   "cor2": {
    "name": "Mirosława",
    "kinOnly": true
+  },
+  "wa": {
+   "name": "Waleria Gierach",
+   "bio": "Najstarsza z siedmiorga dzieci Antoniego Gieracha i Antoniny z Najdrów. Przyszła na świat w Radwance w środę 23 października 1918 r. w południe. Cztery dni później ojciec, 21-letni gospodarz z Radwanki, zgłosił jej narodziny w Żelechlinku. Antonina miała wówczas 19 lat. Na chrzcie dziecko otrzymało imię zapisane w księdze jako „Walerya”. Chrzestnymi byli Andrzej Gierach i Emilia Najder.",
+   "alias": "Walerya, Walerka",
+   "a": "1918",
+   "z": "1988",
+   "b": "23.10.1918",
+   "christ": "27.10.1918",
+   "yr": 1918,
+   "last": 1988,
+   "bp": "Radwanka",
+   "d": "26.03.1988",
+   "dp": "Koszalin",
+   "village": "Radwanka",
+   "places": [
+    "Radwanka",
+    "Żelechlinek",
+    "Koszalin"
+   ],
+   "status": "Metryka z adnotacją o zgonie",
+   "src": "Żelechlinek, U134/1918, prawa strona. Dopisek o zgonie z 20.04.1988, USC Koszalin, Z234/1988. Kolejność rodzeństwa według rodziny.",
+   "link": "https://metryki.genealodzy.pl/index.php?op=pg&id=1950&sy=3530&kt=3&plik=133-134.jpg",
+   "research": "Z dopisku USC wynika, że zmarła w Koszalinie w wieku 69 lat. Nazwisko po ślubie odczytujemy wstępnie jako Sobczuk. Akt zgonu lub ślubu pozwoli sprawdzić pisownię. Miejsca pochówku jeszcze nie ustaliliśmy."
+  },
+  "sta": {
+   "name": "Stanisława",
+   "kinOnly": true
+  },
+  "cz": {
+   "name": "Czesław",
+   "kinOnly": true
+  },
+  "wl": {
+   "name": "Władysława",
+   "kinOnly": true
+  },
+  "zs": {
+   "name": "Zofia",
+   "kinOnly": true
+  },
+  "jan": {
+   "name": "Jan Gierach",
+   "a": "~1932",
+   "z": "1967",
+   "b": "ok. 1932",
+   "yr": 1932,
+   "d": "18.04.1967",
+   "last": 1967,
+   "status": "Relacja rodzinna i inskrypcja",
+   "village": "Wincencin",
+   "places": [
+    "Wincencin",
+    "Wereszczyn"
+   ],
+   "grave": "Cmentarz parafialny w Wereszczynie · sektor D, grób 1561",
+   "bio": "Syn Antoniego Gieracha i Antoniny z domu Najder. Rodzina zapamiętała Jana jako szóste z siedmiorga dzieci. Był młodszym bratem Wacława. Starsi od niego byli również Waleria, Stanisława, Czesław i Władysława. Po Janie urodziła się Zofia.",
+   "src": "Relacja rodziny o dzieciach Antoniego i Antoniny, uzupełniona 29.12.2026. Zdjęcie tablicy Jana i indeks cmentarza w Wereszczynie, D 1561. Imiona rodziców pochodzą z przekazu rodzinnego.",
+   "link": "https://mogily.pl/wereszczyn/GierachJan_2685806",
+   "memory": "Rodzina wiąże Jana z Wincencinem i rozpoznaje jego grób w sektorze D na cmentarzu parafialnym w Wereszczynie. Z rodzinnych opowieści wynika, że przez pewien czas mógł mieszkać z matką. Nie wiadomo, czy rzeczywiście prowadzili wspólny dom.",
+   "research": "Na tablicy widnieje data 18 kwietnia 1967 r. i wiek 35 lat. Jeśli były to ukończone lata, Jan urodził się między 19 kwietnia 1931 a 18 kwietnia 1932 r. Indeks podaje rok 1932. Nie odnaleźliśmy jeszcze jego metryki urodzenia ani potwierdzenia miejsca narodzin. Grób nr 1561 sąsiaduje w numeracji z grobem Zofii i Krzysztofa oraz z grobem Wacława."
   }
  },
  "families": {
@@ -1768,11 +2041,17 @@
     "an"
    ],
    "kids": [
-    "wac"
+    "wa",
+    "sta",
+    "wac",
+    "cz",
+    "wl",
+    "jan",
+    "zs"
    ],
    "event": "29.01.1918 · Boguszyce, M1",
    "uncertain": [],
-   "quality": "Ślub według aktu. Kolejność dzieci według rodziny."
+   "quality": "Ślub potwierdzony aktem. Siedmioro dzieci w kolejności od najstarszego według relacji rodzinnej."
   },
   "f17": {
    "parents": [
@@ -2106,7 +2385,7 @@
    "description": "Austria i Imperium Osmańskie zakończyły wojnę. Według postanowień traktatu północna Serbia z Belgradem wróciła pod rządy osmańskie.",
    "url": "https://www.mi.sanu.ac.rs/muzej.beograd/d/eng/sad/hron_6.htm",
    "day": null,
-   "glyph": "c",
+   "glyph": 1,
    "offset": -1044,
    "y": 709
   },
@@ -2119,7 +2398,7 @@
    "description": "28 lipca w Lipsku zmarł Jan Sebastian Bach. Przez ostatnie 27 lat życia był tam kantorem kościoła św. Tomasza.",
    "url": "https://bibliotekapiosenki.pl/osoby/Bach_Johann_Sebastian",
    "day": 728,
-   "glyph": "m",
+   "glyph": 2,
    "offset": 1030,
    "y": 816
   },
@@ -2181,7 +2460,7 @@
    "description": "Do Warszawy przybyła grupa tancerzy ze szkoły Antoniego Tyzenhauza. Pod opieką Stanisława Augusta stworzyli królewski zespół baletowy.",
    "url": "https://teatrwielki.pl/en/polish-national-ballet/polish-national-ballet-history/anniversaries",
    "day": null,
-   "glyph": "m",
+   "glyph": 3,
    "offset": -1290,
    "y": 1030
   },
@@ -2194,7 +2473,7 @@
    "description": "6 października w Warszawie rozpoczęły się obrady Sejmu Czteroletniego. W czasie tych obrad posłowie uchwalili później Konstytucję 3 maja.",
    "url": "https://orka.sejm.gov.pl/kronika.nsf/0/E4835938EFE84EACC1258749002A9732/%24File/kronika021_9.pdf#page=9",
    "day": 1006,
-   "glyph": "c",
+   "glyph": 4,
    "offset": -1560,
    "y": 1090
   },
@@ -2207,7 +2486,7 @@
    "description": "Przedstawiciele miast królewskich ubrani na czarno upomnieli się w Warszawie o prawa mieszczan. Na ich czele stanął Jan Dekert.",
    "url": "https://dzieje.pl/kalendarz-historyczny/13/01",
    "day": null,
-   "glyph": "c",
+   "glyph": 5,
    "offset": -1720,
    "y": 1290
   },
@@ -2220,7 +2499,7 @@
    "description": "29 marca Rzeczpospolita zawarła z Prusami układ o wzajemnej pomocy. Trwały wtedy obrady Sejmu Wielkiego.",
    "url": "https://muzhp.pl/kalendarium/zawarcie-przymierza-polsko-pruskiego",
    "day": 329,
-   "glyph": "c",
+   "glyph": 6,
    "offset": -1065,
    "y": 1130
   },
@@ -2307,7 +2586,7 @@
    "description": "W Księstwie Warszawskim wprowadzono świecką rejestrację stanu cywilnego według Kodeksu Napoleona. Przy aktach ślubu gromadzono też odpisy metryk, dziś pomocne przy szukaniu wcześniejszych pokoleń.",
    "url": "https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/96476",
    "day": null,
-   "glyph": "b",
+   "glyph": 7,
    "offset": -2339,
    "y": 1380
   },
@@ -2320,7 +2599,7 @@
    "description": "19 kwietnia na drodze do Warszawy wojska księcia Józefa Poniatowskiego stawiły opór liczniejszej armii austriackiej.",
    "url": "https://bazhum.muzhp.pl/media/texts/scripta-historica-d-supskie-studia-historyczne/2022-tom-28/5-piecyk_7269VKf.pdf#page=1",
    "day": 419,
-   "glyph": "c",
+   "glyph": 8,
    "offset": -2097,
    "y": 1290
   },
@@ -2333,7 +2612,7 @@
    "description": "W oficynie dworu w Żelazowej Woli urodził się Fryderyk Chopin. Jeszcze w tym samym roku jego rodzina przeniosła się do Warszawy.",
    "url": "https://chopin.nifc.pl/en/chopin/osoba/1_chopin_fryderyk",
    "day": null,
-   "glyph": "m",
+   "glyph": 9,
    "offset": -1855,
    "y": 1445
   },
@@ -2346,7 +2625,7 @@
    "description": "W Warszawie Wojciech Bogusławski otworzył szkołę dla przyszłych aktorów. Uczniowie mogli po raz pierwszy w mieście uczyć się zawodu w osobnej szkole teatralnej.",
    "url": "https://akademia.at.edu.pl/historia/",
    "day": null,
-   "glyph": "m",
+   "glyph": 10,
    "offset": -2339,
    "y": 1655
   },
@@ -2359,7 +2638,7 @@
    "description": "Wielka Armia Napoleona, a wraz z nią oddziały polskie, ruszyła na Rosję. Podczas wyprawy coraz trudniej było dostarczać wojsku żywność i zaopatrzenie.",
    "url": "https://dzieje.pl/aktualnosci/200-rocznica-kampanii-rosyjskiej-napoleona-bonaparte",
    "day": null,
-   "glyph": "c",
+   "glyph": 11,
    "offset": 1340,
    "y": 975
   },
@@ -2372,7 +2651,7 @@
    "description": "19 października, podczas odwrotu wojsk Napoleona po bitwie pod Lipskiem, w nurtach Elstery zginął książę Józef Poniatowski.",
    "url": "https://dzieje.pl/aktualnosci/200-lat-temu-pod-lipskiem-polegl-ksiaze-jozef-poniatowski",
    "day": 1019,
-   "glyph": "c",
+   "glyph": 12,
    "offset": -2097,
    "y": 1740
   },
@@ -2385,7 +2664,7 @@
    "description": "Do Wiednia zjechali przedstawiciele państw europejskich. Jednym z pytań, na które mieli odpowiedzieć, był dalszy los Księstwa Warszawskiego.",
    "url": "https://zpe.gov.pl/a/przeczytaj/Dx736h2AQ",
    "day": null,
-   "glyph": "c",
+   "glyph": 13,
    "offset": -1855,
    "y": 1640
   },
@@ -2410,7 +2689,7 @@
    "description": "19 listopada Aleksander I podpisał akt założenia uczelni. Na pięciu wydziałach można było studiować między innymi prawo, medycynę i sztuki piękne.",
    "url": "https://www.uw.edu.pl/historia/xix/1816-2/",
    "day": 1119,
-   "glyph": "b",
+   "glyph": 14,
    "offset": 878,
    "y": 1370
   },
@@ -2423,7 +2702,7 @@
    "description": "W Warszawie ukazał się drukiem Polonez g-moll siedmioletniego Fryderyka Chopina. Był to pierwszy wydany utwór kompozytora.",
    "url": "https://www.chopin.pl/wydawnictwa_nutowe.pl.html",
    "day": null,
-   "glyph": "m",
+   "glyph": 15,
    "offset": -1855,
    "y": 1850
   },
@@ -2436,7 +2715,7 @@
    "description": "14 maja odbyło się uroczyste otwarcie Królewskiego Uniwersytetu Warszawskiego. Od podpisania aktu założycielskiego minęło półtora roku.",
    "url": "https://www.uw.edu.pl/uniwersytet/historia-uw/?highlight=wyk%2F%2F%2Fpage%2F4%2Fpage%2F4%2Fpage%2F3%2Fpage%2F3%2Fpage%2F3%2Fpage%2F2%2Fpage%2F36%2Fpage%2F4%2Fpage%2F4%2Fpage%2F40%2Fpage%2F3",
    "day": 514,
-   "glyph": "b",
+   "glyph": 16,
    "offset": 625,
    "y": 1280
   },
@@ -2449,7 +2728,7 @@
    "description": "Władze Królestwa Polskiego wprowadziły cenzurę prasy. Redakcje musiały przedstawiać teksty urzędnikom przed oddaniem ich do druku.",
    "url": "https://zpe.gov.pl/pdf/PIZ4OCNJA#page=15",
    "day": null,
-   "glyph": "b",
+   "glyph": 17,
    "offset": -1613,
    "y": 1609
   },
@@ -2462,7 +2741,7 @@
    "description": "18 września namiestnik Józef Zajączek podpisał zarządzenie o zakładaniu osad fabrycznych. Otworzyło ono drogę do przemysłowego rozwoju Łodzi.",
    "url": "https://lodz.pl/artykul/jak-powstawala-lodz-przemyslowa-rocznica-podpisania-zarzadzenia-wedlug-rembielinskiego-63971/",
    "day": 918,
-   "glyph": "f",
+   "glyph": 18,
    "offset": -1141,
    "y": 1880
   },
@@ -2475,7 +2754,7 @@
    "description": "Władze Królestwa Polskiego wybrały Łódź na osadę dla sukienników. Na południe od starej zabudowy zaczęto planować miejsce na domy i warsztaty.",
    "url": "https://uml.lodz.pl/files/public/user_upload2/2025/12/Mapa_szlak_architektoniczny.pdf#page=1",
    "day": null,
-   "glyph": "f",
+   "glyph": 19,
    "offset": -1129,
    "y": 1650
   },
@@ -2488,7 +2767,7 @@
    "description": "W wileńskiej drukarni Józefa Zawadzkiego wyszedł pierwszy tom „Poezji” Adama Mickiewicza. Zawarte w nim „Ballady i romanse” wyznaczają początek polskiego romantyzmu.",
    "url": "https://www.bn.org.pl/wystawa-skarbow-biblioteki-narodowej/wystawa-stala/obiekty/sala-literatury/ballady-i-romanse/",
    "day": null,
-   "glyph": "b",
+   "glyph": 20,
    "offset": -899,
    "y": 1875
   },
@@ -2501,7 +2780,7 @@
    "description": "Dobiegło końca wytyczanie osady sukienniczej na południe od rzeki Łódki. Jej centrum stanowił ośmioboczny rynek, dzisiejszy plac Wolności.",
    "url": "https://bip.uml.lodz.pl/uploads/tx_edgeregisters/467400/15468/BAr_Nowe-Miasto_20241220.pdf#page=2",
    "day": null,
-   "glyph": "f",
+   "glyph": 21,
    "offset": -887,
    "y": 1720
   },
@@ -2514,7 +2793,7 @@
    "description": "W Wilnie zakończyło się śledztwo w sprawie tajnych stowarzyszeń młodzieży. Wśród skazanych na wyjazd w głąb Rosji był Adam Mickiewicz.",
    "url": "https://zpe.gov.pl/watek/LP491JJ1BM/188/a/linia-chronologiczna/DBXUSAMO5",
    "day": null,
-   "glyph": "b",
+   "glyph": 22,
    "offset": -645,
    "y": 1890
   },
@@ -2527,7 +2806,7 @@
    "description": "W Warszawie powstało Towarzystwo Kredytowe Ziemskie. Właściciele majątków mogli zaciągać długoterminowe pożyczki zabezpieczone na ziemi.",
    "url": "https://www.warszawa1939.pl/node/97447",
    "day": null,
-   "glyph": "b",
+   "glyph": 23,
    "offset": 1900,
    "y": 1845
   },
@@ -2540,7 +2819,7 @@
    "description": "Jesienią Fryderyk Chopin rozpoczął naukę w warszawskiej Szkole Głównej Muzyki. Jego nauczycielem kompozycji był Józef Elsner.",
    "url": "https://sklep.uw.edu.pl/wp-content/uploads/2015/02/chopin_uw_eng_spreads.pdf#page=2",
    "day": null,
-   "glyph": "m",
+   "glyph": 24,
    "offset": -645,
    "y": 1645
   },
@@ -2553,7 +2832,7 @@
    "description": "Wydano „Tabellę miast, wsi, osad Królestwa Polskiego”. Można w niej sprawdzić, ile domów i mieszkańców liczyły nawet małe wsie z rodzinnych metryk.",
    "url": "https://stat.gov.pl/spisy-powszechne/narodowe-spisy-powszechne/historia-spisow/",
    "day": null,
-   "glyph": "b",
+   "glyph": 25,
    "offset": 970,
    "y": 1876
   },
@@ -2566,7 +2845,7 @@
    "description": "6 maja w Warszawie zaczął działać Bank Polski. Oprócz emisji pieniądza zajmował się finansowaniem rozwoju przemysłu.",
    "url": "https://nbp.pl/wp-content/uploads/2022/05/zarys-historii-polskiej-bankowosci-centralnej.pdf#page=9",
    "day": 506,
-   "glyph": "b",
+   "glyph": 26,
    "offset": -403,
    "y": 1700
   },
@@ -2579,7 +2858,7 @@
    "description": "24 maja w Zamku Królewskim w Warszawie car Mikołaj I koronował się na króla Polski.",
    "url": "https://muzhp.pl/kalendarium/w-warszawie-odbyla-sie-koronacja-cara-mikolaja-i-na-krola-polski",
    "day": 524,
-   "glyph": "c",
+   "glyph": 27,
    "offset": -403,
    "y": 1890
   },
@@ -2605,7 +2884,7 @@
    "description": "25 lutego na przedpolach Warszawy wojsko polskie powstrzymało natarcie armii rosyjskiej. Bitwa pod Grochowem należała do największych starć powstania listopadowego.",
    "url": "https://muzhp.pl/kalendarium/bitwa-pod-olszynka-grochowska",
    "day": 225,
-   "glyph": "c",
+   "glyph": 28,
    "offset": -2190,
    "y": 2295
   },
@@ -2618,7 +2897,7 @@
    "description": "Po klęsce powstania listopadowego Mikołaj I zastąpił konstytucję Królestwa Polskiego Statutem Organicznym. Królestwo utraciło własny sejm i odrębne wojsko.",
    "url": "https://zpe.gov.pl/pdf/PBZRlMV11#page=6",
    "day": null,
-   "glyph": "c",
+   "glyph": 29,
    "offset": 454,
    "y": 2290
   },
@@ -2631,7 +2910,7 @@
    "description": "24 lutego publiczność zobaczyła pierwszy spektakl operowy w nowym Teatrze Wielkim w Warszawie. Na scenie wystawiono „Cyrulika sewilskiego” Rossiniego.",
    "url": "https://teatrwielki.pl/teatr/aktualnosci/aktualnosc/rocznica-pierwszego-spektaklu-w-teatrze-wielkim/",
    "day": 224,
-   "glyph": "m",
+   "glyph": 30,
    "offset": 1440,
    "y": 2350
   },
@@ -2644,7 +2923,7 @@
    "description": "Adam Mickiewicz ukończył w Paryżu „Pana Tadeusza”. Jeszcze w tym samym roku ukazało się pierwsze, dwutomowe wydanie poematu.",
    "url": "https://dzieje.pl/kultura-i-sztuka/litwa-inwokacje-z-pana-tadeusza-przeczytano-w-27-jezykach",
    "day": null,
-   "glyph": "b",
+   "glyph": 31,
    "offset": 492,
    "y": 2445
   },
@@ -2657,7 +2936,7 @@
    "description": "Przy ulicy Piotrkowskiej w Łodzi Ludwik Geyer rozpoczął budowę fabryki włókienniczej. Tynkowane na biało ściany dały początek jej dzisiejszej nazwie.",
    "url": "https://uml.lodz.pl/files/public/uploads/pomnik_historii_przewodnik_mini.pdf#page=10",
    "day": null,
-   "glyph": "f",
+   "glyph": 32,
    "offset": 713,
    "y": 2470
   },
@@ -2670,7 +2949,7 @@
    "description": "9 września w Dreźnie Fryderyk Chopin oświadczył się Marii Wodzińskiej. Rodzina przyjęła oświadczyny pod warunkiem zachowania ich w tajemnicy.",
    "url": "https://www.chopin.pl/np/in_painting.en.html",
    "day": 909,
-   "glyph": "m",
+   "glyph": 33,
    "offset": -2490,
    "y": 2350
   },
@@ -2683,7 +2962,7 @@
    "description": "W Królestwie Polskim województwa przemianowano na gubernie. To dlatego ta sama wieś w kolejnych metrykach może mieć różne określenia przynależności administracyjnej.",
    "url": "https://www.szukajwarchiwach.gov.pl/zespol?_Zespol_id_zespolu=141040&_Zespol_javax.portlet.action=zmienWidok&p_p_id=Zespol&p_p_lifecycle=1&p_p_mode=view&p_p_state=normal",
    "day": null,
-   "glyph": "b",
+   "glyph": 34,
    "offset": -1980,
    "y": 2450
   },
@@ -2696,7 +2975,7 @@
    "description": "25 listopada powołano spółkę, która miała zbudować kolej z Warszawy w stronę granicy austriackiej. Wśród inicjatorów był przemysłowiec Piotr Steinkeller.",
    "url": "https://warszawa.ap.gov.pl/pociag-do-archiwum/",
    "day": 1125,
-   "glyph": "t",
+   "glyph": 35,
    "offset": -1440,
    "y": 2440
   },
@@ -2709,7 +2988,7 @@
    "description": "Ludwik Geyer sprowadził z belgijskiego Liège maszyny dla swojej przędzalni w Łodzi. Do napędu urządzeń w Białej Fabryce posłużyła maszyna parowa.",
    "url": "https://lodz.pl/ua/stattja/rozwoj-wlokiennictwa-w-krolestwie-polskim-jaka-role-odegrala-lodz-58059/",
    "day": null,
-   "glyph": "f",
+   "glyph": 36,
    "offset": 673,
    "y": 2275
   },
@@ -2722,7 +3001,7 @@
    "description": "Rozpoczęły się prace przy budowie Drogi Żelaznej Warszawsko-Wiedeńskiej. Kłopoty finansowe spółki wkrótce przerwały roboty.",
    "url": "https://warszawa.ap.gov.pl/pociag-do-archiwum/",
    "day": null,
-   "glyph": "t",
+   "glyph": 37,
    "offset": 1010,
    "y": 2390
   },
@@ -2735,7 +3014,7 @@
    "description": "„Biblioteka Warszawska” drukowała utwory młodego Cypriana Norwida. Jego wiersze trafiały do czytelników na łamach czasopism.",
    "url": "https://www.kul.pl/files/667/bibliografia/03_WYDANIA_1840-2017.pdf#page=5",
    "day": null,
-   "glyph": "b",
+   "glyph": 38,
    "offset": -2340,
    "y": 2540
   },
@@ -2748,7 +3027,7 @@
    "description": "22 maja otwarto linię kolejową z Wrocławia do Oławy. Była to pierwsza publiczna kolej parowa na obszarze dzisiejszej Polski.",
    "url": "https://www.pkp.pl/pl/grupa-pkp/fundacja/2366-177-lat-na-linii-wroclaw-olawa",
    "day": 522,
-   "glyph": "t",
+   "glyph": 39,
    "offset": -2010,
    "y": 2650
   },
@@ -2761,7 +3040,7 @@
    "description": "29 maja uruchomiono odcinek Kolei Górnośląskiej z Brzegu do Opola. Pociągi z Wrocławia mogły teraz dotrzeć dalej na wschód.",
    "url": "https://wroclaw.ipn.gov.pl/download/89/800193/piekne-uzyteczne-zbedne.pdf#page=53",
    "day": 529,
-   "glyph": "t",
+   "glyph": 40,
    "offset": -1660,
    "y": 2670
   },
@@ -2774,7 +3053,7 @@
    "description": "28 listopada przez Pruszków przejechał pierwszy pociąg. Było to jeszcze przed otwarciem regularnej linii z Warszawy do Grodziska.",
    "url": "https://www.pruszkow.pl/wydarzenia/z-dziejow-pruszkowa-otwarcie-pierwszego-odcinka-drogi-zelaznej-warszawsko-wiedenskiej/",
    "day": 1128,
-   "glyph": "t",
+   "glyph": 41,
    "offset": 1760,
    "y": 2340
   },
@@ -2787,7 +3066,7 @@
    "description": "14 czerwca z warszawskiego Dworca Wiedeńskiego odjechał pociąg do Grodziska. Na pierwszym odcinku nowej kolei podróżowało około 600 osób.",
    "url": "https://stacjamuzeum.pl/wystawy-czasowe/pierwsze-koleje-180-lat-drogi-zelaznej-warszawsko-wiedenskiej/",
    "day": 614,
-   "glyph": "t",
+   "glyph": 42,
    "offset": 2210,
    "y": 2390
   },
@@ -2800,7 +3079,7 @@
    "description": "W lutym w Krakowie wybuchło powstanie. Po jego klęsce Wolne Miasto Kraków utraciło samodzielność i w listopadzie zostało wcielone do Austrii.",
    "url": "https://dzieje.pl/kalendarz-dat/1846",
    "day": null,
-   "glyph": "c",
+   "glyph": 43,
    "offset": -1250,
    "y": 2670
   },
@@ -2813,7 +3092,7 @@
    "description": "1 grudnia otwarto regularny ruch między Częstochową a Ząbkowicami. Kolej Warszawsko-Wiedeńska była coraz bliżej granicy z Austrią.",
    "url": "https://www.pok.sosnowiec.pl/maczki/historia/artykuly-o-maczkach/kolejowa-historia/",
    "day": 1201,
-   "glyph": "t",
+   "glyph": 44,
    "offset": 1580,
    "y": 2540
   },
@@ -2838,7 +3117,7 @@
    "description": "17 października w Paryżu zmarł Fryderyk Chopin. Miał 39 lat. Pochowano go na cmentarzu Père-Lachaise.",
    "url": "https://chopin.nifc.pl/en/chopin/osoba/1",
    "day": 1017,
-   "glyph": "m",
+   "glyph": 45,
    "offset": -990,
    "y": 2690
   },
@@ -2851,7 +3130,7 @@
    "description": "13 lutego odbyło się pierwsze zebranie Poznańskiego Towarzystwa Przyjaciół Nauk. Spotkało się 42 założycieli, którzy chcieli rozwijać polską naukę pod zaborem pruskim.",
    "url": "https://ptpn.poznan.pl/strony/o-ptpn/historia.php",
    "day": 213,
-   "glyph": "b",
+   "glyph": 46,
    "offset": -640,
    "y": 2690
   },
@@ -2902,7 +3181,7 @@
    "description": "Rozpoczęto budowę linii z Łodzi do Koluszek. Dzięki niej łódzkie fabryki zyskały połączenie z Koleją Warszawsko-Wiedeńską.",
    "url": "https://lodz.pl/files/public/user_upload/LodzPL_336_104_net.pdf#page=16",
    "day": null,
-   "glyph": "t",
+   "glyph": 47,
    "offset": 456,
    "y": 2610
   },
@@ -2915,7 +3194,7 @@
    "description": "Franciszek Józef zatwierdził statut Akademii Umiejętności w Krakowie. Wybrano pierwsze władze nowej instytucji naukowej.",
    "url": "https://jubileusz.pau.krakow.pl/o-jubileuszu/kalendarium/",
    "day": null,
-   "glyph": "b",
+   "glyph": 48,
    "offset": 1350,
    "y": 2680
   },
@@ -2928,7 +3207,7 @@
    "description": "Władze carskie zlikwidowały unicką diecezję chełmską. Jej parafie wcielono do rosyjskiej Cerkwi prawosławnej, mimo oporu wielu wiernych.",
    "url": "https://muzhp.pl/en/calendar/likwidacja-kosciola-unickiego-w-krolestwie-polskim-en",
    "day": null,
-   "glyph": "c",
+   "glyph": 49,
    "offset": -2150,
    "y": 2860
   },
@@ -2941,7 +3220,7 @@
    "description": "Henryk Sienkiewicz wyruszył do Stanów Zjednoczonych. Jego korespondencje z podróży czytelnicy w kraju poznawali dzięki „Gazecie Polskiej”.",
    "url": "https://culture.pl/pl/tworca/henryk-sienkiewicz",
    "day": null,
-   "glyph": "b",
+   "glyph": 50,
    "offset": -1240,
    "y": 3095
   },
@@ -2954,7 +3233,7 @@
    "description": "Jadwiga Szczawińska uporządkowała tajne warszawskie kursy dla kobiet. Wykłady odbywały się w prywatnych mieszkaniach, a uczelnia zyskała nazwę Uniwersytetu Latającego.",
    "url": "https://bazhum.muzhp.pl/media/files/Saeculum_Christianum_pismo_historyczne/Saeculum_Christianum_pismo_historyczne-r2010-t17-n1/Saeculum_Christianum_pismo_historyczne-r2010-t17-n1-s233-243/Saeculum_Christianum_pismo_historyczne-r2010-t17-n1-s233-243.pdf#page=6",
    "day": null,
-   "glyph": "b",
+   "glyph": 51,
    "offset": -1470,
    "y": 3095
   },
@@ -2967,7 +3246,7 @@
    "description": "Maria Skłodowska wyjechała z Warszawy do Paryża. Na Sorbonie rozpoczęła studia, które w kraju były wówczas dla kobiet trudno dostępne.",
    "url": "https://aulnaysousbois.orpeg.gov.pl/2021/05/20/kalendarium-zycia-marii-sklodowskiej-curie/",
    "day": null,
-   "glyph": "b",
+   "glyph": 52,
    "offset": -1730,
    "y": 3120
   },
@@ -2980,7 +3259,7 @@
    "description": "W maju robotnicy łódzkich fabryk przerwali pracę. Strajk objął wiele zakładów włókienniczych, a protestujący domagali się między innymi podwyżek płac.",
    "url": "https://bc.wbp.lodz.pl/Content/56143/Dziennik_Lodzki_1947_118.pdf#page=9",
    "day": null,
-   "glyph": "f",
+   "glyph": 53,
    "offset": -1630,
    "y": 3320
   },
@@ -2993,7 +3272,7 @@
    "description": "21 października otwarto nową scenę przy placu Świętego Ducha. Dziś teatr ten nosi imię Juliusza Słowackiego.",
    "url": "https://teatrwkrakowie.pl/opis-miejsca",
    "day": 1021,
-   "glyph": "m",
+   "glyph": 54,
    "offset": -1850,
    "y": 3300
   },
@@ -3006,7 +3285,7 @@
    "description": "11 czerwca w Łodzi urządzono pokaz z wykorzystaniem kinematografu braci Lumière. Widzowie oglądali ruchome obrazy w parku Helenów.",
    "url": "https://lodz.pl/ua/stattja/kinematograf-braci-lumiere-w-parku-helenow-pierwszy-w-lodzi-pokaz-filmowy-68059/",
    "day": 611,
-   "glyph": "m",
+   "glyph": 55,
    "offset": -1130,
    "y": 3515
   },
@@ -3019,7 +3298,7 @@
    "description": "18 lipca Maria Skłodowska-Curie i Pierre Curie ogłosili odkrycie nowego pierwiastka. Nazwę polon wybrali na cześć Polski.",
    "url": "https://www.umcs.pl/pl/124-rocznica-odkrycia-polonu-przez-marie-curie-sklodowska%2C23641%2C124-rocznica-odkrycia-polonu-przez-marie-curie-sklodowska%2C119742.chtm",
    "day": 718,
-   "glyph": "b",
+   "glyph": 56,
    "offset": -1770,
    "y": 3480
   },
@@ -3032,7 +3311,7 @@
    "description": "Wydano w postaci książki „Ziemię obiecaną” Władysława Reymonta. Bohaterowie powieści próbują zbudować własną fabrykę w przemysłowej Łodzi.",
    "url": "https://bc.wbp.lodz.pl/dlibra/publication/130318/edition/124579",
    "day": null,
-   "glyph": "b",
+   "glyph": 57,
    "offset": -1480,
    "y": 3590
   },
@@ -3045,7 +3324,7 @@
    "description": "20 listopada w Krakowie pobrali się Jadwiga Mikołajczykówna i Lucjan Rydel. Ich wesele w Bronowicach stało się inspiracją dla dramatu Stanisława Wyspiańskiego.",
    "url": "https://muzeumkrakowa.pl/mhk-tv/osadzanie-chochola-w-rydlowce-2021",
    "day": 1120,
-   "glyph": "b",
+   "glyph": 58,
    "offset": 1643,
    "y": 3115
   },
@@ -3058,7 +3337,7 @@
    "description": "Podczas wojny Rosji z Japonią także mieszkańców Królestwa Polskiego obejmowała mobilizacja do armii carskiej. Jesienią w miastach zaczęły się manifestacje przeciw poborowi.",
    "url": "https://bazhum.muzhp.pl/media/texts/przeglad-nauk-historycznych/2005-tom-4-numer-2/przeglad_nauk_historycznych-r2005-t4-n2-s127-146.pdf#page=3",
    "day": null,
-   "glyph": "c",
+   "glyph": 59,
    "offset": 1330,
    "y": 3270
   },
@@ -3083,7 +3362,7 @@
    "description": "22 maja Andrzej Małkowski powołał we Lwowie cztery drużyny skautowe. Jedna z nich skupiała dziewczęta.",
    "url": "https://deby.swidnica.zhp.pl/?artykul=282",
    "day": 522,
-   "glyph": "c",
+   "glyph": 60,
    "offset": 1630,
    "y": 3320
   },
@@ -3109,7 +3388,7 @@
    "description": "4 czerwca prezydent Francji podpisał dekret o stworzeniu Armii Polskiej. Od koloru mundurów ochotników formację nazwano Błękitną Armią.",
    "url": "https://ipn.gov.pl/pl/historia-z-ipn/231218%2CBlekitna-armia-generala-Hallera.html",
    "day": 604,
-   "glyph": "c",
+   "glyph": 61,
    "offset": 1710,
    "y": 3540
   },
@@ -3166,6 +3445,19 @@
    "day": 813
   },
   {
+   "id": "h1921",
+   "yr": 1921,
+   "end": 1921,
+   "label": "1921",
+   "title": "Pokój w Rydze",
+   "description": "18 marca w Rydze podpisano traktat kończący wojnę polsko-bolszewicką. Wyznaczył on wschodnią granicę Polski w okresie międzywojennym.",
+   "url": "https://dzieje.pl/traktat-ryski",
+   "day": 318,
+   "glyph": 68,
+   "offset": -1940,
+   "y": 3700
+  },
+  {
    "id": "h1922",
    "yr": 1922,
    "end": 1922,
@@ -3174,9 +3466,9 @@
    "description": "W grudniu Zgromadzenie Narodowe wybrało Gabriela Narutowicza na prezydenta. Pięć dni po zaprzysiężeniu zginął on w zamachu w warszawskiej Zachęcie.",
    "url": "https://www.prezydent.pl/kancelaria/archiwum/andrzej-duda/aktualnosci/wydarzenia/prezydent-upamietnil-gabriela-narutowicza%2C62492",
    "day": null,
-   "glyph": "c",
-   "offset": 1780,
-   "y": 3800
+   "glyph": 62,
+   "offset": 2110,
+   "y": 3540
   },
   {
    "id": "h1923",
@@ -3187,9 +3479,9 @@
    "description": "29 kwietnia odbyło się uroczyste otwarcie tymczasowego portu w Gdyni. Uczestniczyli w nim prezydent Stanisław Wojciechowski i premier Władysław Sikorski.",
    "url": "https://dzieje.pl/aktualnosci/29-kwietnia-1923-r-uroczyscie-otwarto-port-w-gdyni",
    "day": 429,
-   "glyph": "t",
-   "offset": -1260,
-   "y": 3880
+   "glyph": 63,
+   "offset": -1640,
+   "y": 3820
   },
   {
    "id": "e30",
@@ -3225,9 +3517,22 @@
    "description": "9 grudnia odbył się drugi powszechny spis ludności w odrodzonej Polsce. Dane zapisywano według stanu z północy z 8 na 9 grudnia.",
    "url": "https://bws.stat.gov.pl/BWS/Archiwum/gus_bws_32_Tematyka_i_organizacja_spisow_powszechnych_w_Polsce.pdf#page=29",
    "day": 1209,
-   "glyph": "b",
-   "offset": 973,
-   "y": 4135
+   "glyph": 64,
+   "offset": 944,
+   "y": 4180
+  },
+  {
+   "id": "h1932",
+   "yr": 1932,
+   "end": 1932,
+   "label": "1932",
+   "title": "Zwycięstwo Żwirki i Wigury",
+   "description": "28 sierpnia w Berlinie zakończyły się międzynarodowe zawody lotnicze Challenge. Zwyciężyła polska załoga samolotu RWD-6, Franciszek Żwirko i Stanisław Wigura.",
+   "url": "https://muzhp.pl/kalendarium/zwyciestwo-franciszka-zwirki-i-stanislawa-wigury-w-zawodach-lotniczych-w-berlinie",
+   "day": 828,
+   "glyph": 69,
+   "offset": 1250,
+   "y": 4190
   },
   {
    "id": "e32",
@@ -3290,9 +3595,9 @@
    "description": "22 lipca w Warszawie otwarto Trasę Wschód–Zachód. Nowa droga prowadziła przez most Śląsko-Dąbrowski i tunel pod placem Zamkowym.",
    "url": "https://dzieje.pl/aktualnosci/trasa-w-z-i-most-slasko-dabrowski",
    "day": 722,
-   "glyph": "t",
+   "glyph": 65,
    "offset": 951,
-   "y": 4300
+   "y": 4335
   },
   {
    "id": "h1953",
@@ -3303,7 +3608,7 @@
    "description": "22 lipca w Warszawie oddano do użytku pierwsze odbudowane kamienice Starego Miasta. Do zniszczonej w czasie wojny dzielnicy wracali mieszkańcy.",
    "url": "https://muzeumwarszawy.pl/swieto-starego-miasta-2019/",
    "day": 722,
-   "glyph": "f",
+   "glyph": 66,
    "offset": -998,
    "y": 4320
   },
@@ -3316,7 +3621,7 @@
    "description": "25 września uchwalono reformę administracji wsi. W miejsce dotychczasowych gmin wiejskich utworzono gromady i gromadzkie rady narodowe.",
    "url": "https://api.sejm.gov.pl/eli/acts/DU/1954/191/text.html",
    "day": 925,
-   "glyph": "b",
+   "glyph": 67,
    "offset": -1170,
    "y": 4490
   },
@@ -3332,6 +3637,19 @@
    "cc": "",
    "art": "https://commons.wikimedia.org/wiki/File:Poznan_1956.jpg",
    "day": 628
+  },
+  {
+   "id": "h1967",
+   "yr": 1967,
+   "end": 1967,
+   "label": "1967",
+   "title": "Muzeum Skłodowskiej-Curie",
+   "description": "16 października w kamienicy przy ulicy Freta 16 w Warszawie otwarto muzeum Marii Skłodowskiej-Curie. W tym domu sto lat wcześniej urodziła się przyszła noblistka.",
+   "url": "https://www.mmsc.waw.pl/historia-muzeum/",
+   "day": 1016,
+   "glyph": 70,
+   "offset": 1000,
+   "y": 4490
   },
   {
    "id": "e37",
@@ -3413,22 +3731,27 @@
  ],
  "context": {
   "andrzej": {
-   "1739": "Przybliżony rok urodzenia"
+   "1739": "Przybliżony rok urodzenia",
+   "1829": "Rok śmierci"
   },
   "mw": {
-   "1750": "Przybliżony rok urodzenia"
+   "1750": "Przybliżony rok urodzenia",
+   "1826": "Rok śmierci"
   },
   "dom": {
-   "1785": "Chrzest"
+   "1785": "Chrzest",
+   "1847": "Wzmianka o gospodarstwie w Zielonem"
   },
   "fk": {
    "1790": "Przybliżony rok urodzenia",
-   "1791": "Możliwy rok urodzenia"
+   "1791": "Możliwy rok urodzenia",
+   "1847": "Wzmianka o gospodarstwie w Zielonem"
   },
   "stef": {
    "1788": "Chrzest",
    "1816": "Ślub",
-   "1821": "Ślub"
+   "1821": "Ślub",
+   "1831": "Możliwy rok śmierci"
   },
   "aug": {
    "1791": "Chrzest"
@@ -3443,10 +3766,12 @@
   },
   "roch": {
    "1819": "Rok urodzenia",
-   "1838": "Ślub"
+   "1838": "Ślub",
+   "1892": "Rok śmierci"
   },
   "mr": {
-   "1808": "Przybliżony rok urodzenia"
+   "1808": "Przybliżony rok urodzenia",
+   "1825": "Ślub z Walentym Kitlińskim"
   },
   "pio": {
    "1811": "Rok urodzenia"
@@ -3461,13 +3786,15 @@
    "1824": "Rok urodzenia"
   },
   "bart": {
-   "1826": "Rok urodzenia"
+   "1826": "Rok urodzenia",
+   "1846": "Prawdopodobny ślub z Anną Jabłońską"
   },
   "mik": {
    "1829": "Rok urodzenia"
   },
   "kr": {
-   "1830": "Przybliżony rok urodzenia"
+   "1830": "Przybliżony rok urodzenia",
+   "1875": "Rok śmierci"
   },
   "m46": {
    "1846": "Rok urodzenia"
@@ -3477,7 +3804,8 @@
   },
   "asr": {
    "1857": "Rok urodzenia",
-   "1876": "Prawdopodobny rok ślubu"
+   "1876": "Prawdopodobny rok ślubu",
+   "1917": "Rok śmierci"
   },
   "jc": {
    "1832": "Przybliżony rok urodzenia"
@@ -3487,7 +3815,8 @@
   },
   "mc": {
    "1857": "Rok urodzenia",
-   "1876": "Prawdopodobny rok ślubu"
+   "1876": "Prawdopodobny rok ślubu",
+   "1918": "Ślub syna Antoniego"
   },
   "m85": {
    "1885": "Rok urodzenia"
@@ -3500,7 +3829,8 @@
   },
   "ant": {
    "1897": "Rok urodzenia",
-   "1918": "Ślub"
+   "1918": "Ślub",
+   "1939": "Przybliżony rok śmierci według rodziny"
   },
   "kn": {
    "1827": "Przybliżony rok urodzenia"
@@ -3510,11 +3840,13 @@
   },
   "wn": {
    "1865": "Rok urodzenia",
-   "1892": "Ślub"
+   "1892": "Ślub",
+   "1918": "Ślub córki Antoniny"
   },
   "zk": {
    "1872": "Przybliżony rok urodzenia",
-   "1892": "Ślub"
+   "1892": "Ślub",
+   "1918": "Akt ślubu córki Antoniny"
   },
   "an": {
    "1898": "Możliwy rok urodzenia",
@@ -3525,11 +3857,13 @@
    "1923": "Rok urodzenia"
   },
   "zof": {
-   "1931": "Przybliżony rok urodzenia"
+   "1931": "Przybliżony rok urodzenia",
+   "1967": "Rok śmierci"
   },
   "jw": {
    "1885": "Rok urodzenia",
-   "1911": "Ślub"
+   "1911": "Ślub",
+   "1980": "Rok śmierci"
   },
   "ar": {
    "1900": "Rok urodzenia"
@@ -3571,7 +3905,10 @@
   },
   "fru": {
    "1904": "Ślub",
-   "1911": "Ślub"
+   "1911": "Ślub",
+   "1917": "Narodziny córki · Janina Wilczyńska",
+   "1920": "Narodziny córki · Rozalia Wilczyńska",
+   "1922": "Narodziny córki · Genowefa Sokół"
   },
   "jnam": {
    "1904": "Ślub"
@@ -3614,10 +3951,12 @@
    "1833": "Ślub córki Agnieszki"
   },
   "mwi": {
-   "1885": "Narodziny syna Józefa"
+   "1885": "Narodziny syna Józefa",
+   "1911": "Ślub syna Józefa"
   },
   "atr": {
-   "1885": "Narodziny syna Józefa"
+   "1885": "Narodziny syna Józefa",
+   "1911": "Ślub syna Józefa"
   },
   "tru": {
    "1900": "Narodziny córki Antoniny"
@@ -3639,6 +3978,13 @@
   "krz": {
    "1953": "Możliwy rok urodzenia według wieku podanego na nagrobku",
    "1954": "Możliwy rok urodzenia według wieku podanego na nagrobku"
+  },
+  "jan": {
+   "1932": "Przybliżony rok urodzenia",
+   "1967": "Rok śmierci"
+  },
+  "wa": {
+   "1918": "Rok urodzenia i chrztu"
   }
  }
 }

@@ -41,16 +41,16 @@ function age(p,e){
 }
 function matchTerms(s,q){let hay=normalize(s);return normalize(q).trim().split(/\s+/).every(t=>hay.includes(t))}
 function displayName(p){return p.name+(p.maiden?' z d. '+p.maiden:'')}
+function hint(p){
+ if(p.id==='jan')return 'brat Wacława';
+ if(p.id==='jan1')return 'mąż Cecylii';
+ if(p.id==='zs')return 'siostra Wacława';
+ if(p.id==='zof')return 'żona Wacława';
+ return '';
+}
 const byName=(a,b)=>a.name.localeCompare(b.name,'pl')||(a.yr||0)-(b.yr||0);
 function number(a){return a.length>5?'<em class="'+(a.length>8?'tiny':'')+'">'+a+'</em>':a}
 function medal(d){if(d.kinOnly)return '<span class="medal"><span class="inside mono">'+esc(d.name[0])+'</span></span>';return '<span class="medal"><span class="inside">'+number(d.a)+'<u></u>'+number(d.z)+'</span></span>'}
-const sigils={
- b:'M30 12Q21 4 6 7V31Q18 28 30 36Q42 28 54 31V7Q39 4 30 12V36M11 13Q18 12 24 16M11 19Q18 18 24 22M36 16Q43 12 49 13M36 22Q43 18 49 19M2 12V35Q18 33 26 38H34Q42 33 58 35V12',
- c:'M5 15L30 3L55 15ZM10 19H50M6 35H54M3 39H57M13 20V32M17 20V32M26 20V32M30 20V32M43 20V32M47 20V32M28 11a2 2 0 1 0 4 0a2 2 0 1 0-4 0',
- f:'M3 36H57M7 36V20L21 12V20L35 12V20L47 13L48 4H53L55 36M12 25H16V30H12ZM24 25H28V30H24ZM36 25H40V30H36ZM42 5Q35 1 29 5T16 5',
- t:'M4 36H56M6 30V12H20V17H47L50 25V29H46M4 11H21M10 15H16V21H10ZM36 17L34 8H44L42 17M25 16V12H29V16M13 36a6 6 0 1 0 0-12a6 6 0 1 0 0 12M27 35a5 5 0 1 0 0-10a5 5 0 1 0 0 10M41 35a5 5 0 1 0 0-10a5 5 0 1 0 0 10M13 30H41M35 4Q29 1 22 4T9 4',
- m:'M5 36Q3 18 10 6Q30 2 50 6Q57 18 55 36ZM9 7Q15 17 30 9Q46 17 51 7M7 24Q17 22 20 12M53 24Q43 22 40 12M7 25Q12 27 13 36M53 25Q48 27 47 36M33 16V26Q28 23 26 28Q25 33 31 31Q34 30 33 26M33 16L38 21'
-};
 const loc=n=>'v'+n;
 $('nodes').innerHTML=P.map(p=>'<div class="person '+(p.separate?"separate ":"")+(p.name.length>17?'long':'')+'" id="n'+p.id+'" style="left:'+p.x+'px;top:'+(p.y-63)+'px"><button class="who" data-go="'+p.id+'" aria-label="'+p.name+(p.kinOnly?'':' '+p.a+' – '+p.z)+'">'+medal(p)+'<span class="name">'+p.name+'</span>'+(p.maiden?'<span class="maiden">z d. '+p.maiden+'</span>':'')+'</button>'+(p.village?'<button class="village" data-go="'+loc(p.village)+'">'+ic('pin')+p.village+'</button>':'')+'</div>').join('');
 $('portraits').innerHTML=E.map(e=>'<button id="n'+e.id+'" data-go="'+e.id+'" class="event '+(e.glyph?"chronicle ": "")+([1764,1772,1773,1940,1943,1981].includes(e.yr)?'vert':'')+'" style="left:'+e.x+'px;top:'+e.y+'px">'+cover(e)+'<span class="year">'+e.label+'</span><span class="ename">'+e.title+'</span></button>').join('');
@@ -108,7 +108,7 @@ function details(p){
 function person(p){
  const events=E.filter(e=>cue(p,e)||overlap(p,e));mark(p.id,[...events.map(e=>e.id),...relatives(p.id).near]);
  let t='<div class="profile">'+medal(p)+'<div><h2>'+esc(p.name)+'</h2>'+(p.maiden?'<div class="intro">z domu '+esc(p.maiden)+'</div>':'')+jump(p)+'</div></div>';
- if(p.kinOnly)return t+'<section id="kin">'+family(p.id)+'</section>';
+ if(p.kinOnly)return t+(p.id==='zs'?'<p>Siostra Wacława Gieracha</p>':'')+'<section id="kin">'+family(p.id)+'</section>';
  if(p.status)t+='<div class="badge">'+esc(p.status)+'</div>';if(p.separate)t+='<p class="note">Osobna rodzina z metryk. Nie ustaliliśmy jej pokrewieństwa z przodkami Wacława.</p>';
  if(p.b)t+='<div>Ur. '+(p.id==='zof'?'ok. ':'')+esc(p.b)+(p.bp?' · '+esc(p.bp):'')+'</div>';
  if(p.christ)t+='<div>Chrzest '+esc(p.christ)+'</div>';
@@ -116,8 +116,8 @@ function person(p){
  if(p.grave)t+='<div>Pochówek · '+esc(p.grave)+'</div>';
  if(p.r)t+='<div>Miejsce zamieszkania · '+esc(p.r)+'</div>';if(p.job)t+='<div>'+esc(p.job)+'</div>';
  if(p.alias)t+='<p class="sub">Inne zapisy · '+esc(p.alias)+'</p>';
- t+='<div class="tabs"><button data-to="kin">Rodzina</button><button data-to="era">Historia</button><button data-to="src">Źródła</button></div>';
- if(p.bio)t+='<p>'+esc(p.bio)+'</p>';
+ t+='<div class="tabs"><button data-to="kin">Rodzina</button><button data-to="era">Wydarzenia</button><button data-to="src">Źródła</button></div>';
+ if(p.bio)t+='<section id="life"><h3>Historia życia</h3><p>'+esc(p.bio)+'</p>'+(p.memory?'<h3>Wspomnienia rodzinne</h3><p>'+esc(p.memory)+'</p>':'')+(p.research?'<p>'+esc(p.research)+'</p>':'')+'</section>';
  if(p.mil)t+='<p>'+esc(p.mil)+'</p>';
  t+='<section id="kin">'+family(p.id)+'</section>';
  if(p.places.length)t+='<h3>Miejsca w kronice</h3>'+p.places.map(placeButton).join('');
@@ -125,13 +125,16 @@ function person(p){
 }
 function mapView(){
  const [x,y]=center(),w=st.clientWidth/sc,h=st.clientHeight/sc;
- return '<h2>Mapa drzewa</h2><p>'+P.length+' osób · '+E.length+' wydarzeń historycznych</p><p class="sub">Dotknij wybranego miejsca. W ramce widać obecną część drzewa.</p><button id="atlas" aria-label="Przenieś widok drzewa"><svg viewBox="0 0 '+W+' '+H+'"><g transform="translate('+origin+' 0)" stroke="#caaa6a" stroke-width="12" fill="none">'+wires.map(([x,y,a,b])=>'<path d="M'+x+' '+y+'L'+a+' '+b+'"/>').join('')+'</g>'+P.map(p=>'<circle cx="'+p.x+'" cy="'+p.y+'" r="54" fill="'+(p.separate?'#91b2ae':'#e6c388')+'"/>').join('')+E.map(e=>'<circle cx="'+e.x+'" cy="'+e.y+'" r="32" fill="#527468"/>').join('')+'<rect x="'+(x-w/2)+'" y="'+(y-h/2)+'" width="'+w+'" height="'+h+'" fill="#f4cf8e22" stroke="#fff3c3" stroke-width="22"/></svg></button><h3>Przenieś się do rodziny</h3>'+['andrzej','dom','stef','roch','ant','wac','zof','jw','ar','gwi'].map(k=>'<button class="row" data-jump="'+k+'"><span>'+at[k].name+'</span><b>'+at[k].a+'</b>'+ic('focus')+'</button>').join('')+'<h3>Osobne rodziny z metryk</h3>'+kin('ag45')+kin('agna')+contact('')
+ return '<h2>Mapa drzewa</h2><p>'+P.length+' osób · '+E.length+' wydarzeń historycznych</p><p class="sub">Dotknij wybranego miejsca. W ramce widać obecną część drzewa.</p><button id="atlas" aria-label="Przenieś widok drzewa"><svg viewBox="0 0 '+W+' '+H+'"><g transform="translate('+origin+' 0)" stroke="#caaa6a" stroke-width="12" fill="none">'+wires.map(([x,y,a,b])=>'<path d="M'+x+' '+y+'L'+a+' '+b+'"/>').join('')+'</g>'+P.map(p=>'<circle cx="'+p.x+'" cy="'+p.y+'" r="54" fill="'+(p.separate?'#91b2ae':'#e6c388')+'"/>').join('')+E.map(e=>'<circle cx="'+e.x+'" cy="'+e.y+'" r="32" fill="#527468"/>').join('')+'<rect x="'+(x-w/2)+'" y="'+(y-h/2)+'" width="'+w+'" height="'+h+'" fill="#f4cf8e22" stroke="#fff3c3" stroke-width="22"/></svg></button><h3>Przenieś się do rodziny</h3>'+['andrzej','dom','stef','roch','ant','an','wac','jan','zof','jw','ar','gwi'].map(k=>'<button class="row" data-jump="'+k+'"><span>'+at[k].name+'</span><b>'+at[k].a+'</b>'+ic('focus')+'</button>').join('')+'<h3>Osobne rodziny z metryk</h3>'+kin('ag45')+kin('agna')+contact('')
 }
-function sigil(e){
- return '<svg class="sigil" viewBox="0 0 60 42" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+sigils[e.glyph]+'"/></svg>'
+function illustration(e){
+ const i=e.glyph-1,group=i<48?Math.floor(i/16):i<67?3:4;
+ const col=[4,4,4,5,2][group],rows=group===4?2:4,n=i-[0,16,32,48,67][group];
+ const x=n%col*100/(col-1),y=Math.floor(n/col)*100/(rows-1);
+ return '<span aria-hidden="true" class="rycina '+'abcde'[group]+'" style="--rozmiar:'+100*col+'% '+100*rows+'%;--xy:'+x+'% '+y+'%"></span>'
 }
 function cover(e){
- if(e.glyph)return sigil(e);
+ if(e.glyph)return illustration(e);
  return '<span class="scene"><img alt="" draggable="false" src="'+e.img+'"></span>';
 }
 function cue(p,e){return context[p.id]?.[e.yr]||''}
@@ -151,7 +154,7 @@ function era(p){
 function entry(e){
  const matches=P.filter(p=>cue(p,e)).sort(byName),people=P.filter(p=>!cue(p,e)&&overlap(p,e)).sort((a,b)=>a.yr-b.yr);
  mark(e.id,[...matches,...people].map(p=>p.id));
- let t=(e.glyph?'<div class="imprint">'+sigil(e)+'</div>':'<figure><img alt="'+esc(e.credit)+'" src="'+e.img+'"></figure>')+'<div class="intro">'+e.label+'</div><h2>'+esc(e.title)+'</h2>'+jump(e)+'<p>'+esc(e.description)+'</p>';
+ let t=(e.glyph?'<figure class="kadr">'+illustration(e)+'<figcaption>Współczesna ilustracja wykonana z pomocą AI</figcaption></figure>':'<figure><img alt="'+esc(e.credit)+'" src="'+e.img+'"></figure>')+'<div class="intro">'+e.label+'</div><h2>'+esc(e.title)+'</h2>'+jump(e)+'<p>'+esc(e.description)+'</p>';
  if(matches.length)t+='<h3>Ten rok w rodzinie</h3><p class="sub">Wpis może dotyczyć krewnego albo wspominać osobę wcześniej zmarłą. Wybierz imię, by zobaczyć źródła rodzinne.</p>'+matches.map(p=>row(p.id,p.name,cue(p,e))).join('');
  if(people.length)t+='<h3>Kto wtedy żył?</h3><p class="sub">Według znanych i przybliżonych dat życia. Wiek odnosi się do początku wydarzenia. Zbieżność dat nie świadczy o udziale.</p>'+people.map(p=>row(p.id,p.name,age(p,e))).join('');
  t+='<div class="sources">'+ext(e.url,'Źródło historyczne · '+new URL(e.url).hostname.replace(/^www\./,''));
@@ -160,10 +163,10 @@ function entry(e){
 }
 const localNotes={'Czerwonka':'W Czerwonce odnotowano chrzty Dominika, Stefana i Augustyna. W akcie zgonu Andrzeja pojawiają się jego synowie z Czerwonki i Zielonego.','Zielone':'W lutym 1811 roku Dominik mieszkał już w Zielonem. W metrykach jego dzieci pojawia się dom nr 2. W 1819 roku przyszedł tam na świat Jacek Roch.','Radwanka':'Z Radwanką łączą się kolejne pokolenia Gierachów. W 1918 roku mieszkał tu Antoni, a w 1923 urodził się Wacław, jak podaje rodzina.','Wólka Gonciarska':'Tu urodził się Józef Wilczyński. Córka Zofii wskazała tę wieś także jako miejsce urodzenia swojej mamy. Czekamy na potwierdzenie w metryce.','Kowalków':'W Kowalkowie urodziła się Antonina Ruszkowska. Na tutejszym cmentarzu rodzina rozpoznała grób nr 449.','Wincencin':'Według wspomnień rodziny Wacław i Zofia mieszkali tu po wojnie.','Dziurdzioły':'Z tej wsi pochodziła Antonina Najder. Miejscowość pojawia się w badaniach nad rodziną jej ojca, Wawrzyńca.'};
 function village(name){let people=P.filter(p=>p.places.includes(name));mark('v',people.map(p=>p.id));return '<h2>'+esc(name)+'</h2><p>'+esc(localNotes[name]||'Miejscowość występuje we wpisach dotyczących tych osób. Wybierz imię, żeby poznać szczegóły i źródła.')+'</p><h3>Osoby związane z tym miejscem</h3>'+people.map(p=>row(p.id,p.name,p.a)).join('')}
-const tips='<h2>Rodzina na tle historii</h2><p>Przesuwaj drzewo myszą lub palcem. Wybierz rok na dolnej osi, żeby przenieść się do danego fragmentu.</p><h3>Trzy sposoby czytania</h3><p>Wybierz medalion, by zobaczyć wydarzenia z życia pokolenia. Wybierz ilustrację lub złoty symbol, aby przeczytać o wydarzeniu i zobaczyć, z kim łączy je data. Nazwa wsi prowadzi do powiązanych z nią osób.</p><h3>Jak czytać znaki?</h3><p>Obrączki łączą parę. Cyfry I i II wskazują kolejność małżeństw. Przy dwóch oznaczeniach czytaj od lewej osoby do prawej. Niebieskie wnętrze medalionu oznacza osobną rodzinę o nieustalonym pokrewieństwie z główną linią. Linia przerywana wskazuje związek wymagający potwierdzenia. Znak zapytania oznacza niepewność lub brak daty.</p><p>Górna data w medalionie oznacza narodziny lub, gdy zapisano „chrz.”, chrzest. Dolna oznacza zgon. Tylda (~) poprzedza datę przybliżoną. Zakres 1847–75 oznacza zgon między 1847 a 1875 rokiem.</p><h3>O kronice</h3><p>Pokazujemy publiczne gałęzie rodziny. Dane żyjących pozostają poza drzewem. Tło kończy się w 1989 roku. Wiek jest obliczany na podstawie dostępnych dat, a przy niepełnych danych podajemy szacunek.</p><p>Kontekst dziejowy pomaga stawiać pytania. O osobistym udziale przodka w wydarzeniu mogą świadczyć dopiero konkretne źródła.</p><div class="sources">Drzewo, motyw dębu i złote ramy pochodzą z '+ext('https://navisearchai.com/','Kroniki Gierachów')+'. Wykorzystano również ustalenia rodzinne o przodkach Zofii. Źródła ilustracji znajdują się przy wydarzeniach.<br><br>Liternictwo Cormorant Garamond, Lora i DM Sans na licencji SIL OFL.</div>';
+const tips='<h2>Rodzina na tle historii</h2><p>Przesuwaj drzewo myszą lub palcem. Wybierz rok na dolnej osi, żeby przenieść się do danego fragmentu.</p><h3>Trzy sposoby czytania</h3><p>Wybierz medalion, by zobaczyć wydarzenia z życia pokolenia. Wybierz ilustrację, aby przeczytać o wydarzeniu i zobaczyć, z kim łączy je data. Nazwa wsi prowadzi do powiązanych z nią osób.</p><h3>Jak czytać znaki?</h3><p>Obrączki łączą parę. Cyfry I i II wskazują kolejność małżeństw. Przy dwóch oznaczeniach czytaj od lewej osoby do prawej. Niebieskie wnętrze medalionu oznacza osobną rodzinę o nieustalonym pokrewieństwie z główną linią. Linia przerywana wskazuje związek wymagający potwierdzenia. Znak zapytania oznacza niepewność lub brak daty.</p><p>Górna data w medalionie oznacza narodziny lub, gdy zapisano „chrz.”, chrzest. Dolna oznacza zgon. Tylda (~) poprzedza datę przybliżoną. Zakres 1847–75 oznacza zgon między 1847 a 1875 rokiem.</p><h3>O kronice</h3><p>Pokazujemy publiczne gałęzie rodziny. Dane żyjących pozostają poza drzewem. Tło kończy się w 1989 roku. Wiek jest obliczany na podstawie dostępnych dat, a przy niepełnych danych podajemy szacunek.</p><p>Kontekst dziejowy pomaga stawiać pytania. O osobistym udziale przodka w wydarzeniu mogą świadczyć dopiero konkretne źródła.</p><div class="sources">Drzewo, motyw dębu i złote ramy pochodzą z '+ext('https://navisearchai.com/','Kroniki Gierachów')+'. Wykorzystano również ustalenia rodzinne o przodkach Zofii. Źródła ilustracji znajdują się przy wydarzeniach.<br><br>Liternictwo Cormorant Garamond, Lora i DM Sans na licencji SIL OFL.</div>';
 const normalize=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ł','l');
 function search(mode){let q=normalize(query.trim()),hits=s=>matchTerms(s,q),t='';
- if(mode!=='events'){let pp=P.filter(p=>hits([p.name,p.maiden,p.alias,p.a,p.z,p.b,p.d,...p.places,...Object.keys(context[p.id]||{})].join(' ')));if(pp.length)t+='<h3>Osoby</h3>'+pp.sort(byName).map(p=>row(p.id,displayName(p),p.kinOnly?'':p.a+' – '+p.z)).join('')}
+ if(mode!=='events'){let pp=P.filter(p=>hits([p.name,hint(p),p.maiden,p.alias,p.a,p.z,p.b,p.d,p.job,p.grave,...p.places,...Object.keys(context[p.id]||{})].join(' ')));if(pp.length)t+='<h3>Osoby</h3>'+pp.sort(byName).map(p=>row(p.id,displayName(p)+(hint(p)?' · '+hint(p):''),p.kinOnly?'':p.a+' – '+p.z)).join('')}
  if(mode==='search'){let places=[...new Set(P.flatMap(p=>p.places))].filter(hits).sort((a,b)=>a.localeCompare(b,'pl'));if(places.length)t+='<h3>Miejscowości</h3>'+places.map(placeButton).join('')}
  if(mode!=='people'){let ev=E.filter(e=>hits(e.title+' '+e.label)||(+q>=e.yr&&+q<=e.end));if(ev.length)t+='<h3>Wydarzenia</h3>'+ev.map(e=>row(e.id,e.title,e.label)).join('')}
  $('hits').innerHTML=t||'<p>Nie znaleziono wpisu w tym fragmencie kroniki.</p>'}
@@ -237,4 +240,4 @@ function fromHash(){let id=location.hash.match(/^#osoba-([a-z0-9]+)$/)?.[1];if(i
 start();viewBeforeResize=center();fromHash();window.addEventListener('hashchange',fromHash);
 
 }
-fetch('drzewo.json?v=261229h').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(readTree).catch(e=>{console.error(e);document.querySelector('main').innerHTML='<p style="padding:30px">Nie udało się wczytać drzewa. Odśwież stronę, by ponowić próbę.</p>'});
+fetch('drzewo.json?v=261229p').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(readTree).catch(e=>{console.error(e);document.querySelector('main').innerHTML='<p style="padding:30px">Nie udało się wczytać drzewa. Odśwież stronę, by ponowić próbę.</p>'});
